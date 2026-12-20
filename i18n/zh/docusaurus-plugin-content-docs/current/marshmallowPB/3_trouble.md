@@ -32,6 +32,14 @@
   - 也可以在 VRChat 中通过 EX 菜单切换。
   - 当你只在压扁时出现穿模，而且不介意完全失去形变时，这个选项是最有效的。
 
+### 右键菜单中没有显示「wataameya」，或 Inspector 没有显示时
+
+请在 VCC 中确认是否已导入 Modular Avatar 和 Non-Destructive Modular Framework。  
+如果已导入，请先删除 marshmallow_PB 文件夹，再重新导入最新版。  
+如果仍未解决，请将 Console 中的红色错误信息发送给作者。（参阅[「联系我们」](./5_howtocontact.md)）
+
+如果菜单中的「MarshmallowPB」为灰色无法点击，请确认所选的是带有 VRC Avatar Descriptor 的头像，并且其中尚未添加 marshmallow_PB_Setup。
+
 ### Marshmallow PB 未被应用时
 
 如果通过 Gesture Manager 进入 Play 模式后，场景中仍残留 `marshmallow_PB_setup` 对象，则说明 Marshmallow PB 没有正确应用。
@@ -39,6 +47,14 @@
 #### 如果窗口中显示了错误／提示信息
 
 请重新确认安装步骤，并按照信息中的指示修正设置。
+
+常见的信息如下。
+
+- `_Warning_AdjustColliderPosition`：未支持头像（无预设）且尚未调整碰撞体位置时显示的信息，并非故障。请启用 marshmallow_PB_Setup 下的 “For Unsupported Avatar/marshmallow_PB_L”，并将其对准胸部位置。（参阅[「未支持头像的情况」](./2_howtouse/21_install.md#未支持头像的情况)）
+- `_Warning_NonUniformScale`：未支持头像的对齐用碰撞体（marshmallow_PB_L）的 XYZ 缩放不一致时显示的信息。请将 XYZ 设为相同的数值。（ver2.0.4 及以后）
+- `_Error_BreastBoneNotSet`：未指定胸部骨骼时显示的错误。请在 marshmallow_PB_Setup 的「乳房骨(左侧)」「乳房骨(右侧)」中设置头像的胸部骨骼。
+- `_Error_NotInitialized`：参数尚未初始化为 ver2.0 用时显示的错误。请点击 marshmallow_PB_Setup 中的「参数初始化」。  
+  所选预设的文件不存在时（未导入追加预设时）也会显示此错误，因此如果初始化后仍未解决，请重新导入追加预设。
 
 #### 如果 NDMF Console 中出现错误
 

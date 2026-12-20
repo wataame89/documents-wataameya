@@ -32,6 +32,14 @@ Due to the nature of Marshmallow PB, some outfits will inevitably clip. Try the 
   - You can also toggle it from the EX menu in VRChat.
   - This is effective when clipping occurs only while squished and you don’t mind losing deformation.
 
+### If “wataameya” Does Not Appear in the Right-Click Menu, or the Inspector Is Not Displayed
+
+Check in VCC that Modular Avatar and Non-Destructive Modular Framework are installed.  
+If they are installed, delete the marshmallow_PB folder once and re-import the latest version.  
+If that does not fix it, please send us the red error text from the Console. (See [“Inquiries”](./5_howtocontact.md).)
+
+If “MarshmallowPB” in the menu is grayed out and cannot be clicked, check that you have selected an avatar with a VRC Avatar Descriptor, and that marshmallow_PB_Setup has not already been added to it.
+
 ### If Marshmallow PB Is Not Being Applied
 
 If `marshmallow_PB_setup` still remains even after entering Play mode via Gesture Manager, Marshmallow PB has not been applied correctly.
@@ -39,6 +47,14 @@ If `marshmallow_PB_setup` still remains even after entering Play mode via Gestur
 #### If a message is displayed in the window
 
 Check the installation steps again and fix the setup according to the message.
+
+The most common messages are:
+
+- `_Warning_AdjustColliderPosition`: Shown for an unsupported avatar (no preset) when the collider position has not been adjusted. It is not a bug. Enable “For Unsupported Avatar/marshmallow_PB_L” under marshmallow_PB_Setup and align it with the chest. (See [“If Your Avatar Is Not Supported”](./2_howtouse/21_install.md#if-your-avatar-is-not-supported).)
+- `_Warning_NonUniformScale`: Shown when the X, Y, and Z scale values of the alignment collider (marshmallow_PB_L) for an unsupported avatar differ. Set X, Y, and Z to the same value. (ver2.0.4 or later)
+- `_Error_BreastBoneNotSet`: Shown when the chest bones are not specified. Set your avatar’s chest bones in “Breast_L” and “Breast_R” of marshmallow_PB_Setup.
+- `_Error_NotInitialized`: Shown when the parameters have not been initialized for ver2.0. Press “Parameter Initialization” in marshmallow_PB_Setup.  
+  It is also shown when the file of the selected preset is missing (when the Additional Preset has not been imported), so if initializing does not fix it, import the Additional Preset again.
 
 #### If errors appear in the NDMF Console
 

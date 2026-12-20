@@ -32,6 +32,14 @@
   - VRC 상에서도 EX 메뉴에서 ON/OFF를 전환할 수 있습니다.
   - 가슴이 눌렸을 때만 관통되는 경우, 눌림 깊이를 조절하는 것보다 보다 강력한 대책입니다.
 
+### 우클릭 메뉴에 「wataameya」가 표시되지 않거나 인스펙터가 표시되지 않는 경우
+
+VCC에서 Modular Avatar와 Non-Destructive Modular Framework가 도입되어 있는지 확인해 주세요.  
+도입되어 있는 경우에는 marshmallow_PB 폴더를 한 번 삭제하고 최신 버전을 다시 임포트해 주세요.  
+그래도 해결되지 않으면 Console의 빨간색 에러 내용을 보내 주세요. ([「문의하기」](./5_howtocontact.md) 참고)
+
+메뉴의 「MarshmallowPB」가 회색으로 표시되어 누를 수 없는 경우에는, VRC Avatar Descriptor가 붙어 있는 아바타를 선택했는지, 이미 marshmallow_PB_Setup이 들어 있지 않은지 확인해 주세요.
+
 ### 마시멜로 PB가 적용되지 않는 경우
 
 Gesture Manager로 재생 모드에 들어갔을 때도 `marshmallow_PB_setup`가 씬에 남아 있다면, 마시멜로 PB가 올바르게 적용되지 않은 상태입니다.
@@ -39,6 +47,14 @@ Gesture Manager로 재생 모드에 들어갔을 때도 `marshmallow_PB_setup`�
 #### 창에 메시지가 표시되는 경우
 
 도입 방법을 다시 확인하고, 메시지에 적힌 지시대로 설정을 수정해 주세요.
+
+자주 표시되는 메시지는 다음과 같습니다.
+
+- `_Warning_AdjustColliderPosition`: 비대응 아바타(프리셋 없음)에서 콜라이더 위치가 조정되지 않았을 때 표시되는 메시지입니다. 버그가 아닙니다. marshmallow_PB_Setup 하위의 “For Unsupported Avatar/marshmallow_PB_L”를 ON으로 하고 가슴 위치에 맞춰 주세요. ([「비대응 아바타인 경우」](./2_howtouse/21_install.md#비대응-아바타인-경우) 참고)
+- `_Warning_NonUniformScale`: 비대응 아바타의 위치 맞춤용 콜라이더(marshmallow_PB_L)의 스케일이 XYZ에서 서로 다를 때 표시되는 메시지입니다. XYZ를 같은 값으로 맞춰 주세요. (ver2.0.4 이후)
+- `_Error_BreastBoneNotSet`: 가슴 본이 지정되지 않았을 때 표시되는 에러입니다. marshmallow_PB_Setup의 「가슴본(왼쪽)」「가슴본(오른쪽)」에 아바타의 가슴 본을 설정해 주세요.
+- `_Error_NotInitialized`: 파라미터가 ver2.0용으로 초기화되지 않았을 때 표시되는 에러입니다. marshmallow_PB_Setup의 「파라미터 초기화」를 눌러 주세요.  
+  선택한 프리셋의 파일이 없는 경우(추가 프리셋을 임포트하지 않은 경우)에도 표시되므로, 초기화해도 해결되지 않으면 추가 프리셋을 다시 임포트해 주세요.
 
 #### NDMF Console에 에러가 표시되는 경우
 

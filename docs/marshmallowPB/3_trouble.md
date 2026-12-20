@@ -33,6 +33,14 @@
   - 胸がつぶれた際に貫通する場合に効果的です。
     - 完全に胸が変形しなくなるため、胸のつぶれ深さを浅くするよりも強力です。
 
+### 右クリックメニューに「wataameya」が表示されない・インスペクターが表示されない場合
+
+VCC で Modular Avatar と Non-Destructive Modular Framework が導入されているかを確認してください。  
+導入済みの場合は、marshmallow_PB フォルダを一度削除して、最新版を再インポートしてください。  
+それでも直らない場合は、Console の赤いエラー文を[お問い合わせ](./5_howtocontact.md)からお送りください。
+
+メニューの「MarshmallowPB」がグレーで押せない場合は、VRC Avatar Descriptor の付いたアバターを選択しているか、既に marshmallow_PB_Setup が入っていないかを確認してください。
+
 ### ましゅまろ PB が適用されない場合
 
 Gesture Manager や再生モードに入っても marshmallow_PB_setup が残っている場合は何らかの理由でましゅまろ PB が適用されていません。
@@ -40,6 +48,14 @@ Gesture Manager や再生モードに入っても marshmallow_PB_setup が残っ
 #### ウィンドウにメッセージが表示されている場合：
 
 再度導入方法を確認し、メッセージに従って修正してください。
+
+よくあるメッセージは以下の通りです。
+
+- `_Warning_AdjustColliderPosition`：非対応アバター(プリセット無し)で、コライダーの位置が調整されていない場合に出るメッセージです。不具合ではありません。marshmallow_PB_Setup 以下の「For Unsupported Avatar/marshmallow_PB_L」をオンにして、胸の位置に合わせてください。([「非対応アバターの場合」](./2_howtouse/21_install.md#非対応アバターの場合)を参照)
+- `_Warning_NonUniformScale`：非対応アバターの位置合わせ用コライダー(marshmallow_PB_L)のスケールが XYZ で異なる場合に出るメッセージです。XYZ を同じ値にしてください。(ver2.0.4 以降)
+- `_Error_BreastBoneNotSet`：胸ボーンが指定されていない場合に出るエラーです。marshmallow_PB_Setup の「胸ボーン(左)」「胸ボーン(右)」に、アバターの胸ボーンを設定してください。
+- `_Error_NotInitialized`：パラメータが ver2.0 用に初期化されていない場合に出るエラーです。marshmallow_PB_Setup の「パラメータ初期化」を押してください。  
+  選択したプリセットのファイルが無い場合(追加プリセットをインポートしていない場合)にも出るため、初期化しても直らない場合は、追加プリセットをインポートし直してください。
 
 #### NDMF Console でエラーが発生している場合：
 
