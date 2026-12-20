@@ -27,7 +27,7 @@
 11. Gesture Manager를 실행해 “for test”를 피부 근처로 옮겼을 때 정상적으로 말캉하면 설정 완료입니다.
 
 :::caution
-정상 동작하지 않으면 [“문제 해결”](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition), [“Q&A”](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)를 확인해주세요.
+정상 동작하지 않으면 [“문제 해결”](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble), [“Q&A”](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)를 확인해주세요.
 :::
 
 <br/>

@@ -26,7 +26,7 @@
 11. Gesture Manager を起動し、for test を肌に近づけて正常にもっちりしていれば設定完了です。
 
 :::caution
-正常に動作しない場合は、[「不具合対応」](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition)、[「Q&A」](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)を確認してみて下さい。  
+正常に動作しない場合は、[「不具合対応」](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble)、[「Q&A」](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)を確認してみて下さい。  
 :::
 
 <br/>

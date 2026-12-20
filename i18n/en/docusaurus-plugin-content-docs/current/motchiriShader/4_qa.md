@@ -3,7 +3,7 @@
 
 :::info Page Description
 Please refer to this page if Motchiri Shader is working normally but you have concerns or questions.  
-(If you want to learn more advanced usage, check [“How to Use / Advanced”](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition). If it is not working, see [“Troubleshooting”](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition))
+(If you want to learn more advanced usage, check [“How to Use / Advanced”](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition). If it is not working, see [“Troubleshooting”](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble))
 :::
 
 ### Why is there no face mask included?

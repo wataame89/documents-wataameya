@@ -3,7 +3,7 @@
 
 :::info 页面说明
 如果「もっちりシェーダー」能够正常运行，但存在疑问或不满，可参考此页面。  
-（若想了解更高级的用法，请参见 [「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition)，若无法正常运行请参见 [「不具合対応」](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition)）
+（若想了解更高级的用法，请参见 [「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition)，若无法正常运行请参见 [「不具合対応」](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble)）
 :::
 
 ### 面部遮罩没有附带吗？

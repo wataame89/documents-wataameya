@@ -2,7 +2,7 @@
 
 :::info ページの説明
 **ましゅまろ PB は正常に動作しているが、不満・疑問点**がある場合に参照するページです。  
-(より高度な用法を知りたい場合は[「使い方/応用編」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、正常に動作していない場合は[「不具合対応」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)を参照)
+(より高度な用法を知りたい場合は[「使い方/応用編」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、正常に動作していない場合は[「不具合対応」](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble)を参照)
 :::
 
 ### フルパックには何が入っているのか

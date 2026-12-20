@@ -2,7 +2,7 @@
 
 :::info 페이지 설명
 마시멜로 PB가 정상 동작하는 상태에서, 더 고급 사용법을 알고 싶을 때 참고하는 페이지입니다.  
-(일반적인 문제 해결은 [「문제가 생겼을 때」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)와 [「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)를 확인해 주세요.)
+(일반적인 문제 해결은 [「문제가 생겼을 때」](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble)와 [「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)를 확인해 주세요.)
 :::
 
 ### 마시멜로 PB의 흔들림을 튜닝하기

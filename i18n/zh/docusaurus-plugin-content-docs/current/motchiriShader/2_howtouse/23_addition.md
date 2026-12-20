@@ -3,7 +3,7 @@
 
 :::info 页面说明
 如果想了解「もっちりシェーダー」更高级的使用方法，可参考本页面。  
-（若遇到一般性问题，请参见 [「不具合対応」](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition) 或 [「Q&A」](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)）
+（若遇到一般性问题，请参见 [「不具合対応」](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble) 或 [「Q&A」](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)）
 :::
 
 ### EX 碰撞体的设置

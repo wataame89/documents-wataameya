@@ -1,7 +1,7 @@
 
 # Inquiries
 
-If your question is not covered in [“How to Use/Advanced”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition), [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition), or [“Q&A”](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA), please contact the creator via [Booth](https://wataame89.booth.pm) or [X (Twitter)](https://twitter.com/wataameya_vr). (X(Twitter) is recommended because it’s easier to send images.)
+If your question is not covered in [“How to Use/Advanced”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition), [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble), or [“Q&A”](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA), please contact the creator via [Booth](https://wataame89.booth.pm) or [X (Twitter)](https://twitter.com/wataameya_vr). (X(Twitter) is recommended because it’s easier to send images.)
 
 When reporting a bug, using the format below will make the process smoother:
 

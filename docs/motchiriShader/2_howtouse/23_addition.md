@@ -2,7 +2,7 @@
 
 :::info ページの説明
 もっちりシェーダー のより高度な用法を知りたい場合に参照するページです。  
-(一般的な問題を解決したい場合は[「不具合対応」](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition)、[「Q&A」](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)を参照)
+(一般的な問題を解決したい場合は[「不具合対応」](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble)、[「Q&A」](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)を参照)
 :::
 
 ### EX コライダーの設定

@@ -26,7 +26,7 @@
 :::caution
 아바타에 이미 **마시멜로 PB ver2.0.0 이하**가 들어 있는 경우, 먼저 파라미터 초기화를 진행해 주세요.  
 초기화를 하지 않으면 정상 동작하지 않습니다.  
-그래도 문제가 있는 경우, [「문제가 생겼을 때」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition), [「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)를 참고해 주세요.
+그래도 문제가 있는 경우, [「문제가 생겼을 때」](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble), [「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)를 참고해 주세요.
 :::
 
 <br/>

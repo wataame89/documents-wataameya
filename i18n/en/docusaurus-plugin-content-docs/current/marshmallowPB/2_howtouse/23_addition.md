@@ -2,7 +2,7 @@
 
 :::info Page Description
 Refer to this page if Marshmallow PB is working normally and you want more advanced control over its behavior.  
-(For general troubleshooting, see [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition) or [“Q&A”](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA).)
+(For general troubleshooting, see [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble) or [“Q&A”](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA).)
 :::
 
 ### Tuning How Marshmallow PB Jiggles

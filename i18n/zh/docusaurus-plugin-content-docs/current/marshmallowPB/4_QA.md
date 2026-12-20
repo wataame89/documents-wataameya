@@ -3,7 +3,7 @@
 
 :::info 页面说明
 当 Marshmallow PB 正常工作却仍有不满或疑问时，请参阅本页面。  
-（若想了解更进阶的用法，请参阅 [“使用方法 / 应用篇”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)；若出现异常则请参阅 [“当遇到问题时”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)）
+（若想了解更进阶的用法，请参阅 [“使用方法 / 应用篇”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)；若出现异常则请参阅 [“当遇到问题时”](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble)）
 :::
 
 ### 完整包（Full Pack）里包含什么

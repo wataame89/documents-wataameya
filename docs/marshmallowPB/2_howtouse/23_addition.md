@@ -2,7 +2,7 @@
 
 :::info ページの説明
 **ましゅまろ PB のより高度な使用方法**を知りたい場合に参照するページです。  
-(一般的な問題を解決したい場合は[「不具合対応」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)を参照)
+(一般的な問題を解決したい場合は[「不具合対応」](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble)、[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)を参照)
 :::
 
 ### ましゅまろ PB の揺れ方を調整する

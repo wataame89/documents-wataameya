@@ -1,7 +1,7 @@
 
 # 문의하기
 
-[“사용법/응용편”](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition), [“문제 해결”](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition), [“Q&A”](https://wataame89.github.io/documents-wataameya/motchiriShader/qa) 어디에도 해당 내용이 없다면, [Booth](https://wataame89.booth.pm)나 [X(Twitter)](https://twitter.com/wataameya_vr)를 통해 작성자에게 문의해주세요. (이미지 전송이 쉽다는 점에서 X(Twitter)을 권장합니다)
+[“사용법/응용편”](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition), [“문제 해결”](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble), [“Q&A”](https://wataame89.github.io/documents-wataameya/motchiriShader/qa) 어디에도 해당 내용이 없다면, [Booth](https://wataame89.booth.pm)나 [X(Twitter)](https://twitter.com/wataameya_vr)를 통해 작성자에게 문의해주세요. (이미지 전송이 쉽다는 점에서 X(Twitter)을 권장합니다)
 
 버그 보고 시에는 아래 양식을 참고해주시면 더욱 빠르게 대응할 수 있습니다.
 

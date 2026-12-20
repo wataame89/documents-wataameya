@@ -27,7 +27,7 @@ If versions prior to ver1.9.0 or a beta version of Motchiri Shader are already i
 11. Start the Gesture Manager, bring for test near the skin, and if it squishes normally, you’re done.
 
 :::caution
-If it’s not working properly, check [“Troubleshooting”](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition) or [“Q&A”](https://wataame89.github.io/documents-wataameya/motchiriShader/qa).
+If it’s not working properly, check [“Troubleshooting”](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble) or [“Q&A”](https://wataame89.github.io/documents-wataameya/motchiriShader/qa).
 :::
 
 <br/>
