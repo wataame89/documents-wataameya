@@ -2,6 +2,8 @@
 
 ---
 
+<!-- ### General Setting -->
+
 <img
 src={require('/img/marshmallowPB/setup/Intro.png').default}
 style={{ width: '80%' }}
@@ -9,11 +11,11 @@ style={{ width: '80%' }}
 
 #### Language
 
-选择在 Inspector 中使用的语言。支持英文、韩文与简体中文。
+设置语言。支持英文、韩文与简体中文。
 
-#### Reset Parameters
+#### 参数初始化
 
-重置当前正在编辑的所有参数。（头像预设与胸部骨骼的指定不会被重置。）
+重置正在设置的参数。（头像预设与乳房骨的设置会保留。）
 
 ---
 
@@ -24,26 +26,26 @@ src={require('/img/marshmallowPB/setup/BasicSetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### Preset
+#### 预设
 
-选择头像预设。  
-如果预设很多，找不到自己的预设，可以点击 ▼ 按钮展开列表。  
+在这里选择头像预设。  
+如果预设很多、找不到自己的预设，请点击向下的箭头来显示。  
 ver2.0.5 及以后，可以在列表的搜索栏中输入头像名称来筛选。
 
-#### Chest Bone
+#### 乳房骨
 
-选择头像的胸部骨骼（通常为 Upper Chest）。
+选择头像的乳房骨。
 
-#### Chest Size（blendshape）
+#### 乳房大小(blendshape)
 
 对于已支持头像，设置**用于增大胸部的形状键**的数值。  
-如果预设中写明了某个形状键名称，请使用该名称的形状键。  
-对于未支持头像，如果也存在胸部大小的形状键，则可参照支持头像的方式进行设置。
+但如果预设名称中写有形状键名称，请设置该形状键的数值。  
+如果是未支持的形状键，请按未支持头像的方式进行设置。
 
-#### Chest Bone Y Scale（Transform）
+#### 乳房骨的Y刻度值(Transform)
 
-仅填写胸部骨骼的 **Y 缩放值**。（X/Z 不必填写）  
-即使骨骼的 X/Y/Z 缩放不相同也没有关系，系统只会使用 Y 值。
+仅填写乳房骨的 **Y 缩放值**。（X・Z 不必填写）  
+XYZ 的缩放值不相同也没有问题。
 
 ---
 
@@ -54,104 +56,100 @@ src={require('/img/marshmallowPB/setup/PhysBoneSetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### PB Preset
+#### PB预设
 
 选择 PB 预设。  
-默认提供 “Smooth（柔和）”、“Jiggly（Q 弹）”、“Heavier Jiggle（重量感）” 三种类型，每种又有三档硬度可选。  
-之后也可以添加自定义预设。
+默认预设有「平滑」「抖动」「弹跳」三种类型，每种都可以从三档硬度中选择。  
+如后文所述，也可以添加预设。
 
-#### Pull（Restore Shape）
+#### Pull (形状恢复强度)
 
 控制 PB 恢复到原始形状的力度。
 
-#### Momentum（Spring Strength）
+#### Momentum (弹簧强度)
 
-控制 PB 的弹簧（弹性）强度。
+控制 PB 的弹簧强度。
 
-#### Stiffness（Anti-Bend / Anti-Jitter）
+#### Stiffness (弯曲刚度/晃动)
 
-控制 PB 不易弯曲、不易抖动的程度。
+控制 PB 不易弯曲（不易抖动）的程度。
 
-#### Gravity（Strength）
+#### Gravity (重力强度)
 
-控制 PB 受重力影响的强度。  
-若将其调得远大于默认值，胸部可能会出现严重塌陷等异常，请注意。
+控制 PB 受到的重力强度。  
+※设置为大于默认值时，可能会出现异常。
 
-#### GravityFalloff（Shape Retention）
+#### GravityFalloff (抗重力的形状保持)
 
-控制 PB 在重力作用下保持原始形状的程度。  
-骨骼偏离初始角度越多，形状保持效果越弱，重力效果越强。
+控制 PB 在重力作用下保持形状的程度。  
+偏离初始角度后效果会减弱，重力的影响会变强。
 
-#### Immobile（Motion Damping）
+#### Immobile (不易移动性)
 
-控制 PB「不容易移动」的程度（阻尼大小）。  
-对手动用碰撞体按压时的反应没有影响。
+控制 PB 不易移动的程度。  
+对用手按压碰撞体时的动作没有影响。
 
-#### ImmobileType
+#### ImmobileType (不易移动类型)
 
-决定 Immobile 作用于哪类运动：
+PB 不易移动的类型。  
+All motion 时 Immobile 的值作用于所有运动，World 时作用于摇杆移动・跳跃。  
+World 模式下普通动作的 Immobile 会被强制设为 0，因此基本上请使用 All motion。
 
-- **AllMotion**：作用于所有运动。
-- **World**：仅在头像相对世界移动（行走、跳跃等）时生效。
+#### LimitAngle (角度限制)
 
-在 **World** 模式下，普通的小幅动作会被视为 Immobile=0，因此大多数情况推荐使用 **AllMotion**。
+设置 PB 可动角度的上限。
 
-#### LimitAngle（Angle Limit）
+#### LimitRotation (角度偏移)
 
-设置 PB 可弯曲的最大角度。
+设置 PB 可动角度的偏移。  
+可以按 XYZ 分别设置，并左右对称应用。
 
-#### LimitRotation（Angle Offset）
+#### CollisionRadius (碰撞体大小)
 
-设置 PB 运动的角度偏移。  
-可以为 X/Y/Z 分别设置不同数值，左右会镜像对称应用。
+设置碰撞体的大小。
 
-#### CollisionRadius（Collider Size）
+#### AllowCollision (允许触摸)
 
-设置 PB 碰撞体的半径大小。  
-值越大，越容易触碰到胸部。
+设置可以触碰 Marshmallow PB 的权限（自己・他人）。
 
-#### AllowCollision（Touch Permission）
+#### StretchMotion (伸缩容易度)
 
-设置「谁可以触碰 Marshmallow PB」。可选：仅自己／好友／所有人。
+控制 PB 因运动而被压扁、拉伸的容易程度（惯性）。  
+值越大，前进后退时胸部因惯性产生的变形越强。
 
-#### StretchMotion（Squish / Elasticity）
+#### MaxStretch (最大伸展)
 
-控制因头像移动导致的胸部拉伸与压缩（弹性）的强度。  
-值越大，前进／后退等移动时胸部变形越明显。
+设置 PB 的最大伸展量。  
+值越大，被抓住时胸部可以拉得越长。
+设为 0 时，拉伸功能会被禁用。
 
-#### MaxStretch（Max Extension）
+#### MaxSquish (最大压扁)
 
-设置 PB 最大可拉伸长度。  
-值越大，被抓住往外拉时可以被拉得越长。设为 0 时，拉伸功能会被禁用。
-
-#### MaxSquish（Max Squish）
-
-设置 PB 最大可压缩（压扁）量。  
-值越大，被压得越深；值越小，压扁较浅，衣服穿模也越少。  
+设置 PB 的最大压扁量。  
+值越大胸部压得越深；值越小压得越浅，衣服也越不容易穿模。  
 设为 0 时，压扁功能会被禁用。
 
-#### AllowGrabbing（Grab Permission）
+#### AllowGrabbing (允许抓取)
 
-设置「谁可以抓取 Marshmallow PB」。可选：仅自己／好友／所有人。
+设置可以抓取 Marshmallow PB 的权限（自己・他人）。
 
-#### AllowPosing（Pose Lock Permission）
+#### AllowPosing (允许固定)
 
-设置「谁可以对 Marshmallow PB 进行姿势锁定」。可选：仅自己／好友／所有人。
+设置可以固定 Marshmallow PB 的权限（自己・他人）。
 
-#### GrabMovement（Follow Strength）
+#### GrabMovement (抓取行为)
 
-控制被抓住时 PB 跟随手部移动的程度。  
-数值越大，胸部越紧贴手移动。
+控制被抓住并移动时的跟随程度。  
+值越大，越容易跟随手部移动。
 
-#### SnapToHand（Snap Amount）
+#### SnapToHand (抓取时吸附)
 
-控制抓取瞬间胸部向手的位置“吸附”得多紧。  
-如果设置得太大，动作可能显得生硬、突兀，建议适度调整。
+设置被抓住时是否吸附到手上。
 
-#### GrabCurve（Grab Distance Curve）
+#### Collider
 
-定义抓取时，胸部位置相对于手部位置的变化曲线。  
-用于更精细地调整拖拽胸部时的手感。
+最多可以设置 10 个与 PB 发生干涉的碰撞体。  
+部分预设会自动设置。（例：手臂碰撞体）
 
 ---
 
@@ -162,27 +160,16 @@ src={require('/img/marshmallowPB/setup/InertiaSetting.png').default}
 style={{ width: '80%' }}
 />
 
-Inertia 会模拟额外的“惯性骨骼”，为运动增加延迟与柔软度。
+#### 启用 Inertia（惯性／伪多骨骼）
 
-#### Inertia Strength
+启用 Inertia（惯性／伪多骨骼）功能。  
+启用后，晃动时除了主骨骼的运动之外，还会追加因惯性而残留晃动的效果。
 
-控制惯性骨骼的运动幅度。  
-值越大，胸部越柔软、拖尾感越明显。
+#### 各项参数
 
-#### Inertia Follow
-
-控制惯性骨骼追随主 PB 运动的速度。  
-值越大，追随越快（延迟变小）；值越小，延迟感更明显。
-
-#### Inertia Immobile
-
-控制惯性骨骼不易移动的程度。  
-作用类似 Immobile，但只作用于 Inertia。
-
-#### Inertia Count
-
-设置使用的惯性骨骼数量。  
-数量越多，效果越柔和、细腻，但性能开销也越大。
+与 PhysBone 相同。  
+晃动残留的方式，由惯性／伪多骨骼的 PB 设置相对于主骨骼的 PB 设置决定。  
+基本上只需修改 Pull、Momentum、Stiffness、Immobile 即可。
 
 ---
 
@@ -193,22 +180,28 @@ src={require('/img/marshmallowPB/setup/ParallelBoneSetting.png').default}
 style={{ width: '80%' }}
 />
 
-Parallel Bone 主用于保持胸部骨骼的“平行姿势”，以表现重量感。
+#### 启用平行骨骼功能
 
-#### Parallel Strength
+启用平行骨骼功能。  
+启用后乳房骨会保持平行，动作更有重量感。
 
-控制胸部骨骼保持平行姿态的力度。  
-值越大，越不容易倾斜，看起来越有重量、越稳。
+#### 纵向平行度
 
-#### Parallel Degree
+设置乳房骨纵向的平行度。  
+由于纵向与躯干的接触面较大，适合设置为比横向更高的值。
 
-控制运动有多“接近平行”。  
-接近 0 时，运动强烈趋向平行；接近 1 时，更接近普通 PB 的旋转行为。
+#### 横向平行度
 
-#### Parallel Immobile
+设置乳房骨横向的平行度。
 
-控制 Parallel Bone 运动不易移动的程度。  
-数值过大时，胸部可能显得过于僵硬。
+#### 压缩时平行度强化（纵向）
+
+设置胸部被压扁时，纵向平行度强化的程度。  
+被压扁的状态下角度变化会受到抑制，平行度更加明显。
+
+#### 压缩时平行度强化（横向）
+
+设置胸部被压扁时，横向平行度强化的程度。
 
 ---
 
@@ -219,15 +212,28 @@ src={require('/img/marshmallowPB/setup/GravitySetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### Chest Sag Ease
+#### 启用重力功能
 
-控制前倾时胸部下垂的容易程度。  
-值越大，下垂越明显；设为 0 时，不发生下垂。
+启用重力功能。  
+启用后，乳房骨朝上（仰卧）时会被压扁，朝下时会下垂。
 
-#### Chest Squish Ease（On Back）
+#### 易压扁度
 
-控制仰卧时胸部被压扁的容易程度。  
-值越大，仰卧时胸部越容易塌开；设为 0 时，该效果被禁用。
+设置乳房骨因重力被压扁的最大值。  
+值越大压得越深，设为 0 时不会被压扁。
+
+#### 易下垂度
+
+设置乳房骨因重力下垂的最大值。  
+值越大拉得越长，设为 0 时不会下垂。
+
+#### 乳流角度（压扁时）
+
+设置因重力被压扁时，乳房骨向外侧流动的角度。
+
+#### 乳流角度（下垂时）
+
+设置因重力下垂时，乳房骨向内侧靠拢的角度。
 
 ---
 
@@ -238,25 +244,34 @@ src={require('/img/marshmallowPB/setup/InterferenceSquishSetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### Interference Between Left and Right Chest
+#### 压扁动画强度
 
-是否在头像左右胸部之间放置用于相互干涉的碰撞体。  
-启用后，当左右胸部互相靠近时会相互挤压。
+调整胸部压扁动画的强度。  
+胸部较大时，如果想防止横向压扁过度，请减小此值。  
+（相当于乳房骨 Scale Constraint 的 Weight）
 
-#### Interference Collider Size
+#### 双胸相互干涉时侧向压缩动画强度
 
-控制左右胸部干涉所用碰撞体的大小。
+调整双胸靠拢时横向压扁动画的强度。
 
-#### Chest Interference with Other Players
+#### 双胸之间的干涉
 
-是否与其他玩家的 Marshmallow PB 发生胸部干涉。  
-根据设置，还可以与头部或身体碰撞体发生互相作用。  
-此选项也可在游戏中的 EX 菜单中切换。
+设置是否在左右胸部之间放置干涉碰撞体。
 
-#### Floor Collider
+#### 干涉碰撞体大小
 
-是否与地面碰撞体发生碰撞。  
-启用后，趴下等姿势下胸部会被地面压扁。
+设置左右胸部相互干涉的碰撞体大小。
+
+#### 与其他玩家的胸部干涉
+
+设置与其他玩家的 Marshmallow PB 发生胸部干涉的功能。  
+除胸部以外，也可以与头部的默认碰撞体发生干涉。  
+也可以从菜单中开关。
+
+#### 地面碰撞体
+
+设置是否与地面碰撞体发生干涉。  
+趴下等姿势下胸部会被压扁。
 
 ---
 
@@ -267,27 +282,27 @@ src={require('/img/marshmallowPB/setup/AntiPenetrationSetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### LimitColliderPosition（Squish Limit Position）
+#### 压缩限制碰撞体的位置
 
-设置限制胸部压缩深度的碰撞体位置。  
-值越大，越难被压得很深。  
-该限制叠加在普通 PB 压缩与重力压缩之上，主要用于防止衣物穿模。
+设置限制压扁的碰撞体的位置。  
+值越大，越不容易被压扁。  
+普通的乳房骨压扁与重力造成的压扁会叠加，因此设置此碰撞体用于防止穿模。
 
-#### Anti-Penetration System
+#### 穿透防止系统
 
-开启防穿透系统。  
-左右胸部骨骼会相互追随，从而减少只有一侧移动时导致的穿模。
+启用穿透防止系统。  
+左右乳房骨会相互跟随，防止只有一侧移动而产生的穿模。  
+也可以从菜单中开关。
 
-#### Disable Squish Function
+#### 禁用压扁功能
 
-完全禁用 Marshmallow PB 的压扁（Squish）功能。  
-也可以从游戏内 EX 菜单中切换。  
-当你更看重防穿模而不是形变表现时，可启用此选项。
+禁用 Marshmallow PB 的压扁功能。  
+也可以从菜单中开关。
 
-#### Rotation When Both Chests Interfere
+#### 双胸相互干涉时的旋转功能
 
-开启“左右胸部同时干涉时的旋转”功能。  
-当左右胸部强烈接触时，骨骼会微微向外旋转，以减少穿模。
+启用双胸相互干涉时的旋转功能。  
+双胸靠拢时，骨骼会略微向内侧旋转以防止穿模。
 
 ---
 
@@ -298,21 +313,15 @@ src={require('/img/marshmallowPB/setup/MenuSetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### Generate Menu for Marshmallow PB
+#### 生成MarshmallowPB菜单
 
-生成用于控制 Marshmallow PB 的 EX 菜单。  
-在该菜单中可以切换：
+生成 Marshmallow PB 用的操作菜单。  
+可以开关「与其他玩家的胸部交互」「穿透防止系统」「禁用压缩功能」「切换为普通 PB」「禁用 PB」这些功能。
 
-- Chest Interference with Other Players
-- Anti-Penetration System
-- Disable Squish Function
-- 切换为普通 PB
-- 禁用 PB
+#### 菜单安装位置（如需更改）
 
-#### Menu Install Destination（可选）
-
-调整 EX 菜单在头像菜单树中的安装位置。  
-若不指定，则会添加在最上层。
+可以更改菜单的安装位置。  
+未指定时会添加在最上层。
 
 ---
 
@@ -323,29 +332,29 @@ src={require('/img/marshmallowPB/setup/AdvancedSetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### Apply Preset Based on Chest Bone
+#### 以胸部骨骼为基准应用预设
 
-以胸部骨骼为基准应用预设。  
-因为使用的是“相对于胸部骨骼的位置”，所以即便在 Unity 中改变头像的体型或整体位置，仍能正确应用。  
-如果在 Blender 等工具中对骨骼结构进行了大幅修改，则建议将该头像视为未支持头像，使用手动设置流程。
+以 Chest 骨骼（胸部骨骼）为基准应用预设。  
+由于使用的是与 Chest 骨骼的相对位置，即使在 Unity 中改变头像的体型或位置，也能正常应用。  
+如果在 Blender 等工具中对骨骼进行了大幅修改，请按未支持头像进行设置。
 
-#### Use This Object’s Transform as Offset
+#### 使用此对象的 Transform 作为偏移
 
-将 `marshmallow_PB_Setup` 对象的位置作为 Marshmallow PB 的位置／旋转／缩放偏移。  
-例如，如果头像因为穿高跟鞋等原因整体被抬高，默认预设可能会导致 Marshmallow PB 的位置偏移。  
-此时可以启用该选项，并将 `marshmallow_PB_Setup` 按相同幅度移动，以修正位置。  
-多数情况下仅使用「Apply Preset Based on Chest Bone」即可，若仍有偏移，可再配合本选项微调。
+将 marshmallow_PB_Setup 的位置用作 Marshmallow PB 的位置・旋转・缩放的偏移。  
+如果头像因高跟鞋等原因整体向上移动，使用普通预设时 Marshmallow PB 的位置会偏移。  
+此时请打开此功能，并将 marshmallow_PB_Setup 向上移动相同的距离。  
+多数情况下只用「以胸部骨骼为基准应用预设」就足够了，如果仍有偏移，可以用此功能调整。
 
-#### Remove All PB Under This Bone
+#### 删除所有子 PB
 
-删除指定胸部骨骼下的所有 PB 组件。  
-默认只删除胸部骨骼下方直接挂载的 PB，但对于结构复杂的未支持头像，可启用此选项以全部删除。
+删除所设置的乳房骨下的所有 PB。  
+通常只会删除乳房骨正下方的 PB，对于未支持头像等结构复杂的情况，请打开此选项。
 
-#### Apply Only Squish Function（Use Original PB）
+#### 仅应用压扁功能（使用原始 PB）
 
-保留头像原有 PB 的晃动行为，仅应用 Marshmallow PB 的压扁功能。  
-在这种模式下，Marshmallow PB 的晃动功能被禁用，原始 PB 的运动得以保留。  
-使用此设置时，建议将原始 PB 的 **Allow Grabbing** 设为 OFF。
+保留头像原有的 PB，仅应用 Marshmallow PB 的压扁功能。  
+此时 Marshmallow PB 的晃动功能会被禁用，直接使用原有的 PB。  
+使用此设置时，请将原有 PB 的 Allow Grabbing 关闭。
 
 ---
 
@@ -358,16 +367,15 @@ style={{ width: '80%' }}
 
 #### Import
 
-读取 PB 代码字符串并将其应用到当前 PB 设置中。  
-该代码会记录影响晃动的 PhysBone／Inertia／Parallel Bone 参数（不包含角度限制、权限等项目）。
+读取输入的 PB 代码，并应用到 PB 设置中。  
+PB 设置中保存影响晃动方式的 PhysBone、Inertia、Parallel Bone 的设置。（角度限制・触摸许可等除外）
 
 #### Export
 
-将当前 PB 设置导出为 PB 代码字符串。  
-可以将此代码分享给他人，以便轻松复用 Marshmallow PB 的参数设置（例如通过 SNS）。
+将当前的 PB 设置转换为 PB 代码。  
+分享此代码，就可以轻松分享 Marshmallow PB 的设置。
 
 #### Save
 
-将当前 PB 设置保存为 PB 预设。  
-保存后，预设会出现在 PB Preset 列表中，供以后再次使用。
-
+将当前的 PB 设置保存为 PB 预设。  
+保存的设置会添加到 PB 预设项目中。

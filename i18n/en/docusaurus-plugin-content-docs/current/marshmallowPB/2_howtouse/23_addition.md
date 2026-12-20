@@ -82,13 +82,13 @@ If you want to adjust them (for example, after changing chest size), treat the a
 
 ### Interacting with Other Players’ Marshmallow PB
 
-Enable **Chest Interference with Other Players** in the Marshmallow PB settings to have chests squish against each other when they meet.  
+Enable **Breast Interference with Other Players** in the Marshmallow PB settings to have chests squish against each other when they meet.  
 Both players must enable this option for the interaction to work.  
 You can toggle it from the in‑game menu as well.
 
 ### Interacting with Default Colliders on Other Players
 
-When **Chest Interference with Other Players** is enabled, Marshmallow PB can also interact with other players’ default colliders such as head and body (depending on how their avatar is set up).  
+When **Breast Interference with Other Players** is enabled, Marshmallow PB can also interact with other players’ default colliders such as head and body (depending on how their avatar is set up).  
 Because the default head collider is small, increasing the size under **Colliders** in the Avatar Descriptor can make the interaction easier to trigger.
 
 <img
@@ -98,7 +98,7 @@ style={{ width: '100%' }}
 
 ### Using the Avatar’s Original PhysBone
 
-If you want to keep your avatar’s original PB behavior and only add Marshmallow PB’s squish, enable **Apply Only Squish Function (Use Original PB)** in the configuration panel.  
+If you want to keep your avatar’s original PB behavior and only add Marshmallow PB’s squish, enable **Apply Squish Function Only (Use Original PB)** in the configuration panel.  
 In this mode, the original PB movement is kept, but the chest will squish when pressed.  
 If you also want to use Marshmallow PB’s grabbing, turn **Allow Grabbing** off on the original PB.
 

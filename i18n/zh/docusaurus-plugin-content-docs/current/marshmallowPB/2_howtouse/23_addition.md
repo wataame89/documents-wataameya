@@ -82,13 +82,13 @@ style={{ width: '80%' }}
 
 ### 与其他玩家的 Marshmallow PB 产生交互
 
-在 Marshmallow PB 设置中启用 **Chest Interference with Other Players** 后，双方玩家的胸部在靠近时会互相挤压。  
+在 Marshmallow PB 设置中启用 **与其他玩家的胸部干涉** 后，双方玩家的胸部在靠近时会互相挤压。  
 此功能需要双方都启用该选项，才能正确互相作用。  
 在 VRChat 中也可以通过 EX 菜单切换该项。
 
 ### 与其他玩家的默认碰撞体产生交互
 
-当 **Chest Interference with Other Players** 为 ON 时，Marshmallow PB 也可以在一定条件下与其他玩家的默认碰撞体（头部／身体等）发生交互。  
+当 **与其他玩家的胸部干涉** 为 ON 时，Marshmallow PB 也可以在一定条件下与其他玩家的默认碰撞体（头部／身体等）发生交互。  
 由于默认头部碰撞体通常较小，若希望交互更容易触发，可以在 Avatar Descriptor 的 Colliders 设置中适当增大头部碰撞体的尺寸。
 
 <img
@@ -99,7 +99,7 @@ style={{ width: '100%' }}
 ### 仅使用头像原有的 PhysBone 晃动
 
 如果你希望保留头像原有 PB 的晃动，只使用 Marshmallow PB 的压扁功能，可以在设置面板中启用  
-**Apply Only Squish Function（Use Original PB）** 选项。  
+**仅应用压扁功能（使用原始 PB）** 选项。  
 在这种模式下，晃动依然由原有 PB 提供，而按压时会叠加 Marshmallow PB 的压扁效果。  
 若还希望同时使用 Marshmallow PB 的抓取功能，建议将原有 PB 上的 **Allow Grabbing** 设为 OFF。
 

@@ -1,7 +1,7 @@
 
 # 联系我们
 
-如果在 [「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/howtouse/addition)、[「不具合対応」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/trouble)、[「Q&A」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/qa) 中都找不到答案，可通过 [Booth](https://wataame89.booth.pm) 的消息功能联系作者。  
+如果在 [「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/howtouse/addition)、[「遇到问题时」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/trouble)、[「Q&A」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/qa) 中都找不到答案，可通过 [Booth](https://wataame89.booth.pm) 的消息功能联系作者。  
 不接受通过 X(Twitter) 私信的咨询。
 
 若是故障反馈，请尽量按照下述格式发送给我，以便更顺畅地进行排查。

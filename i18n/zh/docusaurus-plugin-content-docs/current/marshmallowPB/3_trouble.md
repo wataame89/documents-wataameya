@@ -10,7 +10,7 @@
 由于 Marshmallow PB 的特性，对某些服装来说，胸部不可避免会发生穿模。可以尝试以下对策：
 
 - **在 VRChat 中限制 Marshmallow PB 的功能**
-  - 通过 EX 菜单，可以关闭 Squish、切换为普通 PB、或完全关闭 Marshmallow PB。
+  - 通过 EX 菜单，可以使用「禁用压缩功能」「切换为普通 PB」「禁用 PB」。
   - 虽然每次都需要手动选择，但由 Marshmallow PB 引起的穿模会消失。
 - **略微减小身体网格的胸部形状键**
   - 将身体网格的“胸部大小”形状键设置得比服装侧的形状键稍小（例如：身体 90、服装 100）。
@@ -28,7 +28,7 @@
   - 「LimitColliderPosition」的优先级高于上述两个参数，通常只调整它就足够了。
   - 特别适用于“只有在被压扁时会穿模”的情况。
 - **关闭压扁（Squish）功能**
-  - 打开「[关闭压扁功能（防穿模对策）](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)」。
+  - 打开「[禁用压扁功能](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)」。
   - 也可以在 VRChat 中通过 EX 菜单切换。
   - 当你只在压扁时出现穿模，而且不介意完全失去形变时，这个选项是最有效的。
 
@@ -42,11 +42,13 @@
 
 ### Marshmallow PB 未被应用时
 
-如果通过 Gesture Manager 进入 Play 模式后，场景中仍残留 `marshmallow_PB_setup` 对象，则说明 Marshmallow PB 没有正确应用。
+如果通过 Gesture Manager 进入 Play 模式后，场景中仍残留 `marshmallow_PB_Setup` 对象，则说明 Marshmallow PB 没有正确应用。
 
 #### 如果窗口中显示了错误／提示信息
 
 请重新确认安装步骤，并按照信息中的指示修正设置。
+
+此时 NDMF Console 中会显示插件发生了 System.Exception 错误、请向插件作者报告的内容，但如果错误文字以 `_Warning_`、`_Error_` 开头（例：`System.Exception: _Warning_AdjustColliderPosition`），则并非故障，而是提示设置尚未完成的信息。
 
 常见的信息如下。
 
@@ -55,10 +57,15 @@
 - `_Error_BreastBoneNotSet`：未指定胸部骨骼时显示的错误。请在 marshmallow_PB_Setup 的「乳房骨(左侧)」「乳房骨(右侧)」中设置头像的胸部骨骼。
 - `_Error_NotInitialized`：参数尚未初始化为 ver2.0 用时显示的错误。请点击 marshmallow_PB_Setup 中的「参数初始化」。  
   所选预设的文件不存在时（未导入追加预设时）也会显示此错误，因此如果初始化后仍未解决，请重新导入追加预设。
+- `_Warning_RemoveOldPB`：头像正下方残留有 marshmallow_PB 对象时（例如已用旧方式安装时）显示的信息。请参考[「Q&A」中的「想将导入了 Marshmallow PB 的头像还原到最初」](./4_QA.md#想将导入了-marshmallow-pb-的头像还原到最初)移除 Marshmallow PB 后再安装。
+- `_Error_AnimatorIsHuman`：头像未设置为 Humanoid 时显示的错误。请将头像设置为 Humanoid，或关闭 Advanced Setting 中的「以胸部骨骼为基准应用预设」。
+
+如果 marshmallow_PB_Setup 中显示「※此头像通过 DLC 支持。」且不显示设置项目，说明所选预设的文件不存在。  
+免费的追加预设 ⓪ 的头像也会显示相同的信息，请导入对应的追加预设。
 
 #### 如果 NDMF Console 中出现错误
 
-说明在处理过程中发生了一些问题而中断。请将错误代码复制后，通过 [Booth](https://wataame89.booth.pm) 的消息功能发送给作者。  
+如果是上述以外的错误，说明在处理过程中发生了一些问题而中断。请将错误代码复制后，通过 [Booth](https://wataame89.booth.pm) 的消息功能发送给作者。  
 但请注意，**退出 Play 模式时**出现的错误与 Marshmallow PB 无关，请只发送**进入 Play 模式时**在 NDMF 控制台中出现的错误。
 
 #### 如果 NDMF Console 中没有错误
@@ -76,7 +83,7 @@
 
 ### 胸部会自己被压扁时
 
-当「Chest Interference with Other Players（与其他玩家胸部互相干涉）」为 ON 时，可能因为 Bug 导致即使没有接触，胸部也会自己被压扁。  
+当「与其他玩家的胸部干涉」为 ON 时，可能因为 Bug 导致即使没有接触，胸部也会自己被压扁。  
 大多数情况下，只要将这个选项设为 OFF 即可解决。
 
 ### 压扁动画不播放时
@@ -87,14 +94,14 @@
 ### 觉得 Marshmallow PB 的晃动不自然时
 
 如果头像下有多个 PB 组件，默认设置可能无法完全删除旧的 PB，从而导致运动怪异（例如 Velle）。  
-此时可以启用「Remove All PB Under This Bone（删除该骨骼下所有 PB）」来修复。  
+此时可以启用「删除所有子 PB」来修复。  
 对于非支持头像，如果仍保留了操控相同骨骼的 PhysBone 或 Constraint，则可能与 Marshmallow PB 冲突，因此建议尽可能删除后再安装。  
 另外，请注意有些组件可能不是挂在胸部骨骼下，而是直接挂在头像根节点下，请一并检查。
 
 ### Marshmallow PB 的位置不正确（移动时胸部网格破裂）
 
 如果 Marshmallow PB 对象由于某种原因发生了偏移，移动头像时胸部网格可能会严重破裂。  
-此时可以像处理非支持头像那样重新调整位置，或者打开「[Use This Object’s Transform as Offset（将此对象的 Transform 作为偏移）](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)」，并调整偏移值。
+此时可以像处理非支持头像那样重新调整位置，或者打开「[使用此对象的 Transform 作为偏移](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)」，并调整偏移值。
 
 ### 头像的胸部网格扭曲或破裂
 
@@ -138,6 +145,11 @@ Nepherisa 同样通过 FX 图层动画操控胸部骨骼位置，因此也可能
 ---
 
 ### 已知问题
+
+#### 上传画面中显示「Cyclic dependency found for component VRCPhysBone …」
+
+这是因为碰撞体形成了循环引用而显示的信息。  
+由于 Marshmallow PB 的结构无法避免，但不会影响性能，如果运作没有问题，请直接继续使用。
 
 #### 抓住 Marshmallow PB 时碰撞体判定不消失
 

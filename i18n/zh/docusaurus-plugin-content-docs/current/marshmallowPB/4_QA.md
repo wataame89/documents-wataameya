@@ -45,7 +45,8 @@
 
 请先删除 marshmallow_PB 文件夹，再导入最新版。（尤其是从 beta 版更新时）  
 如果使用了追加预设，请在导入本体之后重新导入追加预设。  
-从 ver1.7 及更早版本迁移时，还需要点击 marshmallow_PB_Setup 中的「参数初始化」。
+从 ver1.7 及更早版本迁移时，还需要点击 marshmallow_PB_Setup 中的「参数初始化」。  
+※用「Save」保存的 PB 预设如果在 marshmallow_PB 文件夹内，会被一并删除。如有需要，请先用「Export」记下代码。
 
 ### 想调整碰撞体的位置或大小
 
@@ -55,7 +56,7 @@
 ### 与其他玩家接触时胸部剧烈抖动
 
 由于目前的实现方式，与其他玩家的胸部干涉难免会出现一定程度的抖动。  
-如果介意，请关闭「与其他玩家的胸部干涉」（Chest Interference with Other Players）。（也可以在 VRChat 内的菜单中关闭）
+如果介意，请关闭「与其他玩家的胸部干涉」。（也可以在 VRChat 内的菜单中关闭）
 
 ### 想在 VRChat 中更改 Marshmallow PB 的大小
 
@@ -65,11 +66,16 @@
 
 Marshmallow PB 只能引入一个，所以无法同时在胸部和臀部使用。
 
+### 想用上臂压扁 Marshmallow PB
+
+有些头像的预设中，已经设置了头像自带的上臂等碰撞体。  
+如果想自行设置，请在上臂添加 PB 碰撞体，并将该碰撞体登记到 Marshmallow PB 的 PhysBone 设置的 Collider 中。
+
 ### 胸部拉伸过长
 
 #### 当弯腰时胸部过度下垂：
 
-在设定中将 “胸部下垂程度” 的数值调小，就不会下垂过度。
+在设置项目中将「易下垂度」的数值调小，就不会下垂过度。
 
 #### 当抓住拖拽时胸部过度延伸：
 
@@ -77,11 +83,15 @@ Marshmallow PB 只能引入一个，所以无法同时在胸部和臀部使用�
 
 ### 想像普通 PB 那样固定住 Marshmallow PB
 
-由于 Marshmallow PB 的内部构造，无法像普通 PhysBone 那样固定。
+可以通过设置项目 PhysBone Setting 中的「AllowPosing (允许固定)」进行设置。（默认值为 FALSE）
+
+### 想让 Marshmallow PB 完全停止运作
+
+用动画将头像下生成的「marshmallow_PB」关闭后，就不会再运作。
 
 ### 想把已设置的 Marshmallow PB 头像进行贩卖
 
-根据规定，**不允许将其设置在自制头像上之后进行售卖**。
+根据规定，**不允许将其设置在自制头像上之后进行售卖**。（参阅[「使用条款」](./7_licence.md)）
 
 ### 想将导入了 Marshmallow PB 的头像还原到最初
 

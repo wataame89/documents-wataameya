@@ -10,7 +10,7 @@ Refer to this page if you suspect Marshmallow PB is not working correctly.
 Due to the nature of Marshmallow PB, some outfits will inevitably clip. Try the following countermeasures:
 
 - **Limit Marshmallow PB’s functionality in VRChat.**
-  - From the EX menu, you can turn off squish, switch to normal PB, or turn Marshmallow PB off entirely.
+  - From the EX menu, you can use “Disable Compression Function”, “Switch to Normal PB”, and “Disable PB”.
   - You have to select it each time, but clipping caused by Marshmallow PB disappears.
 - **Slightly reduce the chest shape key on the body mesh.**
   - Make the body mesh’s chest-size shape key slightly smaller than the clothing’s chest-size shape key (for example, body 90, clothing 100).
@@ -28,7 +28,7 @@ Due to the nature of Marshmallow PB, some outfits will inevitably clip. Try the 
   - “LimitColliderPosition” takes priority over the other two, so in most cases changing only this parameter is enough.
   - This is effective when clipping occurs only while the chest is squished.
 - **Turn off the squish function.**
-  - Enable “[Turn Off Squish Function (Clipping Countermeasure)](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/setup).”
+  - Enable “[Disable Squish Function](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/setup).”
   - You can also toggle it from the EX menu in VRChat.
   - This is effective when clipping occurs only while squished and you don’t mind losing deformation.
 
@@ -42,11 +42,13 @@ If “MarshmallowPB” in the menu is grayed out and cannot be clicked, check th
 
 ### If Marshmallow PB Is Not Being Applied
 
-If `marshmallow_PB_setup` still remains even after entering Play mode via Gesture Manager, Marshmallow PB has not been applied correctly.
+If `marshmallow_PB_Setup` still remains even after entering Play mode via Gesture Manager, Marshmallow PB has not been applied correctly.
 
 #### If a message is displayed in the window
 
 Check the installation steps again and fix the setup according to the message.
+
+At this time, the NDMF Console shows “A plugin has thrown an exception of type System.Exception. Please report this to the plugin author.”, but if the error text starts with `_Warning_` or `_Error_` (e.g., `System.Exception: _Warning_AdjustColliderPosition`), it is not a bug; it is a message telling you that the setup is not complete.
 
 The most common messages are:
 
@@ -55,10 +57,15 @@ The most common messages are:
 - `_Error_BreastBoneNotSet`: Shown when the chest bones are not specified. Set your avatar’s chest bones in “Breast_L” and “Breast_R” of marshmallow_PB_Setup.
 - `_Error_NotInitialized`: Shown when the parameters have not been initialized for ver2.0. Press “Parameter Initialization” in marshmallow_PB_Setup.  
   It is also shown when the file of the selected preset is missing (when the Additional Preset has not been imported), so if initializing does not fix it, import the Additional Preset again.
+- `_Warning_RemoveOldPB`: Shown when a marshmallow_PB object remains directly under the avatar (for example, when it was already installed with the old method). Remove Marshmallow PB by referring to [“Reverting an Avatar That Has Marshmallow PB Installed” in “Q&A”](./4_QA.md#reverting-an-avatar-that-has-marshmallow-pb-installed), then install it.
+- `_Error_AnimatorIsHuman`: Shown when the avatar is not set to Humanoid. Set the avatar to Humanoid, or turn off “Apply preset using chest bone as the base” in Advanced Setting.
+
+If marshmallow_PB_Setup shows “This avatar is supported via DLC.” and the settings are not displayed, the file of the selected preset is missing.  
+The same message is shown for avatars in the free Additional Preset ⓪, so import the corresponding Additional Preset.
 
 #### If errors appear in the NDMF Console
 
-Some kind of issue has interrupted processing. Please copy the error code and send it in a [Booth](https://wataame89.booth.pm) message.  
+For errors other than the above, some kind of issue has interrupted processing. Please copy the error code and send it in a [Booth](https://wataame89.booth.pm) message.  
 However, errors that occur **when leaving** Play mode are unrelated to Marshmallow PB. Please send only the errors that occur **when entering** Play mode.
 
 #### If no errors appear in the NDMF Console
@@ -74,8 +81,8 @@ Most of the time, it’s because of an incorrect setup configuration. Please ref
 
 ### If the Chest Squishes on Its Own
 
-If “Chest Interference with Other Players” is on, a bug may cause the chest to squish by itself even when not touched.  
-In most cases, turning off “Chest Interference with Other Players” resolves the issue.
+If “Breast Interference with Other Players” is on, a bug may cause the chest to squish by itself even when not touched.  
+In most cases, turning off “Breast Interference with Other Players” resolves the issue.
 
 ### If the Squish Animation Does Not Play
 
@@ -84,7 +91,7 @@ Assign an empty controller to the FX layer to restore the animation.
 
 ### If the Marshmallow PB Jiggle Feels Wrong
 
-For avatars that have multiple PB components, the default settings may fail to delete all PBs, causing odd movement (for example, on Velle). In such a case, enabling “Remove All PB Under This Bone” should fix the issue.  
+For avatars that have multiple PB components, the default settings may fail to delete all PBs, causing odd movement (for example, on Velle). In such a case, enabling “Delete All Child PBs” should fix the issue.  
 For unsupported avatars, existing PhysBone or Constraint components that manipulate the same bones can interfere, so delete as many as possible before installing Marshmallow PB.  
 Also check for components placed directly under the avatar root, not just under the chest bone.
 
@@ -135,6 +142,11 @@ In this case, set the “Bust Size” layer’s weight to 0 or delete the layer 
 ---
 
 ### Known Issues
+
+#### “Cyclic dependency found for component VRCPhysBone …” Is Shown on the Upload Screen
+
+This message is shown because the colliders are in a circular reference.  
+It cannot be avoided due to the structure of Marshmallow PB, but it does not affect performance, so please keep using it as is if it works without problems.
 
 #### Collider Detection Not Disappearing When Marshmallow PB Is Grabbed
 

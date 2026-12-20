@@ -26,7 +26,12 @@
 如果在 Unity 上运作正常，而在 VRChat 上无法运作，则可能是 VRChat 端的设置出现了问题。
 
 - 若 VRChat 中 Avatar Intaract 设置的 Self Intaract（关闭时会导致自己无法触碰到自身 PhysBone）被关闭，则无法与自己模型交互。（参考：[官方文档](https://docs.vrchat.com/docs/permissions-and-settings)）
-- 若使用了 VRChat 的 Avatar 缩放功能，则不会正常工作。请在默认大小下使用。（ver2.3.0 及以后已改为可以正常工作）
+- ver2.2.1 及更早版本中，使用 VRChat 的 Avatar 缩放功能时不会正常工作。请更新到 ver2.3.0 及以后，或在默认大小下使用。
+
+### 出现「ArgumentNullException: Value cannot be null. Parameter name: source」错误
+
+当所设置网格的 Materials 中存在空（None）的栏位时会发生。  
+请在空栏位中放入材质，或删除该栏位。
 
 ### 自己可以触碰但好友无法触碰
 
@@ -85,6 +90,9 @@ style={{ width: '400px' }}
 
 如果同时存在多个加载了「もっちりシェーダー」等联系点较多的头像，或碰撞区过于密集时，「もっちりシェーダー」可能无法正常运作。  
 这是由于 VRChat 端的 bug 引起，会导致联系点参数被初始化。
+
+SPS 会生成大量 Contact，因此同时使用时更容易出现此问题。  
+目前没有根本的解决方法，但将 Penetrator（棒）用 DPS 设置的话，似乎可以比较稳定地运作。
 
 ---
 

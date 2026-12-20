@@ -39,7 +39,7 @@ ver1.7.3 (2023/7/17)
 ・Fixed Shinonome’s mask.
 ・Added more supported avatars.
 ver1.7.4 (2023/7/22)
-・Fixed Selestria’s mask.
+・Fixed Selestia’s mask.
 ・Added more supported avatars.
 ver1.8.0 (2023/8/1)
 ・Fixed a bug causing uneven surfaces when using avatar scaling in VRChat. (Motchiri Shader does not function with avatar scaling.)

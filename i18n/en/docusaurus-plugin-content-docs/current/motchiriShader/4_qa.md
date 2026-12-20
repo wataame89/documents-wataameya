@@ -11,6 +11,10 @@ Please refer to this page if Motchiri Shader is working normally but you have co
 Face masks are provided only for some avatars.  
 For avatars that do not come with one, please create it yourself by referring to [“Creating a Mask” in “Installation”](./2_howtouse/21_install.md#creating-a-mask).
 
+### I want to use it together with PCSS (Real Shadow System)
+
+Due to how the shader works, it is difficult to guarantee compatibility with PCSS, so it is currently not supported.
+
 ### I want to use this shader in a Unity game
 
 A separate Motchiri Shader compatible with URP is available.  

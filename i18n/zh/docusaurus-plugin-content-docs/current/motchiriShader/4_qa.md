@@ -3,13 +3,17 @@
 
 :::info 页面说明
 如果「もっちりシェーダー」能够正常运行，但存在疑问或不满，可参考此页面。  
-（若想了解更高级的用法，请参见 [「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/howtouse/addition)，若无法正常运行请参见 [「不具合対応」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/trouble)）
+（若想了解更高级的用法，请参见 [「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/howtouse/addition)，若无法正常运行请参见 [「遇到问题时」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/trouble)）
 :::
 
 ### 面部遮罩没有附带吗？
 
 某些 Avatar 会附带面部遮罩，其他则没有。  
 如果未附带，请参考[「导入方法」中的「生成遮罩」](./2_howtouse/21_install.md#生成遮罩)自行制作。
+
+### 想与 PCSS（リアル影システム）同时使用
+
+由于规格上难以保证与 PCSS 的兼容性，目前不支持。
 
 ### 想在 Unity 游戏中使用
 

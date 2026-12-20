@@ -2,6 +2,8 @@
 
 ---
 
+<!-- ### General Setting -->
+
 <img
 src={require('/img/marshmallowPB/setup/Intro.png').default}
 style={{ width: '80%' }}
@@ -9,11 +11,11 @@ style={{ width: '80%' }}
 
 #### Language
 
-Select the language used in the inspector. Supports English, Korean, and Simplified Chinese.
+Sets the language. English, Korean, and Chinese (Simplified) are supported.
 
-#### Reset Parameters
+#### Parameter Initialization
 
-Resets all parameters currently being edited. (Avatar preset and chest-bone assignment are kept.)
+Resets the parameters being edited. (The avatar preset and breast bone settings are kept.)
 
 ---
 
@@ -26,24 +28,24 @@ style={{ width: '80%' }}
 
 #### Preset
 
-Select an avatar preset.  
-If you have many presets and can’t find yours, click the ▼ button to expand the list.  
+This is where you select the avatar preset.  
+If there are many presets and you can’t find yours, press the down arrow to show the rest.  
 From ver2.0.5 onward, you can type an avatar name into the search box of the list to narrow it down.
 
-#### Chest Bone
+#### Breast_L / Breast_R
 
-Select the avatar’s chest bone (usually the upper chest).
+Select the avatar’s breast bones.
 
-#### Chest Size (blendshape)
+#### Breast_big(blendshape)
 
-For supported avatars, set the value of the **“increase chest size”** shape key.  
-If the preset lists a specific shape key name, use that one.  
-For unsupported avatars, configure it in the same way as for supported avatars, using a chest-size shape key if available.
+For supported avatars, set the value of the **shape key that makes the chest larger**.  
+However, if the preset name includes a shape key name, set the value of that shape key.  
+For an unsupported shape key, set it up the same way as an unsupported avatar.
 
-#### Chest Bone Y Scale (Transform)
+#### Y scale value of the breast bone (Transform)
 
-Enter only the **Y scale value** of the chest bone. (X/Z are not needed.)  
-It is okay if the actual X/Y/Z scale values on the chest bone differ; the system only uses Y.
+Enter only the **Y scale value** of the breast bone. (X and Z are not needed.)  
+It is fine if the X, Y, and Z scale values differ.
 
 ---
 
@@ -57,101 +59,97 @@ style={{ width: '80%' }}
 #### PB Preset
 
 Select a PB preset.  
-By default there are three types (“Smooth”, “Jiggly”, “Heavier Jiggle”) and each can be chosen in three hardness levels.  
-You can also add your own presets later.
+The default presets come in three types, “Smooth”, “Jiggly”, and “Bouncy”, each with three levels of hardness.  
+As described later, you can also add presets.
 
-#### Pull (Restore Shape)
+#### Pull (Shape Restoring Strength)
 
-How strongly the PB tries to return to its original shape.
+Adjusts how strongly the PB tries to return to its original shape.
 
 #### Momentum (Spring Strength)
 
-Springiness of the PB motion.
+Adjusts the spring strength of the PB.
 
-#### Stiffness (Anti-Bend / Anti-Jitter)
+#### Stiffness (Bending Stiffness / Wobbliness)
 
-How hard it is for the PB to bend and wobble.
+Adjusts how hard it is for the PB to bend (how little it wobbles).
 
-#### Gravity (Strength)
+#### Gravity (Gravity Strength)
 
-How strongly gravity affects the PB.  
-Note: Setting this significantly above the default may cause the chest to collapse unnaturally.
+Adjusts the strength of gravity applied to the PB.  
+Note: Setting this above the default value may cause the shape to break.
 
-#### GravityFalloff (Shape Retention)
+#### GravityFalloff (Shape Retention Against Gravity)
 
-How much the PB maintains its original shape against gravity.  
-The further the bone rotates away from the initial angle, the less the shape is preserved and the more gravity dominates.
+Adjusts how much the PB keeps its shape against gravity.  
+As it moves away from the initial angle, the effect weakens and gravity has more influence.
 
-#### Immobile (Motion Damping)
+#### Immobile (Immobility)
 
-How resistant the PB is to movement (makes it harder to move).  
-Does not affect behavior when you press it by hand with a collider.
+Adjusts how resistant the PB is to movement.  
+It does not affect the behavior when the collider is pressed by hand.
 
-#### ImmobileType
+#### ImmobileType (Immobility Type)
 
-Determines which motion Immobile affects.
+The type of immobility of the PB.  
+With All motion, the Immobile value applies to all motion; with World, it applies to stick movement and jumping.  
+With World, Immobile is forced to 0 for normal motion, so use All motion in most cases.
 
-- **AllMotion**: Applies to all motion.
-- **World**: Applies only when the avatar is moved in world space (e.g., locomotion, jumping).
+#### LimitAngle
 
-With **World**, Immobile is forcibly treated as 0 during normal small motions, so in most cases **AllMotion** is recommended.
-
-#### LimitAngle (Angle Limit)
-
-Maximum angle the PB is allowed to bend.
+Sets the upper limit of the angle the PB can move.
 
 #### LimitRotation (Angle Offset)
 
-Offset for the PB’s movement angle.  
-You can set different values for X/Y/Z, and the same offset is mirrored left/right.
+Sets the offset of the PB’s movable angle.  
+It can be set for X, Y, and Z individually and is applied symmetrically to the left and right.
 
 #### CollisionRadius (Collider Size)
 
-Radius of the PB’s collision sphere.  
-Increasing this makes it easier to touch/hit the chest.
+Sets the size of the collider.
 
-#### AllowCollision (Touch Permission)
+#### AllowCollision (Allow Touching)
 
-Who is allowed to touch Marshmallow PB (self / friends / everyone).
+Sets who is allowed to touch Marshmallow PB (yourself / others).
 
-#### StretchMotion (Squish / Elasticity)
+#### StretchMotion (Stretch Ease)
 
-Controls how much the chest squishes or stretches due to avatar movement (elastic feel).  
-Higher values mean stronger deformation when moving forward/backward, etc.
+Adjusts how easily the PB squishes and stretches due to movement (inertia).  
+With a larger value, the chest deforms more strongly by inertia when moving forward and backward.
 
-#### MaxStretch (Max Extension)
+#### MaxStretch (Maximum Stretch)
 
-Maximum length the PB can stretch.  
-Higher values allow the chest to stretch further when grabbed; 0 disables stretching.
+Sets the maximum stretch amount of the PB.  
+With a larger value, the chest stretches longer when grabbed.
+Setting it to 0 disables stretching.
 
-#### MaxSquish (Max Squish)
+#### MaxSquish (Maximum Squish)
 
-Maximum squish amount.  
-Higher values allow deeper squish; smaller values make it shallower and reduce clothing clipping.  
-Setting it to 0 disables squish.
+Sets the maximum squish amount of the PB.  
+A larger value lets the chest squish deeper; a smaller value makes it shallower and makes clothing clipping less likely.  
+Setting it to 0 disables squishing.
 
-#### AllowGrabbing (Grab Permission)
+#### AllowGrabbing (Allow Grabbing)
 
-Who is allowed to grab Marshmallow PB (self / friends / everyone).
+Sets who is allowed to grab Marshmallow PB (yourself / others).
 
-#### AllowPosing (Pose Lock Permission)
+#### AllowPosing (Allow Posing)
 
-Who is allowed to pose-lock Marshmallow PB (self / friends / everyone).
+Sets who is allowed to pose (fix in place) Marshmallow PB (yourself / others).
 
-#### GrabMovement (Follow Strength)
+#### GrabMovement (Grab Behaviour)
 
-How closely the PB follows your hand while being grabbed.  
-Higher values make it follow the hand more tightly.
+Adjusts how well the PB follows when grabbed and moved.  
+The larger the value, the more closely it follows the hand.
 
-#### SnapToHand (Snap Amount)
+#### SnapToHand (Snap While Grabbing)
 
-How strongly the chest snaps to the hand at the moment of grabbing.  
-If set too high, the movement can feel jerky, so moderate values are recommended.
+Sets whether the PB snaps to the hand when grabbed.
 
-#### GrabCurve (Grab Distance Curve)
+#### Collider
 
-Curve that defines how the chest position changes relative to the hand when grabbed.  
-You can use this to fine-tune the feel when pulling the chest.
+You can set up to 10 colliders that interact with the PB.  
+Some presets set them automatically. (e.g., arm colliders)
 
 ---
 
@@ -162,24 +160,16 @@ src={require('/img/marshmallowPB/setup/InertiaSetting.png').default}
 style={{ width: '80%' }}
 />
 
-Inertia simulates multiple bones to add extra softness and delay to the motion.
+#### Enable Inertia (Inertia / Pseudo Multi-Bone)
 
-#### Inertia Strength
+Enables the Inertia (inertia / pseudo multi-bone) function.  
+When enabled, in addition to the movement of the main bone, a behavior in which the jiggle lingers due to inertia is added.
 
-How strongly the inertia bones move. Higher values make the chest feel softer and more delayed.
+#### Parameters
 
-#### Inertia Follow
-
-How quickly the inertia bones catch up to the main PB motion.  
-Higher values make them follow more quickly (less delay).
-
-#### Inertia Immobile
-
-How resistant the inertia bones are to movement. Similar to PB Immobile but applied to inertia.
-
-#### Inertia Count
-
-Number of inertia bones used. More bones can increase the feeling of softness but also cost more performance.
+Same as PhysBone.  
+How the jiggle lingers is determined by the inertia / pseudo multi-bone PB settings relative to the main bone’s PB settings.  
+In most cases, changing Pull, Momentum, Stiffness, and Immobile is enough.
 
 ---
 
@@ -190,22 +180,28 @@ src={require('/img/marshmallowPB/setup/ParallelBoneSetting.png').default}
 style={{ width: '80%' }}
 />
 
-Parallel Bone controls how much the chest bone tries to keep its angle, adding a sense of weight.
+#### Enable Parallel Bone Function
 
-#### Parallel Strength
+Enables the parallel bone function.  
+When enabled, the breast bones are kept parallel, giving a heavier-feeling movement.
 
-How strongly the chest bone tries to keep a parallel orientation.  
-Higher values make the motion more “weighty” and less likely to tilt.
+#### Vertical Parallelism
 
-#### Parallel Degree
+Sets the vertical parallelism of the breast bones.  
+Because the chest is in wide contact with the torso vertically, a value higher than the horizontal one is appropriate.
 
-How close to perfectly parallel the motion becomes.  
-Values near 0: strongly parallel; values near 1: closer to normal PB rotation.
+#### Horizontal Parallelism
 
-#### Parallel Immobile
+Sets the horizontal parallelism of the breast bones.
 
-How resistant the Parallel Bone motion is to movement.  
-Too high may make the chest feel stiff.
+#### Parallelism Reinforcement During Squish (Vertical)
+
+Sets how much the vertical parallelism is reinforced when the chest is squished.  
+While squished, changes in angle are suppressed and the parallelism is emphasized further.
+
+#### Parallelism Reinforcement During Squish (Horizontal)
+
+Sets how much the horizontal parallelism is reinforced when the chest is squished.
 
 ---
 
@@ -216,15 +212,28 @@ src={require('/img/marshmallowPB/setup/GravitySetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### Chest Sag Ease
+#### Enable Gravity Function
 
-How easily the chest sags when bending forward.  
-Higher values increase sagging; 0 disables sagging.
+Enables the gravity function.  
+When enabled, the chest squishes when the breast bones face up (lying on your back) and sags when they face down.
 
-#### Chest Squish Ease (On Back)
+#### Squishability
 
-How easily the chest squishes when lying on your back.  
-Higher values increase squish; 0 disables this effect.
+Sets the maximum squish of the breast bones caused by gravity.  
+A larger value squishes deeper; at 0 it does not squish.
+
+#### Sagging Tendency
+
+Sets the maximum sag of the breast bones caused by gravity.  
+A larger value stretches longer; at 0 it does not sag.
+
+#### Flow Angle (Squish)
+
+Sets the angle at which the breast bones flow outward when squished by gravity.
+
+#### Flow Angle (Sag)
+
+Sets the angle at which the breast bones move inward when sagging by gravity.
 
 ---
 
@@ -235,25 +244,34 @@ src={require('/img/marshmallowPB/setup/InterferenceSquishSetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### Interference Between Left and Right Chest
+#### Squish Animation Strength
 
-Whether to place colliders so that the avatar’s left and right chests interfere with each other.  
-When on, pressing both together will cause them to squish against each other.
+Adjusts the strength of the chest squish animation.  
+If the chest is large, lower this value to keep it from squishing too much sideways.  
+(Equivalent to the Weight of the Scale Constraint on the breast bones.)
+
+#### Side Compression Animation Strength (When Both Breasts Interact)
+
+Adjusts the strength of the side squish animation when both breasts are pressed together.
+
+#### Breast Interference
+
+Sets whether to place interference colliders between the left and right breasts.
 
 #### Interference Collider Size
 
-Size of the colliders used for interference between left and right chests.
+Sets the size of the colliders used for interference between the left and right breasts.
 
-#### Chest Interference with Other Players
+#### Breast Interference with Other Players
 
-Whether Marshmallow PB should interfere with Marshmallow PB on other players.  
-Can also interact with head or body colliders depending on the setup.  
-This can be toggled from the in‑game menu.
+Sets the function that makes the chest interfere with other players’ Marshmallow PB.  
+Besides the chest, it can also interfere with the default head collider.  
+It can also be turned on and off from the menu.
 
 #### Floor Collider
 
-Whether the chest should collide with the floor collider.  
-When enabled, the chest will squish when lying prone, etc.
+Sets whether to interfere with the floor collider.  
+The chest will squish when lying face down, for example.
 
 ---
 
@@ -264,27 +282,27 @@ src={require('/img/marshmallowPB/setup/AntiPenetrationSetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### LimitColliderPosition (Squish Limit Position)
+#### Position of the Compression Limit Collider
 
-Position of the collider that limits how far the chest can squish.  
-Higher values make it harder to squish deeply.  
-This is added on top of normal PB squish and gravity squish, and is mainly for preventing clipping with clothes.
+Sets the position of the collider that limits squishing.  
+The larger the value, the harder it is to squish.  
+The normal squish of the breast bones and the squish from gravity add up, so this collider is placed to prevent clipping.
 
 #### Anti-Penetration System
 
 Enables the anti-penetration system.  
-Both chest bones will follow each other, reducing clipping where only one side moves.
+Both breast bones follow each other, preventing clipping caused by only one side moving.  
+It can also be turned on and off from the menu.
 
 #### Disable Squish Function
 
-Completely disables Marshmallow PB’s squish function.  
-Can also be toggled from the in‑game menu.  
-Use this if you want to prioritize avoiding clipping over deformation.
+Disables the squish function of Marshmallow PB.  
+It can also be turned on and off from the menu.
 
-#### Rotation When Both Chests Interfere
+#### Rotation Function (When Both Breasts Interact)
 
-Enables a small rotation when both chests interfere.  
-When both chests are squished together, the bones rotate slightly outward to reduce clipping.
+Enables the rotation function when both breasts interact.  
+When both breasts are pressed together, the bones are rotated slightly inward to prevent clipping.
 
 ---
 
@@ -295,21 +313,15 @@ src={require('/img/marshmallowPB/setup/MenuSetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### Generate Menu for Marshmallow PB
+#### Generate Menu for MarshmallowPB
 
-Generates an EX menu for Marshmallow PB.  
-The menu lets you toggle:
+Generates the control menu for Marshmallow PB.  
+You can turn “Breast Interaction with Other Players”, “Penetration Prevention System”, “Disable Compression Function”, “Switch to Normal PB”, and “Disable PB” on and off.
 
-- Chest Interference with Other Players
-- Anti-Penetration System
-- Disable Squish Function
-- Switch to Normal PB
-- Disable PB
+#### Menu Install Destination (if changing)
 
-#### Menu Install Destination (Optional)
-
-Changes where the menu is installed in your avatar’s menu tree.  
-If nothing is specified, it is added to the top level.
+Lets you change where the menu is installed.  
+If not specified, it is added to the top level.
 
 ---
 
@@ -320,29 +332,29 @@ src={require('/img/marshmallowPB/setup/AdvancedSetting.png').default}
 style={{ width: '80%' }}
 />
 
-#### Apply Preset Based on Chest Bone
+#### Apply preset using chest bone as the base
 
-Applies the preset using the chest bone as the origin.  
-Because it uses the relative position from the chest bone, it continues to work even if you change the avatar’s proportions or position in Unity.  
-If you make large bone-structure changes in Blender, etc., treat the avatar as unsupported and set it up manually.
+Applies the preset using the chest bone as the reference.  
+Because it uses the position relative to the chest bone, the preset applies correctly even if you change the avatar’s body shape or position in Unity.  
+If the bones have been changed significantly in Blender or similar, set it up as an unsupported avatar.
 
 #### Use This Object’s Transform as Offset
 
-Uses the position of `marshmallow_PB_Setup` as an offset for Marshmallow PB’s position, rotation, and scale.  
-For example, if the avatar’s body is moved upward by heels, the default preset may cause Marshmallow PB to drift.  
-Turn this on and move `marshmallow_PB_Setup` up by the same amount to correct it.  
-In many cases, “Apply Preset Based on Chest Bone” is enough; if it still drifts, adjust using this option.
+Uses the position of marshmallow_PB_Setup as the offset for Marshmallow PB’s position, rotation, and scale.  
+If the avatar is moved upward by heels or similar, the position of Marshmallow PB shifts with a normal preset.  
+In that case, turn this on and move marshmallow_PB_Setup upward by the same amount.  
+In most cases “Apply preset using chest bone as the base” is enough, but if the position is still off, you can adjust it with this function.
 
-#### Remove All PB Under This Bone
+#### Delete All Child PBs
 
-Deletes all PB components under the specified chest bone.  
-Normally only the PB directly under the chest bone is removed, but if an unsupported avatar has a complex structure, enable this option.
+Deletes all PBs under the specified breast bones.  
+Normally only the PB directly on the breast bones is deleted, but turn this option on if the structure is complex, such as on an unsupported avatar.
 
-#### Apply Only Squish Function (Use Original PB)
+#### Apply Squish Function Only (Use Original PB)
 
-Keeps the avatar’s original PB and applies only Marshmallow PB’s squish function.  
-In this mode, Marshmallow PB’s jiggle is disabled and only the original PB’s motion is used.  
-If you use this, turn off **Allow Grabbing** on the original PB.
+Keeps the avatar’s original PB and applies only the squish function of Marshmallow PB.  
+In this case, the jiggle function of Marshmallow PB is disabled and the original PB is used as is.  
+When using this setting, turn off Allow Grabbing on the original PB.
 
 ---
 
@@ -355,15 +367,15 @@ style={{ width: '80%' }}
 
 #### Import
 
-Reads a PB code string and applies it to the PB settings.  
-The code stores the settings of PhysBone, Inertia, and Parallel Bone that affect jiggle (excluding angle limits, permissions, etc.).
+Loads the entered PB code and applies it to the PB settings.  
+The PB settings hold the PhysBone, Inertia, and Parallel Bone settings that affect how the chest jiggles. (Angle limits, touch permissions, etc. are excluded.)
 
 #### Export
 
-Converts the current PB settings into a PB code string.  
-You can share this code to easily share Marshmallow PB settings via SNS, etc.
+Converts the current PB settings into a PB code.  
+By sharing this code, you can easily share your Marshmallow PB settings.
 
 #### Save
 
 Saves the current PB settings as a PB preset.  
-The saved preset is added to the PB Preset list.
+The saved settings are added to the PB Preset list.

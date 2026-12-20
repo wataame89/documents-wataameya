@@ -25,7 +25,12 @@ If it does not work in Unity, there may be an issue with the avatar.
 If it works in Unity but not in VRChat, there may be a problem with the VRChat settings.
 
 - If Avatar Interact > Self Interact (a setting preventing your own PhysBones from being touched) in VRChat’s settings is turned off, you cannot touch it yourself. (Reference: [Official Documentation](https://docs.vrchat.com/docs/permissions-and-settings))
-- It will not work if you use the VRChat avatar scaling feature. Please use the default size. (From ver2.3.0 onward, it works with avatar scaling.)
+- In ver2.2.1 and earlier, it does not work when VRChat avatar scaling is used. Update to ver2.3.0 or later, or use the default size.
+
+### The error “ArgumentNullException: Value cannot be null. Parameter name: source” appears
+
+This occurs when the Materials of a mesh you set have an empty (None) slot.  
+Put a material in the empty slot, or remove the slot.
 
 ### I can touch it, but my friend cannot
 
@@ -86,6 +91,9 @@ style={{ width: '400px' }}
 
 When Motchiri Shader and other avatars with many contacts gather in a dense area, the Motchiri Shader may fail to function correctly due to multiple contacts overlapping.  
 This is a bug on VRChat’s side, where contact parameters are initialized, causing this phenomenon.
+
+SPS generates many contacts, so using it together makes this issue more likely to occur.  
+There is no fundamental fix, but setting up the penetrator with DPS seems to work relatively stably.
 
 ---
 

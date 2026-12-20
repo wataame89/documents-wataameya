@@ -26,7 +26,12 @@ Unity 상에서 작동하지 않을 경우, 아바타에 문제가 있을 가능
 Unity에서는 작동하지만 VRChat에서만 작동하지 않는 경우, VRChat 측 설정 문제일 수 있습니다.
 
 - VRChat 설정에서 Avatar Intaract > Self Intaract(자기 PB를 만질 수 없게 하는 설정)가 꺼져 있으면 자기 자신은 만질 수 없습니다. ([공식 문서](https://docs.vrchat.com/docs/permissions-and-settings) 참조)
-- VRChat의 아바타 스케일링을 사용하면 작동하지 않습니다. 기본 크기로 이용해주세요. (ver2.3.0 이후에는 작동하도록 변경)
+- ver2.2.1 이전에서는 VRChat의 아바타 스케일링을 사용하면 작동하지 않습니다. ver2.3.0 이후로 업데이트하거나, 기본 크기로 이용해 주세요.
+
+### 「ArgumentNullException: Value cannot be null. Parameter name: source」 에러가 표시됨
+
+설정한 메시의 Materials에 빈(None) 슬롯이 있는 경우에 발생합니다.  
+빈 슬롯에 머티리얼을 넣거나, 슬롯을 삭제해 주세요.
 
 ### 본인은 만질 수 있지만 친구가 만질 수 없음
 
@@ -86,6 +91,9 @@ style={{ width: '400px' }}
 
 여러 아바타가 밀집하여 Contact가 다수 겹칠 경우, 모치리 셰이더가 정상 작동하지 않는 현상이 보고되었습니다.  
 이는 VRChat 측의 버그로, Contact 파라미터가 초기화되는 데 기인합니다.
+
+SPS는 Contact가 많이 생성되기 때문에, 함께 사용하면 이 문제가 일어나기 쉬워집니다.  
+근본적인 해결 방법은 없지만, 페네트레이터(막대)를 DPS로 설정하면 비교적 안정적으로 동작하는 것 같습니다.
 
 ---
 

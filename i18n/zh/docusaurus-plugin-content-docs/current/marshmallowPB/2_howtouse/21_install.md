@@ -17,15 +17,17 @@
 
 #### 安装 Marshmallow PB
 
-5. 将[最新版 Marshmallow PB](https://wataame89.booth.pm/items/4511536) 导入项目。
+5. 将[最新版 Marshmallow PB](https://wataame89.booth.pm/items/4511536) 导入项目。  
+   如果是追加预设 ⓪・① 的头像，请在本体之后再导入追加预设。（参阅[支持的头像](../1_intro.md#支持的头像)）
 6. 在层级视图中右键头像，选择 “wataameya → MarshmallowPB”。
 7. 在生成的 `marshmallow_PB_Setup` 对象中选择头像预设。
 8. 在 Unity 顶部菜单中选择 “Tools → Gesture Manager Emulator”。
 9. 运行 Gesture Manager，如果 Marshmallow PB 能正常晃动，则安装完成。
 
 :::caution
-如果头像上已经安装了 **Marshmallow PB ver2.0.0 或更早版本**，请先进行参数初始化。  
+如果头像上已经安装了 **早于 ver2.0.0 的 Marshmallow PB**，请先进行参数初始化。  
 若跳过该步骤，系统将无法正常运行。  
+更新 Marshmallow PB 时，请参阅[「Q&A」中的「想更新 Marshmallow PB」](../4_QA.md#想更新-marshmallow-pb)。  
 若仍然不能正确工作，请参考[「出现问题时」](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/trouble)或[「Q&A」](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/QA)。
 :::
 
@@ -53,7 +55,7 @@
     （运行时该胶囊碰撞体会被隐藏，并生成另一组用于运行时的碰撞体；位置轻微偏移属于正常现象。）
 
 :::caution
-若仍然无法顺利设置，请先参阅「Q&A」或「出现问题时」。  
+若仍然无法顺利设置，请先参阅[「出现问题时」](../3_trouble.md)或[「Q&A」](../4_QA.md)。  
 特别是**若没有删除头像原本的胸部 PhysBone 组件**，极易导致异常，请务必确认已删除。
 :::
 

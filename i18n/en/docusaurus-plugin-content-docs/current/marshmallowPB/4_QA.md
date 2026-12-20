@@ -45,7 +45,8 @@ Follow [“If Your Avatar Is Not Supported” in “Installation”](./2_howtous
 
 Delete the marshmallow_PB folder once, then import the latest version. (This is especially important when updating from a beta version.)  
 If you use Additional Presets, import them again after the main package.  
-When moving from ver1.7 or earlier, you also need to press “Parameter Initialization” in marshmallow_PB_Setup.
+When moving from ver1.7 or earlier, you also need to press “Parameter Initialization” in marshmallow_PB_Setup.  
+Note: PB presets saved with “Save” inside the marshmallow_PB folder are deleted together with it. If you need them, note down the code with “Export” first.
 
 ### Adjusting the Position or Size of the Collider
 
@@ -55,7 +56,7 @@ If you want to adjust it, set it up without a preset as an unsupported avatar; y
 ### The Chest Shakes Violently When Touching Another Player
 
 Because of how chest interference with other players currently works, some jitter is unavoidable.  
-If it bothers you, turn off “Chest Interference with Other Players.” (You can also turn it off from the menu in VRChat.)
+If it bothers you, turn off “Breast Interference with Other Players.” (You can also turn it off from the menu in VRChat.)
 
 ### Changing the Size of Marshmallow PB in VRChat
 
@@ -65,7 +66,7 @@ Due to how Marshmallow PB works, it’s not possible to change its size in VRCha
 
 Because only one Marshmallow PB can be introduced, you cannot use it on both the chest and butt at the same time.
 
-### Want to Squish It with Both Players’ Arms
+### Squishing Marshmallow PB with Your Upper Arms
 
 On some avatars, colliders derived from the avatar’s own upper arms may already be set by presets.  
 If you want to configure this yourself, add PB colliders to both upper arms and register those colliders in Marshmallow PB’s PhysBone Collider list.
@@ -74,7 +75,7 @@ If you want to configure this yourself, add PB colliders to both upper arms and 
 
 #### If it stretches too much when bending forward:
 
-Reduce the value of “How easily the chest sags” in the setup so that it doesn’t stretch as much.
+Reduce the value of “Sagging Tendency” in the configuration panel so that it doesn’t stretch as much.
 
 #### If it stretches too much when pulled:
 
@@ -82,11 +83,15 @@ You can reduce the PhysBone/MaxStretch value to address this.
 
 ### Want to Fix Marshmallow PB in Place Like a Normal PB
 
-Due to the internal structure of Marshmallow PB, it cannot be fixed in place the way a standard PhysBone can.
+You can set this with “AllowPosing (Allow Posing)” under PhysBone Setting in the configuration panel. (The default is FALSE.)
+
+### Stopping Marshmallow PB Completely
+
+Turn off the “marshmallow_PB” object generated under the avatar with an animation, and it will stop working.
 
 ### Selling an Avatar with Marshmallow PB Pre-Installed
 
-This is **not permitted** under the usage rules.
+This is **not permitted** under the usage rules. (See [“License”](./7_licence.md).)
 
 ### Reverting an Avatar That Has Marshmallow PB Installed
 

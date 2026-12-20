@@ -29,14 +29,14 @@ ver2.0.0 以降では Modular Avatar の[Non-Destructive Modular Framework(NDMF)
 
 ### 対応アバター
 
-あまなつ Amanatsu、あのん Anon、カルキア Carukia、シエル Ciel、ハオラン Haoran、イメリス Imeris、カリン Karin、桔梗 Kikyo、ここあ Kokoa、狐雪 Koyuki、リーファ Leefa、響狐リク Liqu、ルルリア Luruleah、まりえる Mariel、舞夜 Maya、メリノ Merino、竜胆 Rindo、ルシナ Rushina、セレスティア Selestria、ティコ Tycho、うるる Ururu、ウルフェリア Wolferia、チセ Chise、AA_body、アッシュ Ash、セフィラ Sephira、エリンニヤ Elinyaa、いぬいぬ Inuinu、ナユ Nayu、RadDollV2、レイニィ Rainy、リアアリス RearAlice、ラスク Rusk、シノノメ Shinonome、ソラハ Soraha、TETRA、幽狐さん Yuukosan、ゾメ Zome、京狐 Kyoko、ルーシュカ Rushka、LSbody、リミリア limilia、ラリィ Ruary、リリシア Lilithia、モナ Mona、めいゆん Meiyun、萌 Moe、ディエス DiEZ、狐薄 kohaku、ライム Lime、ルキフェル Lucifer、マヌカ Manuka、シフォン Chiffon、デルタフレア DELTAFLAIR、くろなつ Kuronatu、ラシューシャ Lasyusha、リルモワ Liloumois、瑞希 Mizuki、ルルネ Rurune、森羅 Sinra、しお Sio、卯月 Uzuki、ヴェール Velle、龍のヨルちゃん Yollchang、愛莉 Airi、しなの Shinano、ミルティナ Milltina、イチゴ Ichigo、りりか Ririka、真央 Mao
+あまなつ Amanatsu、あのん Anon、カルキア Carukia、シエル Ciel、ハオラン Haoran、イメリス Imeris、カリン Karin、桔梗 Kikyo、ここあ Kokoa、狐雪 Koyuki、リーファ Leefa、響狐リク Liqu、ルルリア Luruleah、まりえる Mariel、舞夜 Maya、メリノ Merino、竜胆 Rindo、ルシナ Rushina、セレスティア Selestia、ティコ Tycho、うるる Ururu、ウルフェリア Wolferia、チセ Chise、AA_body、アッシュ Ash、セフィラ Sephira、エリンニヤ Elinyaa、いぬいぬ Inuinu、ナユ Nayu、RadDollV2、レイニィ Rainy、リアアリス RearAlice、ラスク Rusk、シノノメ Shinonome、ソラハ Soraha、TETRA、幽狐さん Yuukosan、ゾメ Zome、京狐 Kyoko、ルーシュカ Rushka、LSbody、リミリア limilia、ラリィ Ruary、リリシア Lilithia、モナ Mona、めいゆん Meiyun、萌 Moe、ディエス DiEZ、狐薄 kohaku、ライム Lime、ルキフェル Lucifer、マヌカ Manuka、シフォン Chiffon、デルタフレア DELTAFLAIR、くろなつ Kuronatu、ラシューシャ Lasyusha、リルモワ Liloumois、瑞希 Mizuki、ルルネ Rurune、森羅 Sinra、しお Sio、卯月 Uzuki、ヴェール Velle、龍のヨルちゃん Yollchang、愛莉 Airi、しなの Shinano、ミルティナ Milltina、イチゴ Ichigo、りりか Ririka、真央 Mao
 
 ### 注意
 
 - Quest 版 VRChat には対応していません。
 - リアル影システムなどの lilToon カスタムシェーダーとの併用はできません。
 - デフォルトの人差し指のコライダーはカプセルコライダーのため、ズレる場合があります。
-- VRChat のアバタースケーリングを使用している場合は、動作しません。デフォルトのサイズでご利用ください。(ver2.3.0 以降、動作するように変更)
+- ver2.2.1 以前では、VRChat のアバタースケーリングを使用している場合は動作しません。(ver2.3.0 以降は動作します)
 - テッセレーション(ハイポリ化)を使用するため、処理が重くなります。気になる方は分割数を減らすか、無効化して下さい。
 - Unity のバージョンは 2022.3.22f1 のみサポートしています。
 - mac 環境ではエラーが起きるため、対応していません。

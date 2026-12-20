@@ -30,14 +30,14 @@ ver2.0.0 이후에는 Modular Avatar의 [Non-Destructive Modular Framework(NDMF)
 
 ### 지원 아바타
 
-Amanatsu, Anon, Carukia, Ciel, Haoran, Imeris, Karin, Kikyo, Kokoa, Koyuki, Leefa, Liqu, Luruleah, Mariel, Maya, Merino, Rindo, Rushina, Selestria, Tycho, Ururu, Wolferia, Chise, AA_body, Ash, Sephira, Elinyaa, Inuinu, Nayu, RadDollV2, Rainy, RearAlice, Rusk, Shinonome, Soraha, TETRA, Yuukosan, Zome, Kyoko, Rushka, LSbody, limilia, Ruary, Lilithia, Mona, Meiyun, Moe, DiEZ, kohaku, Lime, Lucifer, Manuka, Chiffon, DELTAFLAIR, Kuronatu, Lasyusha, Liloumois, Mizuki, Rurune, Sinra, Sio, Uzuki, Velle, Yollchang, Airi, Shinano, Milltina, Ichigo, Ririka, Mao
+Amanatsu, Anon, Carukia, Ciel, Haoran, Imeris, Karin, Kikyo, Kokoa, Koyuki, Leefa, Liqu, Luruleah, Mariel, Maya, Merino, Rindo, Rushina, Selestia, Tycho, Ururu, Wolferia, Chise, AA_body, Ash, Sephira, Elinyaa, Inuinu, Nayu, RadDollV2, Rainy, RearAlice, Rusk, Shinonome, Soraha, TETRA, Yuukosan, Zome, Kyoko, Rushka, LSbody, limilia, Ruary, Lilithia, Mona, Meiyun, Moe, DiEZ, kohaku, Lime, Lucifer, Manuka, Chiffon, DELTAFLAIR, Kuronatu, Lasyusha, Liloumois, Mizuki, Rurune, Sinra, Sio, Uzuki, Velle, Yollchang, Airi, Shinano, Milltina, Ichigo, Ririka, Mao
 
 ### 주의
 
 - Quest 버전 VRChat에는 대응하지 않습니다.
 - 리얼 그림자 시스템 등 lilToon 커스텀 셰이더와는 병용할 수 없습니다.
 - 기본 검지 콜라이더는 캡슐형이므로 위치가 어긋날 수 있습니다.
-- VRChat에서 아바타 스케일링을 사용할 경우 작동하지 않습니다. 기본 크기로 이용해주세요. (ver2.3.0 이후에는 작동하도록 변경)
+- ver2.2.1 이전에서는 VRChat의 아바타 스케일링을 사용하면 작동하지 않습니다. (ver2.3.0 이후에는 작동합니다)
 - 테셀레이션(하이폴리화)을 사용하므로 부하가 큽니다. 신경 쓰인다면 세분화 단계를 낮추거나 비활성화하세요.
 - Unity 2022.3.22f1만 지원합니다.
 - mac 환경은 오류가 발생하므로 지원하지 않습니다.

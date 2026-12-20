@@ -17,15 +17,17 @@ The installation videos are recorded for ver1.7.0, but the setup procedure is th
 
 #### Installing Marshmallow PB
 
-5. Import the [latest version of Marshmallow PB](https://wataame89.booth.pm/items/4511536).
+5. Import the [latest version of Marshmallow PB](https://wataame89.booth.pm/items/4511536).  
+   For avatars in Additional Preset ⓪ or ①, also import the Additional Preset after the main package. (See [Supported Avatars](../1_intro.md#supported-avatars).)
 6. Right-click on your avatar, then select “wataameya → MarshmallowPB.”
 7. Set the avatar preset in the generated `marshmallow_PB_Setup`.
 8. From the top menu bar, select “Tools → Gesture Manager Emulator.”
 9. Run Gesture Manager, and if Marshmallow PB moves normally, you are done.
 
 :::caution
-If your avatar already has **Marshmallow PB ver2.0.0 or earlier** installed, please initialize the parameters first.  
+If your avatar already has **a version of Marshmallow PB earlier than ver2.0.0** installed, please initialize the parameters first.  
 If you skip this, it will not work correctly.  
+When updating Marshmallow PB, see [“Updating Marshmallow PB” in “Q&A”](../4_QA.md#updating-marshmallow-pb).  
 If it still does not work correctly, see [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/trouble) or [“Q&A”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/QA).
 :::
 
@@ -52,7 +54,7 @@ If it still does not work correctly, see [“If You Run into Trouble”](https:/
     (When starting, the capsule collider disappears and is replaced by a different collider. It may shift slightly, but that’s normal.)
 
 :::caution
-If you can’t set it properly, refer to “Q&A” or “If You Run into Trouble.”  
+If you can’t set it properly, refer to [“If You Run into Trouble”](../3_trouble.md) or [“Q&A”](../4_QA.md).  
 In particular, **not removing the avatar’s original chest PhysBone** is a common cause of issues, so be sure you’ve removed it.
 :::
 

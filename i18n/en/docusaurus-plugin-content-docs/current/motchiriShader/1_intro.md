@@ -29,14 +29,14 @@ Starting from ver2.0.0, thanks to support for Modular Avatar’s [Non-Destructiv
 
 ### Supported Avatars
 
-Amanatsu, Anon, Carukia, Ciel, Haoran, Imeris, Karin, Kikyo, Kokoa, Koyuki, Leefa, Liqu, Luruleah, Mariel, Maya, Merino, Rindo, Rushina, Selestria, Tycho, Ururu, Wolferia, Chise, AA_body, Ash, Sephira, Elinyaa, Inuinu, Nayu, RadDollV2, Rainy, RearAlice, Rusk, Shinonome, Soraha, TETRA, Yuukosan, Zome, Kyoko, Rushka, LSbody, limilia, Ruary, Lilithia, Mona, Meiyun, Moe, DiEZ, kohaku, Lime, Lucifer, Manuka, Chiffon, DELTAFLAIR, Kuronatu, Lasyusha, Liloumois, Mizuki, Rurune, Sinra, Sio, Uzuki, Velle, Yollchang, Airi, Shinano, Milltina, Ichigo, Ririka, Mao
+Amanatsu, Anon, Carukia, Ciel, Haoran, Imeris, Karin, Kikyo, Kokoa, Koyuki, Leefa, Liqu, Luruleah, Mariel, Maya, Merino, Rindo, Rushina, Selestia, Tycho, Ururu, Wolferia, Chise, AA_body, Ash, Sephira, Elinyaa, Inuinu, Nayu, RadDollV2, Rainy, RearAlice, Rusk, Shinonome, Soraha, TETRA, Yuukosan, Zome, Kyoko, Rushka, LSbody, limilia, Ruary, Lilithia, Mona, Meiyun, Moe, DiEZ, kohaku, Lime, Lucifer, Manuka, Chiffon, DELTAFLAIR, Kuronatu, Lasyusha, Liloumois, Mizuki, Rurune, Sinra, Sio, Uzuki, Velle, Yollchang, Airi, Shinano, Milltina, Ichigo, Ririka, Mao
 
 ### Notes
 
 - Not compatible with the Quest version of VRChat.
 - Cannot be used together with lilToon custom shaders such as real shadow systems.
 - The default index-finger collider is capsule-shaped, so there may be misalignment.
-- It will not work if you are using VRChat avatar scaling. Please use it at the default size. (From ver2.3.0 onward, it works with avatar scaling.)
+- In ver2.2.1 and earlier, it does not work when VRChat avatar scaling is used. (It works from ver2.3.0 onward.)
 - Because tessellation (high poly) is used, the performance load is heavier. If it bothers you, reduce the subdivision level or disable it.
 - Only Unity version 2022.3.22f1 is supported.
 - It is not supported on mac environments due to errors.
