@@ -65,5 +65,20 @@ ver2.0.2 (2024/9/29)
 ・Fixed an issue where mesh normals were not calculated properly on some avatars if the mesh had no tangents (now calculates if tangents are missing).
 ・Shader is now overwritten directly in the material.
 ・The mask’s RGB now corresponds to the XYZ axes.
+ver2.1.0 (2025/2/9)
+・Added more supported avatars (Milltina).
+・Fixed an issue where the material’s shader did not revert from Motchiri Shader after exiting Play mode, so the installation was not actually non-destructive.
+・Added a Matcap for Motchiri Shader.
+・Fixed an issue where the contact adjustment parameters did not work.
+ver2.2.0 (2025/7/25)
+・Fixed an error that occurred with lilToon ver2.0.0 or later.
+・Fixed an issue where it could not be set up on material variants.
+・Moved the window menu to Tools/wataameya.
+・Removed debug logs.
+ver2.2.1 (2025/8/23)
+・Added more supported avatars (Ichigo).
+ver2.3.0 (2025/9/10)
+・Added more supported avatars (Ririka, Mao).
+・The shader now keeps working even if you change your avatar size in VRChat.
 ```
 

@@ -1,6 +1,8 @@
 
 # Changelog
 
+### Main Package
+
 ```
 ver1.0 (2023/2/4)
 ver1.1 (2023/2/5)
@@ -98,5 +100,53 @@ ver1.7.14 (2024/09/29)
 ・Fixed a bug causing left-right differences in chest sagging.
 ver1.7.15 (2025/01/04)
 ・Added supported avatars (Chocolat, Ririka).
+ver1.7.16 (2025/01/30)
+・Added supported avatars (Milltina).
+ver1.7.17 (2025/03/18)
+・Added supported avatars (Milfy).
+・Moved the window menu to Tools/wataameya.
+ver1.7.18 (2025/08/29)
+・Added supported avatars (Ichigo).
+ver2.0.0 (2025/11/29)
+・New jiggle system (Inertia).
+・Side-squish function.
+・Anti-penetration function.
+・Enhanced gravity function.
+・PB settings sharing function.
+・Added supported avatars (Eku, Mao, Pmma, Rinasciita).
+ver2.0.1 (2025/11/29)
+・Fixed part of the language file.
+ver2.0.2 (2025/11/29)
+・Fixed an issue that occurred when updating from the beta version.
+ver2.0.3 (2025/11/30)
+・Fixed a bug where the “Rurune (Breast_big_mizuki)” preset in DLC ① did not work properly.
+・Fixed an issue where components derived from Marshmallow PB were not counted correctly.
+ver2.0.4 (2025/12/17)
+・An error is now shown when the XYZ scale of the position-adjustment collider is not uniform.
+・Fixed a bug where the chest could not be stretched when “Chest Interference with Other Players” was turned on.
+・Fixed an error (Broken text PPtr…) that appeared in the console on import.
+ver2.0.5 (2026/5/9)
+・Added supported avatars (Mayo).
+・Fixed the UI of the avatar search screen.
+```
+
+### Additional Preset Vol.0 (⓪)
+
+```
+v1 (2025/12/13)
+・Separated the version numbering from the main package. (Marshmallow_PB_ver2.0.5_DLC0 → Marshmallow_PB_DLC0_v1)
+v2 (2025/12/24)
+・Added support for Kaya, Ramune, and Rokona.
+```
+
+### Additional Preset Vol.1 (①)
+
+```
+v1 (2025/12/13)
+・Released.
+v2 (2026/5/9)
+・Added supported avatars (3+1, Riru).
+v3 (2026/9/20)
+・Added supported avatars (Caprilina, Misaki, Kaguya, Yumeka).
 ```
 

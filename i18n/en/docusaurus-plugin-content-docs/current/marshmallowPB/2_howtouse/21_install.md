@@ -46,7 +46,8 @@ If it still does not work correctly, see [“If You Run into Trouble”](https:/
 9. Under `marshmallow_PB_Setup`, enable “For Unsupported Avatar/marshmallow_PB_L.”
 10. Check the position of the green capsule collider. If invisible, click “Gizmos” at the top of the Scene view.
 11. Move/scale the capsule collider to the left chest area of the avatar. As a reference, from a direct side view, position the pivot (the point you move on the XYZ axes) at the curve boundary (red line) of the chest.
-12. Adjust the scale so the capsule collider fits within the chest.
+12. Adjust the scale so the capsule collider fits within the chest.  
+    Keep the X, Y, and Z scale values the same. (From ver2.0.4 onward, an error is shown if they differ.)
 13. Run Gesture Manager, and if it works normally, you’re done.  
     (When starting, the capsule collider disappears and is replaced by a different collider. It may shift slightly, but that’s normal.)
 

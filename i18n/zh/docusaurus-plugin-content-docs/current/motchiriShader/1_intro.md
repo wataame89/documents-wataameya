@@ -30,14 +30,14 @@ style={{ width: '300px' }}
 
 ### 支持的 Avatar
 
-あまなつ Amanatsu、あのん Anon、カルキア Carukia、シエル Ciel、ハオラン Haoran、イメリス Imeris、カリン Karin、桔梗 Kikyo、ここあ Kokoa、狐雪 Koyuki、リーファ Leefa、響狐リク Liqu、ルルリア Luruleah、まりえる Mariel、舞夜 Maya、メリノ Merino、竜胆 Rindo、ルシナ Rushina、セレスティア Selestria、ティコ Tycho、うるる Ururu、ウルフェリア Wolferia、チセ Chise、AA_body、アッシュ Ash、セフィラ Sephira、エリンニヤ Elinyaa、いぬいぬ Inuinu、ナユ Nayu、RadDollV2、レイニィ Rainy、リアアリス RearAlice、ラスク Rusk、シノノメ Shinonome、ソラハ Soraha、TETRA、幽狐さん Yuukosan、ゾメ Zome、京狐 Kyoko、ルーシュカ Rushka、LSbody、リミリア limilia、ラリィ Ruary、リリシア Lilithia、モナ Mona、めいゆん Meiyun、萌 Moe、ディエス DiEZ、狐薄 kohaku、ライム Lime、ルキフェル Lucifer、マヌカ Manuka、シフォン Chiffon、デルタフレア DELTAFLAIR、くろなつ Kuronatu、ラシューシャ Lasyusha、リルモワ Liloumois、瑞希 Mizuki、ルルネ Rurune、森羅 Sinra、しお Sio、卯月 Uzuki、ヴェール Velle、龍のヨルちゃん Yollchang、愛莉 Airi、しなの Shinano
+あまなつ Amanatsu、あのん Anon、カルキア Carukia、シエル Ciel、ハオラン Haoran、イメリス Imeris、カリン Karin、桔梗 Kikyo、ここあ Kokoa、狐雪 Koyuki、リーファ Leefa、響狐リク Liqu、ルルリア Luruleah、まりえる Mariel、舞夜 Maya、メリノ Merino、竜胆 Rindo、ルシナ Rushina、セレスティア Selestria、ティコ Tycho、うるる Ururu、ウルフェリア Wolferia、チセ Chise、AA_body、アッシュ Ash、セフィラ Sephira、エリンニヤ Elinyaa、いぬいぬ Inuinu、ナユ Nayu、RadDollV2、レイニィ Rainy、リアアリス RearAlice、ラスク Rusk、シノノメ Shinonome、ソラハ Soraha、TETRA、幽狐さん Yuukosan、ゾメ Zome、京狐 Kyoko、ルーシュカ Rushka、LSbody、リミリア limilia、ラリィ Ruary、リリシア Lilithia、モナ Mona、めいゆん Meiyun、萌 Moe、ディエス DiEZ、狐薄 kohaku、ライム Lime、ルキフェル Lucifer、マヌカ Manuka、シフォン Chiffon、デルタフレア DELTAFLAIR、くろなつ Kuronatu、ラシューシャ Lasyusha、リルモワ Liloumois、瑞希 Mizuki、ルルネ Rurune、森羅 Sinra、しお Sio、卯月 Uzuki、ヴェール Velle、龍のヨルちゃん Yollchang、愛莉 Airi、しなの Shinano、ミルティナ Milltina、イチゴ Ichigo、りりか Ririka、真央 Mao
 
 ### 注意事项
 
 - 不支持 Quest 版 VRChat。
 - 无法与使用真实阴影系统等 lilToon 的自定义着色器同时并用。
 - 默认食指碰撞体是胶囊碰撞体，可能会存在偏移。
-- 若使用 VRChat 的 Avatar 缩放功能，则无法正常工作。请在默认大小下使用。
+- 若使用 VRChat 的 Avatar 缩放功能，则无法正常工作。请在默认大小下使用。（ver2.3.0 及以后已改为可以正常工作）
 - 使用细分（高多边形化）功能会增加系统负担。若觉得卡顿，请减少细分次数或将其关闭。
 - 仅支持 Unity 2022.3.22f1 版本。
 - 在 mac 环境下会报错，因此不提供支持。

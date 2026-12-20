@@ -26,7 +26,7 @@ Unity 상에서 작동하지 않을 경우, 아바타에 문제가 있을 가능
 Unity에서는 작동하지만 VRChat에서만 작동하지 않는 경우, VRChat 측 설정 문제일 수 있습니다.
 
 - VRChat 설정에서 Avatar Intaract > Self Intaract(자기 PB를 만질 수 없게 하는 설정)가 꺼져 있으면 자기 자신은 만질 수 없습니다. ([공식 문서](https://docs.vrchat.com/docs/permissions-and-settings) 참조)
-- VRChat의 아바타 스케일링을 사용하면 작동하지 않습니다. 기본 크기로 이용해주세요.
+- VRChat의 아바타 스케일링을 사용하면 작동하지 않습니다. 기본 크기로 이용해주세요. (ver2.3.0 이후에는 작동하도록 변경)
 
 ### 본인은 만질 수 있지만 친구가 만질 수 없음
 

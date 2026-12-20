@@ -27,7 +27,8 @@ style={{ width: '80%' }}
 #### Preset
 
 Select an avatar preset.  
-If you have many presets and can’t find yours, click the ▼ button to expand the list.
+If you have many presets and can’t find yours, click the ▼ button to expand the list.  
+From ver2.0.5 onward, you can type an avatar name into the search box of the list to narrow it down.
 
 #### Chest Bone
 

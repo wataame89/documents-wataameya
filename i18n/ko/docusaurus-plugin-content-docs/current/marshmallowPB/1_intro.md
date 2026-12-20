@@ -50,16 +50,22 @@ ver2.0에서는 내부 시스템을 전면 개편하고, 설정 항목을 재정
 
 ### 대응 아바타
 
-**기본 동봉 아바타**  
-Maya, Kikyo, Selestia, Moe, Manuka, Airi, Shinano, Milltina, Ichigo, Lumina
+**기본 대응 (기본 팩 / Basic Pack)**  
+Maya, Kikyo, Selestia, Moe, Manuka, Airi, Shinano, Milltina, Ichigo, Lumina, Mayo
 
-**DLC 대응 A(ver1.0 이상)**  
-Inaba, Imeris, Kokoa, Rindo, Tuberose, Rushka, Yugi Miyo, Chise, Kuronatu, Moe, Shinra, Uzuki, Lime, Velle, Manuka, Anon, Leefa, Satarina 종족의 메이드, Hakua, Mizuki, Koyuki, Sophina, Yoru, Lasyusha, Xiaohua, Nagi, Chiffon, Liloumois, Lzebul, Saria, InabaKaya, Morpho, Sio, Kyalong, UltimateKissMa, Nanase Noir, Mafuyu, Rurune, Airi, Shinano, Chocolat, Ririka, Milltina, Milfy
+**추가 프리셋 ⓪ (Additional Preset Vol.0) (무료) (ver1.0 대응 아바타 + α)**  
+Inaba, Imeris, Kokoa, Rindo, Tuberose, Rushka, Yugi Miyo, Chise, Kuronatu, Shinra, Uzuki, Lime, Velle, Anon, Leefa, Satarina 종족의 메이드, Hakua, Mizuki, Koyuki, Sophina, Yoru, Lasyusha, Xiaohua, Nagi, Chiffon, Liloumois, Lzebul, Saria, InabaKaya, Morpho, Sio, Kyalong, UltimateKissMa, Nanase Noir, Mafuyu, Rurune, Chocolat, Ririka, Milfy, Eku, Mao, Pmma, Rinasciita, Kaya, Ramune, Rokona
 
-**DLC 대응 B**  
-추가 아바타는 순차적으로 대응 예정이며, 지원이 완료되는 대로 추가됩니다.
+**추가 프리셋 ① (Additional Preset Vol.1) (유료)**  
+Plum, Kumaly, Lazuli, Maon, Shuan, Wendy, Flare, 3+1, Riru, Caprilina, Misaki, Kaguya, Yumeka  
++ 앞으로 새로 대응하는 아바타  
+(아바타에 따라서는 일정 기간이 지난 뒤 기본 대응으로 옮겨지는 경우가 있습니다.)
 
-(최신 대응 목록은 각 아바타의 Booth 상품 페이지도 함께 확인해 주세요.)
+풀 팩(Full Pack)에는 본체와 추가 프리셋 ⓪・①이 모두 포함되어 있습니다.  
+추가 프리셋은 ver2.0 이후에서 사용할 수 있습니다. 본체를 임포트한 뒤에 추가 프리셋을 임포트해 주세요.  
+위 목록에 없는 아바타도 [비대응 아바타로 도입](./2_howtouse/21_install.md#비대응-아바타인-경우)할 수 있습니다.
+
+(최신 대응 목록은 Booth의 마시멜로 PB 상품 페이지도 함께 확인해 주세요.)
 
 ### 주의 사항
 

@@ -50,16 +50,22 @@ In Marshmallow PB ver2.0, the internal system was rebuilt, the configuration ite
 
 ### Supported Avatars
 
-**Base Package**  
-Maya, Kikyo, Selestia, Moe, Manuka, Airi, Shinano, Milltina, Ichigo, Lumina
+**Basic Support (Basic Pack)**  
+Maya, Kikyo, Selestia, Moe, Manuka, Airi, Shinano, Milltina, Ichigo, Lumina, Mayo
 
-**DLC Support A (ver1.0 and later)**  
-Inaba, Imeris, Kokoa, Rindo, Tuberose, Rushka, Yugi Miyo, Chise, Kuronatu, Moe, Shinra, Uzuki, Lime, Velle, Manuka, Anon, Leefa, Maid from the Satarina Tribe, Hakua, Mizuki, Koyuki, Sophina, Yoru, Lasyusha, Xiaohua, Nagi, Chiffon, Liloumois, Lzebul, Saria, InabaKaya, Morpho, Sio, Kyalong, UltimateKissMa, Nanase Noir, Mafuyu, Rurune, Airi, Shinano, Chocolat, Ririka, Milltina, Milfy
+**Additional Preset Vol.0 (⓪) (free) (avatars supported in ver1.0, and more)**  
+Inaba, Imeris, Kokoa, Rindo, Tuberose, Rushka, Yugi Miyo, Chise, Kuronatu, Shinra, Uzuki, Lime, Velle, Anon, Leefa, Maid from the Satarina Tribe, Hakua, Mizuki, Koyuki, Sophina, Yoru, Lasyusha, Xiaohua, Nagi, Chiffon, Liloumois, Lzebul, Saria, InabaKaya, Morpho, Sio, Kyalong, UltimateKissMa, Nanase Noir, Mafuyu, Rurune, Chocolat, Ririka, Milfy, Eku, Mao, Pmma, Rinasciita, Kaya, Ramune, Rokona
 
-**DLC Support B**  
-Additional avatars are planned; they will be added as support is completed.
+**Additional Preset Vol.1 (①) (paid)**  
+Plum, Kumaly, Lazuli, Maon, Shuan, Wendy, Flare, 3+1, Riru, Caprilina, Misaki, Kaguya, Yumeka  
++ avatars that will be newly supported in the future  
+(Some avatars may be moved to Basic Support after a certain period of time.)
 
-(For the latest list, please also check the product page for each avatar on Booth.)
+The Full Pack includes the main package and both Additional Presets (⓪ and ①).  
+Additional Presets can be used with ver2.0 or later. Import the main package first, and then import the Additional Preset.  
+Avatars that are not listed above can still be set up [as an unsupported avatar](./2_howtouse/21_install.md#if-your-avatar-is-not-supported).
+
+(For the latest list, please also check the Marshmallow PB page on Booth.)
 
 ### Notes
 

@@ -26,7 +26,7 @@
 如果在 Unity 上运作正常，而在 VRChat 上无法运作，则可能是 VRChat 端的设置出现了问题。
 
 - 若 VRChat 中 Avatar Intaract 设置的 Self Intaract（关闭时会导致自己无法触碰到自身 PhysBone）被关闭，则无法与自己模型交互。（参考：[官方文档](https://docs.vrchat.com/docs/permissions-and-settings)）
-- 若使用了 VRChat 的 Avatar 缩放功能，则不会正常工作。请在默认大小下使用。
+- 若使用了 VRChat 的 Avatar 缩放功能，则不会正常工作。请在默认大小下使用。（ver2.3.0 及以后已改为可以正常工作）
 
 ### 自己可以触碰但好友无法触碰
 

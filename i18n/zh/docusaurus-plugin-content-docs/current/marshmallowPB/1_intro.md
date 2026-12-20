@@ -50,16 +50,22 @@ style={{ width: '50%' }}
 
 ### 支持的头像
 
-**基础包内头像**  
-Maya、Kikyo、Selestia、Moe、Manuka、Airi、Shinano、Milltina、Ichigo、Lumina
+**基本支持（基本包 / Basic Pack）**  
+Maya、Kikyo、Selestia、Moe、Manuka、Airi、Shinano、Milltina、Ichigo、Lumina、Mayo
 
-**DLC 支持 A（ver1.0 及以后）**  
-Inaba、Imeris、Kokoa、Rindo、Tuberose、Rushka、Yugi Miyo、Chise、Kuronatu、Moe、Shinra、Uzuki、Lime、Velle、Manuka、Anon、Leefa、Satarina 部族女仆、Hakua、Mizuki、Koyuki、Sophina、Yoru、Lasyusha、Xiaohua、Nagi、Chiffon、Liloumois、Lzebul、Saria、InabaKaya、Morpho、Sio、Kyalong、UltimateKissMa、Nanase Noir、Mafuyu、Rurune、Airi、Shinano、Chocolat、Ririka、Milltina、Milfy
+**追加预设 ⓪（Additional Preset Vol.0）（免费）（ver1.0 支持的头像＋α）**  
+Inaba、Imeris、Kokoa、Rindo、Tuberose、Rushka、Yugi Miyo、Chise、Kuronatu、Shinra、Uzuki、Lime、Velle、Anon、Leefa、Satarina 部族女仆、Hakua、Mizuki、Koyuki、Sophina、Yoru、Lasyusha、Xiaohua、Nagi、Chiffon、Liloumois、Lzebul、Saria、InabaKaya、Morpho、Sio、Kyalong、UltimateKissMa、Nanase Noir、Mafuyu、Rurune、Chocolat、Ririka、Milfy、Eku、Mao、Pmma、Rinasciita、Kaya、Ramune、Rokona
 
-**DLC 支持 B**  
-后续还会继续追加支持头像，完成适配后会陆续补充。
+**追加预设 ①（Additional Preset Vol.1）（付费）**  
+Plum、Kumaly、Lazuli、Maon、Shuan、Wendy、Flare、3+1、Riru、Caprilina、Misaki、Kaguya、Yumeka  
+＋今后新支持的头像  
+（部分头像可能会在一段时间后转入基本支持。）
 
-（最新的适配列表请同时参考各头像在 Booth 的商品页面。）
+完整包（Full Pack）包含本体以及追加预设 ⓪ 和 ①。  
+追加预设可在 ver2.0 及以后的版本中使用。请先导入本体，再导入追加预设。  
+不在上述列表中的头像，也可以[作为未支持头像进行安装](./2_howtouse/21_install.md#未支持头像的情况)。
+
+（最新的支持列表请同时参考 Booth 上的 Marshmallow PB 商品页面。）
 
 ### 注意事项
 

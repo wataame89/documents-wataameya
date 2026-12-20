@@ -51,14 +51,20 @@ Modular Avatar の[Non-Destructive Modular Framework(NDMF)](https://github.com/b
 
 ### 対応アバター
 
-**基本対応**  
-舞夜 Maya、桔梗 Kikyo、セレスティア Selestia、萌 Moe、マヌカ Manuka、愛莉 Airi、しなの Shinano、ミルティナ Milltina、イチゴ Ichigo、ルミナ Lumina
+**基本対応 (基本パック)**  
+舞夜 Maya、桔梗 Kikyo、セレスティア Selestia、萌 Moe、マヌカ Manuka、愛莉 Airi、しなの Shinano、ミルティナ Milltina、イチゴ Ichigo、ルミナ Lumina、まよ Mayo
 
-**DLC 対応 ① (ver1.0 対応アバター)**  
-イナバ Inaba、イメリス Imeris、ここあ Kokoa、竜胆 Rindo、チューベローズ Tuberose、ルーシュカ Rushka、ユギ ミヨ Yugi Miyo、チセ Chise、くろなつ Kuronatu、森羅 Shinra、卯月 Uzuki、ライム Lime、ヴェール Velle、あのん Anon、リーファ Leefa、サタリナ族のメイドさん Satarina、珀杏 Hakua、瑞希 Mizuki、狐雪 Koyuki、ソフィナ Sophina、龍のヨルちゃん Yoru、ラシューシャ Lasyusha、シャオファ Xiaohua、凪 Nagi、シフォン Chiffon、リルモワ Liloumois、ルゼブル Lzebul、サリア Saria、伊奈波かや InabaKaya、モルフォ Morpho、しお Sio、きゃろん Kyalong、キスマ UltimateKissMa、ナナセ・ノワール Nanase Noir、真冬 Mafuyu、ルルネ Rurune、ショコラ Chocolat、りりか Ririka、ミルフィ Milfy
+**追加プリセット ⓪ (無料) (ver1.0 対応アバター＋α)**  
+イナバ Inaba、イメリス Imeris、ここあ Kokoa、竜胆 Rindo、チューベローズ Tuberose、ルーシュカ Rushka、ユギ ミヨ Yugi Miyo、チセ Chise、くろなつ Kuronatu、森羅 Shinra、卯月 Uzuki、ライム Lime、ヴェール Velle、あのん Anon、リーファ Leefa、サタリナ族のメイドさん Satarina、珀杏 Hakua、瑞希 Mizuki、狐雪 Koyuki、ソフィナ Sophina、龍のヨルちゃん Yoru、ラシューシャ Lasyusha、シャオファ Xiaohua、凪 Nagi、シフォン Chiffon、リルモワ Liloumois、ルゼブル Lzebul、サリア Saria、伊奈波かや InabaKaya、モルフォ Morpho、しお Sio、きゃろん Kyalong、キスマ UltimateKissMa、ナナセ・ノワール Nanase Noir、真冬 Mafuyu、ルルネ Rurune、ショコラ Chocolat、りりか Ririka、ミルフィ Milfy、エク Eku、真央 Mao、ぷまちゃん Pmma、リナシータ Rinasciita、華夜 Kaya、ラムネ Ramune、ロコナ Rokona
 
-**DLC 対応 ②**  
-未定(今後対応するアバター)
+**追加プリセット ① (有料)**  
+プラム Plum、クマリ Kumaly、ラズリ Lazuli、まおん Maon、しゅあん Shuan、ウェンディ Wendy、フレア Flare、さんぷらすうの 3+1、りる Riru、カプリィナ Caprilina、海咲 Misaki、輝夜 Kaguya、ゆめか Yumeka  
+＋今後新規対応するアバター  
+(アバターによっては、一定期間経過後に基本対応へ移行する場合があります。)
+
+フルパックには、本体と追加プリセット ⓪・① がすべて含まれます。  
+追加プリセットは ver2.0 以降で使用できます。本体をインポートした後に、追加プリセットをインポートしてください。  
+上記に無いアバターでも、[非対応アバターとして導入](./2_howtouse/21_install.md#非対応アバターの場合)できます。
 
 ### 注意
 

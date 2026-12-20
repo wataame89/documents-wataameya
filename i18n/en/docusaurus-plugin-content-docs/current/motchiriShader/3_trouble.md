@@ -25,7 +25,7 @@ If it does not work in Unity, there may be an issue with the avatar.
 If it works in Unity but not in VRChat, there may be a problem with the VRChat settings.
 
 - If Avatar Interact > Self Interact (a setting preventing your own PhysBones from being touched) in VRChat’s settings is turned off, you cannot touch it yourself. (Reference: [Official Documentation](https://docs.vrchat.com/docs/permissions-and-settings))
-- It will not work if you use the VRChat avatar scaling feature. Please use the default size.
+- It will not work if you use the VRChat avatar scaling feature. Please use the default size. (From ver2.3.0 onward, it works with avatar scaling.)
 
 ### I can touch it, but my friend cannot
 
