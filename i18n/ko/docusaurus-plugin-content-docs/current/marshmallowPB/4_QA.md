@@ -3,7 +3,7 @@
 
 :::info 페이지 설명
 마시마로 PB가 정상적으로 동작하지만, 불만・의문점이 있을 때 참고하는 페이지입니다.  
-(더 고급스러운 사용법을 알고 싶을 때는 [「사용 방법/응용편」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition), 정상적으로 동작하지 않을 때는 [「문제가 생겼을 때」](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble)를 참고)
+(더 고급스러운 사용법을 알고 싶을 때는 [「사용 방법/응용편」](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtouse/addition), 정상적으로 동작하지 않을 때는 [「문제가 생겼을 때」](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/trouble)를 참고)
 :::
 
 ### 풀 팩에는 무엇이 들어 있는가

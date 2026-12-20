@@ -3,7 +3,7 @@
 
 :::info Page Description
 Refer to this page if Marshmallow PB is functioning normally, but you still have concerns or questions.  
-(If you want more advanced usage details, please refer to [“How to Use/Advanced”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition). If it isn’t working properly, see [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble).)
+(If you want more advanced usage details, please refer to [“How to Use/Advanced”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/addition). If it isn’t working properly, see [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/trouble).)
 :::
 
 ### What Is Included in the Full Pack

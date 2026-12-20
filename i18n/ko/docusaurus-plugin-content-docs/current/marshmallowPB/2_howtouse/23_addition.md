@@ -2,7 +2,7 @@
 
 :::info 페이지 설명
 마시멜로 PB가 정상 동작하는 상태에서, 더 고급 사용법을 알고 싶을 때 참고하는 페이지입니다.  
-(일반적인 문제 해결은 [「문제가 생겼을 때」](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble)와 [「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)를 확인해 주세요.)
+(일반적인 문제 해결은 [「문제가 생겼을 때」](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/trouble)와 [「Q&A」](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/QA)를 확인해 주세요.)
 :::
 
 ### 마시멜로 PB의 흔들림을 튜닝하기
@@ -45,7 +45,7 @@
 </div>
 
 위 파라미터들을 조정함으로써, 흔들림을 아주 세밀하게 튜닝할 수 있습니다.  
-각 항목의 상세 설명은 [설정 패널](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)을 참고해 주세요.
+각 항목의 상세 설명은 [설정 패널](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtouse/setup)을 참고해 주세요.
 
 PhysBone과 Inertia를 미세 조정하고 싶을 때는, 셋업 실행 시 아바타 하위에 생성되는  
 `marshmallow_PB/PhysBone_L,R`, `marshmallow_PB/Inertia_L,R` 컴포넌트의 값을 직접 수정하면, 재생 중에 바로 결과를 확인할 수 있습니다.  
@@ -131,6 +131,6 @@ style={{ width: '80%' }}
 - **breast_L_position / breast_L_scale** – `marshmallow_PB_L`의 로컬 위치/스케일입니다.  
   오른쪽(`marshmallow_PB_R`)은 이 값을 반전하여 자동으로 설정합니다.
 - **(Parameter)_0 / (Parameter)_100** – 가슴 블렌드셰이프가 0일 때와 100일 때의 값입니다.  
-  중간 값은 이 두 값에서 보간되며, 각 파라미터는 [설정 패널](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)에 설명된 PhysBone 항목에 대응합니다.
+  중간 값은 이 두 값에서 보간되며, 각 파라미터는 [설정 패널](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtouse/setup)에 설명된 PhysBone 항목에 대응합니다.
 -->
 

@@ -2,7 +2,7 @@
 
 :::info 페이지 설명
 마시멜로 PB가 제대로 동작하지 않는 것 같을 때 참고하는 페이지입니다.  
-(정상 동작하고 있다면, [「사용법/응용편」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)이나 [「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)를 확인해 주세요.)
+(정상 동작하고 있다면, [「사용법/응용편」](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtouse/addition)이나 [「Q&A」](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/QA)를 확인해 주세요.)
 :::
 
 ### 옷이 가슴을 관통하는 경우
@@ -19,16 +19,16 @@
   - Inertia의 Immobile 값을 1 쪽으로, Parallel Bone의 평행도를 0 쪽으로 낮추면 각 시스템의 영향이 작아집니다.
   - 특히 상하로 크게 흔들릴 때 관통이 발생하는 경우에 효과적입니다.
 - **가슴 본의 회전 각도 제한하기**
-  - PhysBone 설정의 「[LimitAngle(각도 제한)](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」 값을 줄이면 큰 각도로 꺾이는 것을 억제할 수 있습니다.
+  - PhysBone 설정의 「[LimitAngle(각도 제한)](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtouse/setup)」 값을 줄이면 큰 각도로 꺾이는 것을 억제할 수 있습니다.
   - 크게 흔들렸을 때 관통되는 경우에 효과적입니다.
 - **가슴의 눌림(스퀴시) 깊이 줄이기**
-  - Anti-Penetration Setting(관통 방지 설정)의 「[LimitColliderPosition(눌림 제한 콜라이더의 위치)](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」 값을 크게 하면 깊게 눌리기 어려워집니다.
-  - PhysBone Setting의 「[MaxSquish](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」 값을 줄이면 기본 자세에서의 눌림을 얕게 할 수 있습니다.
-  - Gravity Setting(중력 기능)의 「[Chest Squish Ease(仰向)](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」 값을 줄이면 仰向으로 누웠을 때의 눌림이 줄어듭니다.
+  - Anti-Penetration Setting(관통 방지 설정)의 「[LimitColliderPosition(눌림 제한 콜라이더의 위치)](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtouse/setup)」 값을 크게 하면 깊게 눌리기 어려워집니다.
+  - PhysBone Setting의 「[MaxSquish](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtouse/setup)」 값을 줄이면 기본 자세에서의 눌림을 얕게 할 수 있습니다.
+  - Gravity Setting(중력 기능)의 「[Chest Squish Ease(仰向)](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtouse/setup)」 값을 줄이면 仰向으로 누웠을 때의 눌림이 줄어듭니다.
   - 「LimitColliderPosition」은 위 두 값보다 우선해서 작용하므로, 기본적으로 이 값만 조정해도 충분한 경우가 많습니다.
   - 가슴이 눌렸을 때만 관통되는 경우에 효과적입니다.
 - **눌림 기능 자체를 끄기**
-  - 「[스퀴시 기능 OFF(관통 대책)](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」를 ON으로 설정하면, 마시멜로 PB의 눌림 기능을 비활성화할 수 있습니다.
+  - 「[스퀴시 기능 OFF(관통 대책)](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtouse/setup)」를 ON으로 설정하면, 마시멜로 PB의 눌림 기능을 비활성화할 수 있습니다.
   - VRC 상에서도 EX 메뉴에서 ON/OFF를 전환할 수 있습니다.
   - 가슴이 눌렸을 때만 관통되는 경우, 눌림 깊이를 조절하는 것보다 보다 강력한 대책입니다.
 
@@ -94,7 +94,7 @@ PB를 여러 개 가지고 있는 아바타의 경우, 기본 설정만으로는
 ### 마시멜로 PB의 위치가 어긋난 경우(움직이면 메쉬가 깨지는 경우)
 
 어떤 원인으로 마시멜로 PB 오브젝트 위치가 어긋나 있으면, 움직일 때 메쉬가 심하게 깨질 수 있습니다.  
-비대응 아바타와 동일한 절차로 다시 위치를 맞추거나, 「[오프셋으로 이 오브젝트의 Transform 사용](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」을 ON으로 하고 오프셋을 조정해 보세요.
+비대응 아바타와 동일한 절차로 다시 위치를 맞추거나, 「[오프셋으로 이 오브젝트의 Transform 사용](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtouse/setup)」을 ON으로 하고 오프셋을 조정해 보세요.
 
 ### 아바타의 가슴 메쉬가 꼬이거나 깨지는 경우
 
@@ -149,6 +149,6 @@ AFK 애니메이션을 지면 아래로 내리는 방식으로 대처할 수 있
 ---
 
 :::caution 이 페이지를 보고도 문제가 해결되지 않는 경우
-[문의 방법](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtocontact)을 참고해 주세요.
+[문의 방법](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtocontact)을 참고해 주세요.
 :::
 

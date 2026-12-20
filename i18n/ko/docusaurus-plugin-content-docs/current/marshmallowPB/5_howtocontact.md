@@ -1,7 +1,7 @@
 
 # 문의하기
 
-[「사용 방법/응용편」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition), [「문제가 생겼을 때」](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble), [「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)에 없는 문의 사항은 [Booth](https://wataame89.booth.pm), [X(Twitter)](https://twitter.com/wataameya_vr)를 통해 저자에게 연락해 주세요. (이미지 전송이 용이하므로 X(Twitter)를 추천합니다)
+[「사용 방법/응용편」](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/howtouse/addition), [「문제가 생겼을 때」](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/trouble), [「Q&A」](https://wataame89.github.io/documents-wataameya/ko/marshmallowPB/QA)에 없는 문의 사항은 [Booth](https://wataame89.booth.pm), [X(Twitter)](https://twitter.com/wataameya_vr)를 통해 저자에게 연락해 주세요. (이미지 전송이 용이하므로 X(Twitter)를 추천합니다)
 
 버그 제보 시에는, 아래 포맷에 따라 보내 주시면 보다 원활하게 대응이 가능합니다.
 

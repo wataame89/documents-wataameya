@@ -3,7 +3,7 @@
 
 :::info 页面说明
 如果认为「もっちりシェーダー」未能正常运作，可参考此页面。  
-（如果确认正常运作，请参见 [「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition) 或 [「Q&A」](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)）
+（如果确认正常运作，请参见 [「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/howtouse/addition) 或 [「Q&A」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/qa)）
 :::
 
 ### 着色器未正常工作
@@ -89,6 +89,6 @@ style={{ width: '400px' }}
 ---
 
 :::caution 如果该页面内容无法解决问题
-请参照 [联系我们](https://wataame89.github.io/documents-wataameya/motchiriShader/howtocontact)。
+请参照 [联系我们](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/howtocontact)。
 :::
 

@@ -2,7 +2,7 @@
 
 :::info 页面说明
 当你怀疑 Marshmallow PB 没有正常工作时，请参考本页面。  
-（如果运行正常，请参阅[「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)或[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)。）
+（如果运行正常，请参阅[「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/addition)或[「Q&A」](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/QA)。）
 :::
 
 ### 衣服发生穿模时
@@ -19,16 +19,16 @@
   - 将 Inertia 的 Immobile 值调高到接近 1，将 Parallel Bone 的“平行度”调低到接近 0，可以减小各系统的影响。
   - 对于上下大幅晃动时发生的穿模特别有效。
 - **限制胸部骨骼的旋转角度**
-  - 在 PhysBone 设置中，将「[LimitAngle（角度限制）](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」的值调小，降低最大弯曲角度。
+  - 在 PhysBone 设置中，将「[LimitAngle（角度限制）](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)」的值调小，降低最大弯曲角度。
   - 对于大幅晃动时发生的穿模有效。
 - **减小胸部被压扁的深度**
-  - 在 Anti-Penetration Setting（防穿透设置）中调大「[LimitColliderPosition（压缩限制碰撞体的位置）](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」的值，使其更难被压得太深。
-  - 在 PhysBone Setting 中调小「[MaxSquish](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」的值，减小默认站姿时的压扁程度。
-  - 在 Gravity Setting（重力设置）中调小「[Chest Squish Ease（仰卧时的易压缩程度）](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」，减弱仰卧时的压扁。
+  - 在 Anti-Penetration Setting（防穿透设置）中调大「[LimitColliderPosition（压缩限制碰撞体的位置）](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)」的值，使其更难被压得太深。
+  - 在 PhysBone Setting 中调小「[MaxSquish](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)」的值，减小默认站姿时的压扁程度。
+  - 在 Gravity Setting（重力设置）中调小「[Chest Squish Ease（仰卧时的易压缩程度）](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)」，减弱仰卧时的压扁。
   - 「LimitColliderPosition」的优先级高于上述两个参数，通常只调整它就足够了。
   - 特别适用于“只有在被压扁时会穿模”的情况。
 - **关闭压扁（Squish）功能**
-  - 打开「[关闭压扁功能（防穿模对策）](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」。
+  - 打开「[关闭压扁功能（防穿模对策）](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)」。
   - 也可以在 VRChat 中通过 EX 菜单切换。
   - 当你只在压扁时出现穿模，而且不介意完全失去形变时，这个选项是最有效的。
 
@@ -94,7 +94,7 @@
 ### Marshmallow PB 的位置不正确（移动时胸部网格破裂）
 
 如果 Marshmallow PB 对象由于某种原因发生了偏移，移动头像时胸部网格可能会严重破裂。  
-此时可以像处理非支持头像那样重新调整位置，或者打开「[Use This Object’s Transform as Offset（将此对象的 Transform 作为偏移）](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)」，并调整偏移值。
+此时可以像处理非支持头像那样重新调整位置，或者打开「[Use This Object’s Transform as Offset（将此对象的 Transform 作为偏移）](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)」，并调整偏移值。
 
 ### 头像的胸部网格扭曲或破裂
 
@@ -149,6 +149,6 @@ Nepherisa 同样通过 FX 图层动画操控胸部骨骼位置，因此也可能
 ---
 
 :::caution 若本页面无法解决问题
-请参阅[「联系方式」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtocontact)获取进一步支持。
+请参阅[「联系方式」](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtocontact)获取进一步支持。
 :::
 

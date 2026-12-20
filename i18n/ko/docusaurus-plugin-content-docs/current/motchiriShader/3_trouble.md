@@ -3,7 +3,7 @@
 
 :::info 페이지 설명
 모치리 셰이더(Motchiri Shader)가 정상적으로 작동하지 않는다고 여겨질 경우 참고하세요.  
-(정상적으로 작동한다면 [“사용법/응용편”](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition), [“Q&A”](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)를 참조)
+(정상적으로 작동한다면 [“사용법/응용편”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/howtouse/addition), [“Q&A”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/qa)를 참조)
 :::
 
 ### 셰이더가 작동하지 않음
@@ -90,6 +90,6 @@ style={{ width: '400px' }}
 ---
 
 :::caution 이 페이지를 통해 해결되지 않는 경우
-[문의하기](https://wataame89.github.io/documents-wataameya/motchiriShader/howtocontact)를 참조해주세요.
+[문의하기](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/howtocontact)를 참조해주세요.
 :::
 

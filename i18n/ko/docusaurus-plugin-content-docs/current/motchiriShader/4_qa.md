@@ -3,7 +3,7 @@
 
 :::info 페이지 설명
 모치리 셰이더가 정상적으로 작동하더라도 불만 혹은 궁금증이 있을 때 참고하세요.  
-(더 고급 사용법을 알고 싶다면 [“사용법/응용편”](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition), 정상 작동하지 않는다면 [“문제 해결”](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble)을 참조)
+(더 고급 사용법을 알고 싶다면 [“사용법/응용편”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/howtouse/addition), 정상 작동하지 않는다면 [“문제 해결”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/trouble)을 참조)
 :::
 
 ### 얼굴 마스크가 제공되지 않았나요?

@@ -26,7 +26,7 @@ The installation videos are recorded for ver1.7.0, but the setup procedure is th
 :::caution
 If your avatar already has **Marshmallow PB ver2.0.0 or earlier** installed, please initialize the parameters first.  
 If you skip this, it will not work correctly.  
-If it still does not work correctly, see [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble) or [“Q&A”](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA).
+If it still does not work correctly, see [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/trouble) or [“Q&A”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/QA).
 :::
 
 <br/>

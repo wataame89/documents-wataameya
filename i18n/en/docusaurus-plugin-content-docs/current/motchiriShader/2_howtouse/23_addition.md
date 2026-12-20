@@ -3,7 +3,7 @@
 
 :::info Page Description
 Refer to this page for more advanced usage of Motchiri Shader.  
-(For general issues, see [“Troubleshooting”](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble) or [“Q&A”](https://wataame89.github.io/documents-wataameya/motchiriShader/qa).)
+(For general issues, see [“Troubleshooting”](https://wataame89.github.io/documents-wataameya/en/motchiriShader/trouble) or [“Q&A”](https://wataame89.github.io/documents-wataameya/en/motchiriShader/qa).)
 :::
 
 ### EX Collider Settings

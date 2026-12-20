@@ -2,7 +2,7 @@
 
 :::info 页面说明
 当 Marshmallow PB 正常工作时，如果你想进一步细致地控制其行为，请参考本页面。  
-（一般性问题请参阅[「出现问题时」](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble)或[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)。）
+（一般性问题请参阅[「出现问题时」](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/trouble)或[「Q&A」](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/QA)。）
 :::
 
 ### 调整 Marshmallow PB 的晃动
@@ -45,7 +45,7 @@ Marshmallow PB 在普通 PhysBone 的基础上加入 Inertia 与 Parallel Bone�
 </div>
 
 通过调节这些参数，可以对晃动进行非常精细的调教。  
-各参数的详细说明请参阅[「设置面板」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)。
+各参数的详细说明请参阅[「设置面板」](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)。
 
 若想微调 PhysBone 与 Inertia，可以在生成设置后，直接编辑头像下新建的  
 `marshmallow_PB/PhysBone_L,R` 与 `marshmallow_PB/Inertia_L,R` 组件中的参数，进入 Play 模式后效果会立即反映。  
@@ -131,6 +131,6 @@ style={{ width: '80%' }}
 - **breast_L_position / breast_L_scale**：`marshmallow_PB_L` 的本地位置与缩放。  
   右侧 `marshmallow_PB_R` 会自动使用左右反转的数值。
 - **(Parameter)_0 / (Parameter)_100**：胸部 blendshape 为 0 与 100 时的参数值，中间值会自动进行插值。  
-  各参数与[「设置面板」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)中对应的 PhysBone 项目相对应。
+  各参数与[「设置面板」](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/setup)中对应的 PhysBone 项目相对应。
 -->
 

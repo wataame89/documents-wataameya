@@ -27,7 +27,7 @@
 11. 运行 Gesture Manager，将 for test 对准皮肤位置，如能正常表现弹软效果即表示设置完成。
 
 :::caution
-若无法正常运行，请参见[「不具合対応」](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble)或[「Q&A」](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)。
+若无法正常运行，请参见[「不具合対応」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/trouble)或[「Q&A」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/qa)。
 :::
 
 <br/>

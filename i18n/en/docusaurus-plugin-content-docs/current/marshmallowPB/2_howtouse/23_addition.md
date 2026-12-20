@@ -2,7 +2,7 @@
 
 :::info Page Description
 Refer to this page if Marshmallow PB is working normally and you want more advanced control over its behavior.  
-(For general troubleshooting, see [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble) or [“Q&A”](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA).)
+(For general troubleshooting, see [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/trouble) or [“Q&A”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/QA).)
 :::
 
 ### Tuning How Marshmallow PB Jiggles
@@ -45,7 +45,7 @@ Marshmallow PB combines normal PhysBone with Inertia and Parallel Bone to achiev
 </div>
 
 By adjusting these parameters, you can fine‑tune the jiggle in detail.  
-For parameter descriptions, see [Configuration Panel](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup).
+For parameter descriptions, see [Configuration Panel](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/setup).
 
 If you want to micro‑tune PhysBone or Inertia, directly edit the PhysBone components created under the avatar when you generate the setup:  
 `marshmallow_PB/PhysBone_L,R` and `marshmallow_PB/Inertia_L,R`.  

@@ -2,7 +2,7 @@
 
 :::info Page Description
 Refer to this page if you suspect Marshmallow PB is not working correctly.  
-(If it is working correctly, see [“How to Use/Advanced”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition) or [“Q&A”](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA).)
+(If it is working correctly, see [“How to Use/Advanced”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/addition) or [“Q&A”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/QA).)
 :::
 
 ### If Clothing Clips Through
@@ -19,16 +19,16 @@ Due to the nature of Marshmallow PB, some outfits will inevitably clip. Try the 
   - Lower Inertia’s Immobile value toward 1 and Parallel Bone’s parallel degree toward 0 to weaken their influence.
   - This is effective when clipping occurs during vertical motion.
 - **Limit the chest bone’s angle.**
-  - In the PhysBone Settings, reduce the value of “[LimitAngle (Angle Limit)](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup).”
+  - In the PhysBone Settings, reduce the value of “[LimitAngle (Angle Limit)](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/setup).”
   - This is effective when clipping occurs during large swings.
 - **Make the chest squish shallower.**
-  - In Anti-Penetration Settings, increase “[LimitColliderPosition](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup).”
-  - In PhysBone Settings, lower “[MaxSquish](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)” to reduce squish in the normal pose.
-  - In Gravity Settings, lower “[Chest Squish Ease (On Back)](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)” to reduce squish when lying on your back.
+  - In Anti-Penetration Settings, increase “[LimitColliderPosition](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/setup).”
+  - In PhysBone Settings, lower “[MaxSquish](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/setup)” to reduce squish in the normal pose.
+  - In Gravity Settings, lower “[Chest Squish Ease (On Back)](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/setup)” to reduce squish when lying on your back.
   - “LimitColliderPosition” takes priority over the other two, so in most cases changing only this parameter is enough.
   - This is effective when clipping occurs only while the chest is squished.
 - **Turn off the squish function.**
-  - Enable “[Turn Off Squish Function (Clipping Countermeasure)](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup).”
+  - Enable “[Turn Off Squish Function (Clipping Countermeasure)](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/setup).”
   - You can also toggle it from the EX menu in VRChat.
   - This is effective when clipping occurs only while squished and you don’t mind losing deformation.
 
@@ -91,7 +91,7 @@ Also check for components placed directly under the avatar root, not just under 
 ### If the Positioning of Marshmallow PB Is Wrong (Mesh Breaks When Moving)
 
 If the Marshmallow PB object has shifted for some reason, the mesh may break when moving.  
-Either set it up the same way as for an unsupported avatar, or enable “[Use This Object’s Transform as Offset](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/setup)” and adjust the offset.
+Either set it up the same way as for an unsupported avatar, or enable “[Use This Object’s Transform as Offset](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/setup)” and adjust the offset.
 
 ### If the Avatar’s Chest Mesh Twists or Breaks
 
@@ -145,6 +145,6 @@ As of ver2.0, this function is disabled by default.
 ---
 
 :::caution If Issues Are Not Resolved by This Page
-Please see [Contact](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtocontact) for further assistance.
+Please see [Contact](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtocontact) for further assistance.
 :::
 

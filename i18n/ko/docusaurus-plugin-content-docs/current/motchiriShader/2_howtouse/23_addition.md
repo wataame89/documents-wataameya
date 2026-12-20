@@ -3,7 +3,7 @@
 
 :::info 페이지 설명
 모치리 셰이더의 한층 더 고급된 활용 방법을 소개합니다.  
-(일반적인 문제 해결은 [“문제 해결”](https://wataame89.github.io/documents-wataameya/motchiriShader/trouble), [“Q&A”](https://wataame89.github.io/documents-wataameya/motchiriShader/qa)를 참고)
+(일반적인 문제 해결은 [“문제 해결”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/trouble), [“Q&A”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/qa)를 참고)
 :::
 
 ### EX 콜라이더 설정

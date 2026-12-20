@@ -2,7 +2,7 @@
 
 :::info Page Description
 Please refer to this page if you think the Motchiri Shader is not working properly.  
-(If it is working correctly, see [“How to Use / Advanced”](https://wataame89.github.io/documents-wataameya/motchiriShader/howtouse/addition) or [“Q&A”](https://wataame89.github.io/documents-wataameya/motchiriShader/qa))
+(If it is working correctly, see [“How to Use / Advanced”](https://wataame89.github.io/documents-wataameya/en/motchiriShader/howtouse/addition) or [“Q&A”](https://wataame89.github.io/documents-wataameya/en/motchiriShader/qa))
 :::
 
 ### Shader is not working
@@ -90,5 +90,5 @@ This is a bug on VRChat’s side, where contact parameters are initialized, caus
 ---
 
 :::caution If this page does not solve your issue
-Please refer to [Contact Us](https://wataame89.github.io/documents-wataameya/motchiriShader/howtocontact).
+Please refer to [Contact Us](https://wataame89.github.io/documents-wataameya/en/motchiriShader/howtocontact).
 :::
