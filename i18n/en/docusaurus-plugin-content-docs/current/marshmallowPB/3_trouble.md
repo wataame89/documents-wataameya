@@ -58,7 +58,7 @@ The most common messages are:
 
 #### If errors appear in the NDMF Console
 
-Some kind of issue has interrupted processing. Please copy the error code and send it via [Booth](https://wataame89.booth.pm) or [Twitter](https://twitter.com/wataameya_vr).  
+Some kind of issue has interrupted processing. Please copy the error code and send it in a [Booth](https://wataame89.booth.pm) message.  
 However, errors that occur **when leaving** Play mode are unrelated to Marshmallow PB. Please send only the errors that occur **when entering** Play mode.
 
 #### If no errors appear in the NDMF Console

@@ -1,7 +1,8 @@
 
 # 문의하기
 
-[“사용법/응용편”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/howtouse/addition), [“문제 해결”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/trouble), [“Q&A”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/qa) 어디에도 해당 내용이 없다면, [Booth](https://wataame89.booth.pm)나 [X(Twitter)](https://twitter.com/wataameya_vr)를 통해 작성자에게 문의해주세요. (이미지 전송이 쉽다는 점에서 X(Twitter)을 권장합니다)
+[“사용법/응용편”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/howtouse/addition), [“문제 해결”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/trouble), [“Q&A”](https://wataame89.github.io/documents-wataameya/ko/motchiriShader/qa) 어디에도 해당 내용이 없다면, [Booth](https://wataame89.booth.pm) 메시지로 작성자에게 문의해주세요.  
+X(Twitter) DM으로는 문의를 받지 않습니다.
 
 버그 보고 시에는 아래 양식을 참고해주시면 더욱 빠르게 대응할 수 있습니다.
 
@@ -10,7 +11,7 @@
 - 작성자의 환경에서도 버그를 재현해야 하므로, 가능한 한 자세히 기입해주세요.
 - 미개조 아바타(프리팹 그대로의 아바타)에서도 문제가 발생하는지 먼저 확인해보세요.
   - 미개조 아바타에서도 발생한다면 의상, 툴 등에 대해서는 언급할 필요가 없습니다.
-- 이미지는 X(Twitter)에서라면 직접 첨부, Booth라면 [imgur](https://imgur.com/upload) 등을 통해 URL을 제출해주세요.
+- 이미지는 Booth 메시지에 그대로 첨부해 주세요.
 
 :::
 

@@ -58,7 +58,7 @@ Gesture Manager로 재생 모드에 들어갔을 때도 `marshmallow_PB_setup`�
 
 #### NDMF Console에 에러가 표시되는 경우
 
-어떤 이유로 처리가 도중에 중단된 상태입니다. 에러 코드를 복사하여 [Booth](https://wataame89.booth.pm)나 [Twitter](https://twitter.com/wataameya_vr)로 보내 주세요.  
+어떤 이유로 처리가 도중에 중단된 상태입니다. 에러 코드를 복사하여 [Booth](https://wataame89.booth.pm) 메시지로 보내 주세요.  
 단, **재생 모드를 종료할 때** 발생하는 에러는 마시멜로 PB와 관련이 없으므로, **재생 모드에 들어갈 때** NDMF 콘솔에 표시되는 에러를 보내 주시면 됩니다.
 
 #### NDMF Console에 에러가 표시되지 않는 경우

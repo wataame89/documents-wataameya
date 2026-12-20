@@ -1,7 +1,8 @@
 
 # Contact Us
 
-If your inquiry is not addressed in [“How to Use / Advanced”](https://wataame89.github.io/documents-wataameya/en/motchiriShader/howtouse/addition), [“Troubleshooting”](https://wataame89.github.io/documents-wataameya/en/motchiriShader/trouble), or [“Q&A”](https://wataame89.github.io/documents-wataameya/en/motchiriShader/qa), please contact the creator via [Booth](https://wataame89.booth.pm) or [X (Twitter)](https://twitter.com/wataameya_vr). (X(Twitter) is recommended because it is easier to send images.)
+If your inquiry is not addressed in [“How to Use / Advanced”](https://wataame89.github.io/documents-wataameya/en/motchiriShader/howtouse/addition), [“Troubleshooting”](https://wataame89.github.io/documents-wataameya/en/motchiriShader/trouble), or [“Q&A”](https://wataame89.github.io/documents-wataameya/en/motchiriShader/qa), please contact the creator by sending a message on [Booth](https://wataame89.booth.pm).  
+Inquiries via X (Twitter) DM are not accepted.
 
 If reporting a bug, it will be smoother if you submit it following the format below.
 
@@ -10,7 +11,7 @@ If reporting a bug, it will be smoother if you submit it following the format be
 - The creator needs to reproduce the bug in their environment, so please include as many details as possible.
 - When reporting a bug, please check if it also occurs with an unmodified avatar (one straight from the prefab).
   - If the bug occurs with an unmodified avatar, there is no need to describe the outfit, tools, etc.
-- If you are sending images through Booth, please use a service like [imgur](https://imgur.com/upload) to provide image URLs. On X(Twitter), you can send images directly.
+- Please attach images directly to your Booth message.
 
 :::
 

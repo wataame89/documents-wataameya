@@ -1,6 +1,7 @@
 # お問い合わせ
 
-お問い合わせ内容が[「使い方/応用編」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、[「不具合対応」](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble)、[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)にない場合は、[Booth](https://wataame89.booth.pm)、[X(Twitter)](https://twitter.com/wataameya_vr)にて作者までご連絡ください。
+お問い合わせ内容が[「使い方/応用編」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、[「不具合対応」](https://wataame89.github.io/documents-wataameya/marshmallowPB/trouble)、[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)にない場合は、[Booth](https://wataame89.booth.pm)のメッセージにて作者までご連絡ください。  
+X(Twitter)の DM でのお問い合わせは受け付けておりません。
 
 不具合報告の場合は、以下のフォーマットに従って送信頂けるとスムーズです。
 
@@ -9,7 +10,7 @@
 - 作者側の環境で不具合を再現する必要があるため、詳細は可能な限り記載してください。
 - 不具合報告をする際は、未改変アバター(Prefab のままのアバター)の場合に同様の不具合が発生するかを確認してください。
   - 未改変アバターで不具合が発生する場合は、衣装、ツールについて記述する必要はありません。
-- 画像は X(Twitter)であれば、そのまま送信してください。Booth であれば、[imgur](https://imgur.com/upload)などを使用して画像 URL を送信してください。
+- 画像は、Booth のメッセージにそのまま添付してください。
   :::
 
 ```

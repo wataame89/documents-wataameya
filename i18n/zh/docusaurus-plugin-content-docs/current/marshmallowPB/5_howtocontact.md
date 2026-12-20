@@ -1,7 +1,8 @@
 
 # 联系我们
 
-如果您的问题不在 [“使用方法 / 应用篇”](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/addition)、[“当遇到问题时”](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/trouble)、[“Q&A”](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/QA) 中提及，请通过 [Booth](https://wataame89.booth.pm) 或 [X(Twitter)](https://twitter.com/wataameya_vr) 联系作者。（由于发送图片更方便，推荐使用 X(Twitter)）
+如果您的问题不在 [“使用方法 / 应用篇”](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/howtouse/addition)、[“当遇到问题时”](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/trouble)、[“Q&A”](https://wataame89.github.io/documents-wataameya/zh/marshmallowPB/QA) 中提及，请通过 [Booth](https://wataame89.booth.pm) 的消息功能联系作者。  
+不接受通过 X(Twitter) 私信的咨询。
 
 在汇报 Bug 时，若能按以下格式填写，将更便于我们处理。
 
@@ -10,7 +11,7 @@
 - 我们需要在作者环境里重现该问题，请尽量提供详细信息。
 - 在汇报 Bug 前，请先确认在未改动的头像（Prefab 原样）上是否也会出现同样问题。
   - 如果在未改动头像上也会出现问题，则无需说明服装、工具等信息。
-- 如果在 Booth 上联系，可以通过 [imgur](https://imgur.com/upload) 等网站上传图片，然后发送图片链接。X(Twitter) 可直接附图。
+- 图片请直接附在 Booth 的消息中。
   :::
 
 ```

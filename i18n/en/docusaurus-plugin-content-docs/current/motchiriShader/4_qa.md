@@ -8,12 +8,13 @@ Please refer to this page if Motchiri Shader is working normally but you have co
 
 ### Why is there no face mask included?
 
-Face masks are provided only for some avatars. For avatars that do not come with a face mask...
+Face masks are provided only for some avatars.  
+For avatars that do not come with one, please create it yourself by referring to [“Creating a Mask” in “Installation”](./2_howtouse/21_install.md#creating-a-mask).
 
 ### I want to use this shader in a Unity game
 
-We are developing a separate Motchiri Shader compatible with URP.  
-We plan to release it in the future, but please contact us if you want to use it in your development environment.
+A separate Motchiri Shader compatible with URP is available.  
+Please see [Motchiri Shader URP](https://wataame89.booth.pm/items/7260413).
 
 Example of use: [Mr. Himitsu Shinnyu VR](https://www.dlsite.com/maniax/work/=/product_id/RJ01266526.html/?utm_medium=affiliate&utm_campaign=sns_link&utm_content=RJ01266526&utm_source=mr-vr-jp.github.io%2F)
 
@@ -25,7 +26,7 @@ Because it’s impossible to create custom shaders with Poiyomi, there are curre
 
 #### In the new method:
 
-Since the new method is a non-destructive installation, removing the marshmallow_PB_Setup under the avatar will revert it to the state before installation.
+Since the new method is a non-destructive installation, removing the motchiri_shader_Setup under the avatar will revert it to the state before installation.
 
 #### In the old method:
 

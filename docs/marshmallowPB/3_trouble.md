@@ -59,7 +59,7 @@ Gesture Manager や再生モードに入っても marshmallow_PB_setup が残っ
 
 #### NDMF Console でエラーが発生している場合：
 
-何らかの不具合により処理が中断されているため、そのコードをコピーして[Booth](https://wataame89.booth.pm)か[Twitter](https://twitter.com/wataameya_vr)に送ってください。  
+何らかの不具合により処理が中断されているため、そのコードをコピーして[Booth](https://wataame89.booth.pm)のメッセージで送ってください。  
 ただし、**再生モードを解除した際に発生するエラーはましゅまろ PB のエラーとは関係がない**ので、再生モードに入ったときに NDMF コンソールに発生するエラーを送ってください。
 
 #### NDMF Console でエラーが発生していない場合：

@@ -58,7 +58,7 @@
 
 #### 如果 NDMF Console 中出现错误
 
-说明在处理过程中发生了一些问题而中断。请将错误代码复制后，通过 [Booth](https://wataame89.booth.pm) 或 [Twitter](https://twitter.com/wataameya_vr) 联系作者。  
+说明在处理过程中发生了一些问题而中断。请将错误代码复制后，通过 [Booth](https://wataame89.booth.pm) 的消息功能发送给作者。  
 但请注意，**退出 Play 模式时**出现的错误与 Marshmallow PB 无关，请只发送**进入 Play 模式时**在 NDMF 控制台中出现的错误。
 
 #### 如果 NDMF Console 中没有错误

@@ -142,8 +142,8 @@ v2 (2025/12/24)
 ### Additional Preset Vol.1 (①)
 
 ```
-v1 (2025/12/13)
-・Released.
+v1 (2026/2/21)
+・Added supported avatars (Plum, Kumaly, Lazuli, Maon, Shuan, Wendy, Flare).
 v2 (2026/5/9)
 ・Added supported avatars (3+1, Riru).
 v3 (2026/9/20)

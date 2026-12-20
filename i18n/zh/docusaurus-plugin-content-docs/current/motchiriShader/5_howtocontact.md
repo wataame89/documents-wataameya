@@ -1,7 +1,8 @@
 
 # 联系我们
 
-如果在 [「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/howtouse/addition)、[「不具合対応」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/trouble)、[「Q&A」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/qa) 中都找不到答案，可通过 [Booth](https://wataame89.booth.pm) 或 [X(Twitter)](https://twitter.com/wataameya_vr) 联系作者。（由于发送图像较为方便，推荐使用 X(Twitter)）
+如果在 [「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/howtouse/addition)、[「不具合対応」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/trouble)、[「Q&A」](https://wataame89.github.io/documents-wataameya/zh/motchiriShader/qa) 中都找不到答案，可通过 [Booth](https://wataame89.booth.pm) 的消息功能联系作者。  
+不接受通过 X(Twitter) 私信的咨询。
 
 若是故障反馈，请尽量按照下述格式发送给我，以便更顺畅地进行排查。
 
@@ -10,7 +11,7 @@
 - 作者需要在自身环境中重现故障，因此请尽可能地提供详细信息。
 - 如要报告故障，请先确认在**未改动的 Avatar（Prefab 原样）**上是否也会发生同样的问题。
   - 若未改动的 Avatar 也会发生问题，则无需描述服装、工具等情况。
-- 图像请在 X(Twitter) 直接附上，若用 Booth 联系，可以使用 [imgur](https://imgur.com/upload) 等图床，将图片链接发给我。
+- 图片请直接附在 Booth 的消息中。
 
 :::
 

@@ -8,12 +8,13 @@
 
 ### 얼굴 마스크가 제공되지 않았나요?
 
-일부 아바타만 얼굴 마스크를 지원합니다. 얼굴 마스크가 포함되지 않은 아바타는…
+일부 아바타만 얼굴 마스크를 지원합니다.  
+얼굴 마스크가 포함되지 않은 아바타는 [「도입 방법」의 「마스크 제작」](./2_howtouse/21_install.md#마스크-제작)을 참고하여 직접 제작해 주세요.
 
 ### Unity 게임에서 사용하고 싶어요
 
-URP에 대응하는 별도의 모치리 셰이더를 개발 중입니다.  
-장차 공개할 예정이나, 개발에 활용하고 싶으시다면 문의해주세요.
+URP에 대응하는 별도의 모치리 셰이더를 개발하고 있습니다.  
+[모치리 셰이더 URP](https://wataame89.booth.pm/items/7260413)를 참고해 주세요.
 
 사용 예시: [ミスター秘密侵入 VR](https://www.dlsite.com/maniax/work/=/product_id/RJ01266526.html/?utm_medium=affiliate&utm_campaign=sns_link&utm_content=RJ01266526&utm_source=mr-vr-jp.github.io%2F)
 
@@ -25,7 +26,7 @@ Poiyomi로는 커스텀 셰이더를 작성할 수 없어, 현재로서는 지�
 
 #### 신방식:
 
-신방식은 비파괴 방식으로, 아바타 아래에 생긴 marshmallow_PB_Setup만 삭제하면 도입 전 상태로 복귀합니다.
+신방식은 비파괴 방식으로, 아바타 아래에 생긴 motchiri_shader_Setup만 삭제하면 도입 전 상태로 복귀합니다.
 
 #### 구방식:
 

@@ -63,8 +63,7 @@ Due to how Marshmallow PB works, it’s not possible to change its size in VRCha
 
 ### Using It on the Butt
 
-Because only one Marshmallow PB can be introduced, you cannot use it on both the chest and butt at the same time.  
-However, you might be able to if you bake it into the avatar using Modular Avatar’s Manual Bake Avatar. Note that this is not officially supported.
+Because only one Marshmallow PB can be introduced, you cannot use it on both the chest and butt at the same time.
 
 ### Want to Squish It with Both Players’ Arms
 

@@ -1,7 +1,8 @@
 
 # Inquiries
 
-If your question is not covered in [“How to Use/Advanced”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/addition), [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/trouble), or [“Q&A”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/QA), please contact the creator via [Booth](https://wataame89.booth.pm) or [X (Twitter)](https://twitter.com/wataameya_vr). (X(Twitter) is recommended because it’s easier to send images.)
+If your question is not covered in [“How to Use/Advanced”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/howtouse/addition), [“If You Run into Trouble”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/trouble), or [“Q&A”](https://wataame89.github.io/documents-wataameya/en/marshmallowPB/QA), please contact the creator by sending a message on [Booth](https://wataame89.booth.pm).  
+Inquiries via X (Twitter) DM are not accepted.
 
 When reporting a bug, using the format below will make the process smoother:
 
@@ -10,7 +11,7 @@ When reporting a bug, using the format below will make the process smoother:
 - We need to reproduce the bug in the author’s environment, so please provide as many details as possible.
 - When reporting a bug, please check whether the same issue occurs on an unmodified avatar (i.e., the prefab avatar with no changes).
   - If the unmodified avatar also shows the same bug, you don’t need to describe outfit or tool details.
-- If sending images on Booth, please use an image-sharing service such as [imgur](https://imgur.com/upload) and send the image URL. On X(Twitter), you can attach images directly.
+- Please attach images directly to your Booth message.
   :::
 
 ```

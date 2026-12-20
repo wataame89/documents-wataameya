@@ -8,12 +8,13 @@
 
 ### 面部遮罩没有附带吗？
 
-某些 Avatar 会附带面部遮罩，其他则没有。如果未附带，则需要自行制作。
+某些 Avatar 会附带面部遮罩，其他则没有。  
+如果未附带，请参考[「导入方法」中的「生成遮罩」](./2_howtouse/21_install.md#生成遮罩)自行制作。
 
 ### 想在 Unity 游戏中使用
 
 已另外开发了对应 URP 的「もっちりシェーダー」。  
-将来可能会公开，若想在开发中使用可与我联系。
+请参见 [もっちりシェーダー URP](https://wataame89.booth.pm/items/7260413)。
 
 使用示例：[ミスター秘密侵入 VR](https://www.dlsite.com/maniax/work/=/product_id/RJ01266526.html/?utm_medium=affiliate&utm_campaign=sns_link&utm_content=RJ01266526&utm_source=mr-vr-jp.github.io%2F)
 
@@ -25,7 +26,7 @@
 
 #### 新方式的情况：
 
-新方式为非破坏性导入，因此在 Avatar 下删除 marshmallow_PB_Setup 即可恢复导入前的状态。
+新方式为非破坏性导入，因此在 Avatar 下删除 motchiri_shader_Setup 即可恢复导入前的状态。
 
 #### 旧方式的情况：
 

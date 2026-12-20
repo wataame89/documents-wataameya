@@ -63,8 +63,7 @@
 
 ### 想把它用在臀部
 
-Marshmallow PB 只能引入一个，所以无法同时在胸部和臀部使用。  
-不过，如果使用 Modular Avatar 的 Manual Bake Avatar 将 PB 烧录到模型中，可能可以使用，但不在官方支持范围内。
+Marshmallow PB 只能引入一个，所以无法同时在胸部和臀部使用。
 
 ### 胸部拉伸过长
 
