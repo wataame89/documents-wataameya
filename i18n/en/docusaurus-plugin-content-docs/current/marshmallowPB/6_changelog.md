@@ -136,7 +136,7 @@ ver2.0.5 (2026/5/9)
 v1 (2025/12/13)
 ・Separated the version numbering from the main package. (Marshmallow_PB_ver2.0.5_DLC0 → Marshmallow_PB_DLC0_v1)
 v2 (2025/12/24)
-・Added support for Kaya, Ramune, and Rokona.
+・Added supported avatars (Kaya, Ramune, Rokona).
 ```
 
 ### Additional Preset Vol.1 (①)
