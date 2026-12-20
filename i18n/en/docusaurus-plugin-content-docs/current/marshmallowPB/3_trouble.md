@@ -48,19 +48,21 @@ If `marshmallow_PB_Setup` still remains even after entering Play mode via Gestur
 
 Check the installation steps again and fix the setup according to the message.
 
-At this time, the NDMF Console shows “A plugin has thrown an exception of type System.Exception. Please report this to the plugin author.”, but if the error text starts with `_Warning_` or `_Error_` (e.g., `System.Exception: _Warning_AdjustColliderPosition`), it is not a bug; it is a message telling you that the setup is not complete.
+From ver2.0.6, the same message is also shown in the NDMF Console as a “marshmallow PB” error.  
+In ver2.0.5 and earlier, the NDMF Console shows “A plugin has thrown an exception of type System.Exception. Please report this to the plugin author.”, but if the error text starts with `_Warning_` or `_Error_` (e.g., `System.Exception: _Warning_AdjustColliderPosition`), it is not a bug; it is a message telling you that the setup is not complete.
 
-The most common messages are:
+The most common messages are listed below. (The names starting with `_` are what the NDMF Console shows in ver2.0.5 and earlier.)
 
-- `_Warning_AdjustColliderPosition`: Shown for an unsupported avatar (no preset) when the collider position has not been adjusted. It is not a bug. Enable “For Unsupported Avatar/marshmallow_PB_L” under marshmallow_PB_Setup and align it with the chest. (See [“If Your Avatar Is Not Supported”](./2_howtouse/21_install.md#if-your-avatar-is-not-supported).)
-- `_Warning_NonUniformScale`: Shown when the X, Y, and Z scale values of the alignment collider (marshmallow_PB_L) for an unsupported avatar differ. Set X, Y, and Z to the same value. (ver2.0.4 or later)
-- `_Error_BreastBoneNotSet`: Shown when the chest bones are not specified. Set your avatar’s chest bones in “Breast_L” and “Breast_R” of marshmallow_PB_Setup.
-- `_Error_NotInitialized`: Shown when the parameters have not been initialized for ver2.0. Press “Parameter Initialization” in marshmallow_PB_Setup.  
-  It is also shown when the file of the selected preset is missing (when the Additional Preset has not been imported), so if initializing does not fix it, import the Additional Preset again.
-- `_Warning_RemoveOldPB`: Shown when a marshmallow_PB object remains directly under the avatar (for example, when it was already installed with the old method). Remove Marshmallow PB by referring to [“Reverting an Avatar That Has Marshmallow PB Installed” in “Q&A”](./4_QA.md#reverting-an-avatar-that-has-marshmallow-pb-installed), then install it.
-- `_Error_AnimatorIsHuman`: Shown when the avatar is not set to Humanoid. Set the avatar to Humanoid, or turn off “Apply preset using chest bone as the base” in Advanced Setting.
+- “For non-supported avatars (no preset) …” (`_Warning_AdjustColliderPosition`): Shown for an unsupported avatar (no preset) when the collider position has not been adjusted. It is not a bug. Enable “For Unsupported Avatar/marshmallow_PB_L” under marshmallow_PB_Setup and align it with the chest. (See [“If Your Avatar Is Not Supported”](./2_howtouse/21_install.md#if-your-avatar-is-not-supported).)
+- “… set the XYZ scale of the alignment collider (marshmallow_PB_L) to the same value.” (`_Warning_NonUniformScale`): Shown when the X, Y, and Z scale values of the alignment collider (marshmallow_PB_L) for an unsupported avatar differ. Set X, Y, and Z to the same value. (ver2.0.4 or later)
+- “Breast bones are not specified.” (`_Error_BreastBoneNotSet`): Shown when the chest bones are not specified. Set your avatar’s chest bones in “Breast_L” and “Breast_R” of marshmallow_PB_Setup.
+- “Parameters have not been initialized for version 2.0.0. …” (`_Error_NotInitialized`): Shown when the parameters have not been initialized for ver2.0. Press “Parameter Initialization” in marshmallow_PB_Setup.  
+  In ver2.0.5 and earlier, it is also shown when the file of the selected preset is missing (when the Additional Preset has not been imported), so if initializing does not fix it, import the Additional Preset again.
+- “The selected preset was not found. …” (ver2.0.6 or later): Shown when the file of the selected preset is missing (when the Additional Preset has not been imported). Import the Additional Preset, or select a preset again.
+- “Marshmallow PB (old method) is set on your avatar. …” (`_Warning_RemoveOldPB`): Shown when a marshmallow_PB object remains directly under the avatar (for example, when it was already installed with the old method). Remove Marshmallow PB by referring to [“Reverting an Avatar That Has Marshmallow PB Installed” in “Q&A”](./4_QA.md#reverting-an-avatar-that-has-marshmallow-pb-installed), then install it.
+- “The avatar is not set to Humanoid. …” (`_Error_AnimatorIsHuman`): Shown when the avatar is not set to Humanoid. Set the avatar to Humanoid, or turn off “Apply preset using chest bone as the base” in Advanced Setting.
 
-If marshmallow_PB_Setup shows “This avatar is supported via DLC.” and the settings are not displayed, the file of the selected preset is missing.  
+If marshmallow_PB_Setup shows “The selected preset is not in this project.” (“This avatar is supported via DLC.” in ver2.0.5 and earlier) and the settings are not displayed, the file of the selected preset is missing.  
 The same message is shown for avatars in the free Additional Preset ⓪, so import the corresponding Additional Preset.
 
 #### If errors appear in the NDMF Console

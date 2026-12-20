@@ -48,19 +48,21 @@ Gesture Manager로 재생 모드에 들어갔을 때도 `marshmallow_PB_Setup`�
 
 도입 방법을 다시 확인하고, 메시지에 적힌 지시대로 설정을 수정해 주세요.
 
-이때 NDMF Console에는 플러그인에서 System.Exception 에러가 발생했으니 플러그인 제작자에게 보고해 달라는 내용이 표시되지만, 에러 문구가 `_Warning_`, `_Error_`로 시작하는 경우(예: `System.Exception: _Warning_AdjustColliderPosition`)는 버그가 아니라, 설정이 부족하다는 것을 알려 주는 메시지입니다.
+ver2.0.6 이후에는 NDMF Console에도 「marshmallow PB」 에러로 같은 메시지가 표시됩니다.  
+ver2.0.5 이전에는 NDMF Console에 플러그인에서 System.Exception 에러가 발생했으니 플러그인 제작자에게 보고해 달라는 내용이 표시되지만, 에러 문구가 `_Warning_`, `_Error_`로 시작하는 경우(예: `System.Exception: _Warning_AdjustColliderPosition`)는 버그가 아니라, 설정이 부족하다는 것을 알려 주는 메시지입니다.
 
-자주 표시되는 메시지는 다음과 같습니다.
+자주 표시되는 메시지는 다음과 같습니다. (`_`로 시작하는 이름은 ver2.0.5 이전의 NDMF Console에 표시되는 것입니다)
 
-- `_Warning_AdjustColliderPosition`: 비대응 아바타(프리셋 없음)에서 콜라이더 위치가 조정되지 않았을 때 표시되는 메시지입니다. 버그가 아닙니다. marshmallow_PB_Setup 하위의 “For Unsupported Avatar/marshmallow_PB_L”를 ON으로 하고 가슴 위치에 맞춰 주세요. ([「비대응 아바타인 경우」](./2_howtouse/21_install.md#비대응-아바타인-경우) 참고)
-- `_Warning_NonUniformScale`: 비대응 아바타의 위치 맞춤용 콜라이더(marshmallow_PB_L)의 스케일이 XYZ에서 서로 다를 때 표시되는 메시지입니다. XYZ를 같은 값으로 맞춰 주세요. (ver2.0.4 이후)
-- `_Error_BreastBoneNotSet`: 가슴 본이 지정되지 않았을 때 표시되는 에러입니다. marshmallow_PB_Setup의 「가슴본(왼쪽)」「가슴본(오른쪽)」에 아바타의 가슴 본을 설정해 주세요.
-- `_Error_NotInitialized`: 파라미터가 ver2.0용으로 초기화되지 않았을 때 표시되는 에러입니다. marshmallow_PB_Setup의 「파라미터 초기화」를 눌러 주세요.  
-  선택한 프리셋의 파일이 없는 경우(추가 프리셋을 임포트하지 않은 경우)에도 표시되므로, 초기화해도 해결되지 않으면 추가 프리셋을 다시 임포트해 주세요.
-- `_Warning_RemoveOldPB`: 아바타 바로 아래에 marshmallow_PB 오브젝트가 남아 있는 경우(구방식으로 이미 도입한 경우 등)에 표시되는 메시지입니다. [「Q&A」의 「마시마로 PB를 도입한 아바타를 원래대로 되돌리고 싶다」](./4_QA.md#마시마로-pb를-도입한-아바타를-원래대로-되돌리고-싶다)를 참고해 마시멜로 PB를 제거한 뒤 도입해 주세요.
-- `_Error_AnimatorIsHuman`: 아바타가 Humanoid로 설정되어 있지 않은 경우에 표시되는 에러입니다. 아바타를 Humanoid로 설정하거나, Advanced Setting의 「체스트 본 베이스로 프리셋 적용」을 꺼 주세요.
+- 「비지원 아바타(프리셋 없음)의 경우…」(`_Warning_AdjustColliderPosition`): 비대응 아바타(프리셋 없음)에서 콜라이더 위치가 조정되지 않았을 때 표시되는 메시지입니다. 버그가 아닙니다. marshmallow_PB_Setup 하위의 “For Unsupported Avatar/marshmallow_PB_L”를 ON으로 하고 가슴 위치에 맞춰 주세요. ([「비대응 아바타인 경우」](./2_howtouse/21_install.md#비대응-아바타인-경우) 참고)
+- 「미지원 아바타의 정렬용 콜라이더(marshmallow_PB_L)의 XYZ 스케일을 동일한 값으로 설정해 주세요.」(`_Warning_NonUniformScale`): 비대응 아바타의 위치 맞춤용 콜라이더(marshmallow_PB_L)의 스케일이 XYZ에서 서로 다를 때 표시되는 메시지입니다. XYZ를 같은 값으로 맞춰 주세요. (ver2.0.4 이후)
+- 「가슴본이 지정되어 있지 않습니다.」(`_Error_BreastBoneNotSet`): 가슴 본이 지정되지 않았을 때 표시되는 에러입니다. marshmallow_PB_Setup의 「가슴본(왼쪽)」「가슴본(오른쪽)」에 아바타의 가슴 본을 설정해 주세요.
+- 「파라미터가 v2.0.0용으로 초기화되지 않았습니다. …」(`_Error_NotInitialized`): 파라미터가 ver2.0용으로 초기화되지 않았을 때 표시되는 에러입니다. marshmallow_PB_Setup의 「파라미터 초기화」를 눌러 주세요.  
+  ver2.0.5 이전에는 선택한 프리셋의 파일이 없는 경우(추가 프리셋을 임포트하지 않은 경우)에도 표시되므로, 초기화해도 해결되지 않으면 추가 프리셋을 다시 임포트해 주세요.
+- 「선택한 프리셋을 찾을 수 없습니다. …」(ver2.0.6 이후): 선택한 프리셋의 파일이 없는 경우(추가 프리셋을 임포트하지 않은 경우)에 표시되는 에러입니다. 추가 프리셋을 임포트하거나 프리셋을 다시 선택해 주세요.
+- 「아바타에 마쥬마로 PB(구 방식)가 설정되어 있습니다. …」(`_Warning_RemoveOldPB`): 아바타 바로 아래에 marshmallow_PB 오브젝트가 남아 있는 경우(구방식으로 이미 도입한 경우 등)에 표시되는 메시지입니다. [「Q&A」의 「마시마로 PB를 도입한 아바타를 원래대로 되돌리고 싶다」](./4_QA.md#마시마로-pb를-도입한-아바타를-원래대로-되돌리고-싶다)를 참고해 마시멜로 PB를 제거한 뒤 도입해 주세요.
+- 「아바타 설정이 휴머노이드가 아닙니다. …」(`_Error_AnimatorIsHuman`): 아바타가 Humanoid로 설정되어 있지 않은 경우에 표시되는 에러입니다. 아바타를 Humanoid로 설정하거나, Advanced Setting의 「체스트 본 베이스로 프리셋 적용」을 꺼 주세요.
 
-marshmallow_PB_Setup에 「※이 아바타는 DLC로 지원됩니다.」라고 표시되고 설정 항목이 표시되지 않는 경우에는, 선택 중인 프리셋의 파일이 없습니다.  
+marshmallow_PB_Setup에 「※선택한 프리셋이 프로젝트에 없습니다.」(ver2.0.5 이전에는 「※이 아바타는 DLC로 지원됩니다.」)라고 표시되고 설정 항목이 표시되지 않는 경우에는, 선택 중인 프리셋의 파일이 없습니다.  
 무료 추가 프리셋 ⓪의 아바타에서도 같은 메시지가 표시되므로, 해당하는 추가 프리셋을 임포트해 주세요.
 
 #### NDMF Console에 에러가 표시되는 경우

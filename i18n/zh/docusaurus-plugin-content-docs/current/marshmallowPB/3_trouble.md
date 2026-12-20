@@ -48,19 +48,21 @@
 
 请重新确认安装步骤，并按照信息中的指示修正设置。
 
-此时 NDMF Console 中会显示插件发生了 System.Exception 错误、请向插件作者报告的内容，但如果错误文字以 `_Warning_`、`_Error_` 开头（例：`System.Exception: _Warning_AdjustColliderPosition`），则并非故障，而是提示设置尚未完成的信息。
+ver2.0.6 及以后，NDMF Console 中也会以「marshmallow PB」错误的形式显示相同的信息。  
+ver2.0.5 及以前，NDMF Console 中会显示插件发生了 System.Exception 错误、请向插件作者报告的内容，但如果错误文字以 `_Warning_`、`_Error_` 开头（例：`System.Exception: _Warning_AdjustColliderPosition`），则并非故障，而是提示设置尚未完成的信息。
 
-常见的信息如下。
+常见的信息如下。（以 `_` 开头的名称是 ver2.0.5 及以前在 NDMF Console 中显示的内容）
 
-- `_Warning_AdjustColliderPosition`：未支持头像（无预设）且尚未调整碰撞体位置时显示的信息，并非故障。请启用 marshmallow_PB_Setup 下的 “For Unsupported Avatar/marshmallow_PB_L”，并将其对准胸部位置。（参阅[「未支持头像的情况」](./2_howtouse/21_install.md#未支持头像的情况)）
-- `_Warning_NonUniformScale`：未支持头像的对齐用碰撞体（marshmallow_PB_L）的 XYZ 缩放不一致时显示的信息。请将 XYZ 设为相同的数值。（ver2.0.4 及以后）
-- `_Error_BreastBoneNotSet`：未指定胸部骨骼时显示的错误。请在 marshmallow_PB_Setup 的「乳房骨(左侧)」「乳房骨(右侧)」中设置头像的胸部骨骼。
-- `_Error_NotInitialized`：参数尚未初始化为 ver2.0 用时显示的错误。请点击 marshmallow_PB_Setup 中的「参数初始化」。  
-  所选预设的文件不存在时（未导入追加预设时）也会显示此错误，因此如果初始化后仍未解决，请重新导入追加预设。
-- `_Warning_RemoveOldPB`：头像正下方残留有 marshmallow_PB 对象时（例如已用旧方式安装时）显示的信息。请参考[「Q&A」中的「想将导入了 Marshmallow PB 的头像还原到最初」](./4_QA.md#想将导入了-marshmallow-pb-的头像还原到最初)移除 Marshmallow PB 后再安装。
-- `_Error_AnimatorIsHuman`：头像未设置为 Humanoid 时显示的错误。请将头像设置为 Humanoid，或关闭 Advanced Setting 中的「以胸部骨骼为基准应用预设」。
+- 「对于不支持的头像(无预设)…」（`_Warning_AdjustColliderPosition`）：未支持头像（无预设）且尚未调整碰撞体位置时显示的信息，并非故障。请启用 marshmallow_PB_Setup 下的 “For Unsupported Avatar/marshmallow_PB_L”，并将其对准胸部位置。（参阅[「未支持头像的情况」](./2_howtouse/21_install.md#未支持头像的情况)）
+- 「对于不受支持的头像，请将对齐用碰撞体（marshmallow_PB_L）的 XYZ 缩放设置为相同的数值。」（`_Warning_NonUniformScale`）：未支持头像的对齐用碰撞体（marshmallow_PB_L）的 XYZ 缩放不一致时显示的信息。请将 XYZ 设为相同的数值。（ver2.0.4 及以后）
+- 「未指定乳房骨。」（`_Error_BreastBoneNotSet`）：未指定胸部骨骼时显示的错误。请在 marshmallow_PB_Setup 的「乳房骨(左侧)」「乳房骨(右侧)」中设置头像的胸部骨骼。
+- 「参数尚未为 v2.0.0 初始化。…」（`_Error_NotInitialized`）：参数尚未初始化为 ver2.0 用时显示的错误。请点击 marshmallow_PB_Setup 中的「参数初始化」。  
+  ver2.0.5 及以前，所选预设的文件不存在时（未导入追加预设时）也会显示此错误，因此如果初始化后仍未解决，请重新导入追加预设。
+- 「找不到所选的预设。…」（ver2.0.6 及以后）：所选预设的文件不存在时（未导入追加预设时）显示的错误。请导入追加预设，或重新选择预设。
+- 「头像中设置了 Marshmallow PB(旧方法)。…」（`_Warning_RemoveOldPB`）：头像正下方残留有 marshmallow_PB 对象时（例如已用旧方式安装时）显示的信息。请参考[「Q&A」中的「想将导入了 Marshmallow PB 的头像还原到最初」](./4_QA.md#想将导入了-marshmallow-pb-的头像还原到最初)移除 Marshmallow PB 后再安装。
+- 「头像未设置为人形模式。…」（`_Error_AnimatorIsHuman`）：头像未设置为 Humanoid 时显示的错误。请将头像设置为 Humanoid，或关闭 Advanced Setting 中的「以胸部骨骼为基准应用预设」。
 
-如果 marshmallow_PB_Setup 中显示「※此头像通过 DLC 支持。」且不显示设置项目，说明所选预设的文件不存在。  
+如果 marshmallow_PB_Setup 中显示「※项目中没有所选的预设。」（ver2.0.5 及以前为「※此头像通过 DLC 支持。」）且不显示设置项目，说明所选预设的文件不存在。  
 免费的追加预设 ⓪ 的头像也会显示相同的信息，请导入对应的追加预设。
 
 #### 如果 NDMF Console 中出现错误
