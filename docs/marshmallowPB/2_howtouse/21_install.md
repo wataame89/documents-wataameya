@@ -29,7 +29,7 @@
 
 :::caution
 アバターに**ver2.0.0 以前のましゅまろ PB が入っている場合**は初めにパラメータの初期化を行ってください。(行わない場合、動作しません)  
-正常に動作しない場合は、[「不具合対応」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/qa)を確認してみて下さい。  
+正常に動作しない場合は、[「不具合対応」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)を確認してみて下さい。  
 :::
 
 <br/>

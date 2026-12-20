@@ -2,7 +2,7 @@
 
 :::info 页面说明
 当你怀疑 Marshmallow PB 没有正常工作时，请参考本页面。  
-（如果运行正常，请参阅[「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)或[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/qa)。）
+（如果运行正常，请参阅[「使用方法/进阶篇」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)或[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)。）
 :::
 
 ### 衣服发生穿模时

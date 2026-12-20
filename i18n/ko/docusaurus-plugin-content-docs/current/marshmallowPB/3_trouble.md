@@ -2,7 +2,7 @@
 
 :::info 페이지 설명
 마시멜로 PB가 제대로 동작하지 않는 것 같을 때 참고하는 페이지입니다.  
-(정상 동작하고 있다면, [「사용법/응용편」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)이나 [「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/qa)를 확인해 주세요.)
+(정상 동작하고 있다면, [「사용법/응용편」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)이나 [「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)를 확인해 주세요.)
 :::
 
 ### 옷이 가슴을 관통하는 경우

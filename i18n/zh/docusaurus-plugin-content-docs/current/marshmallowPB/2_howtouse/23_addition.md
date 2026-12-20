@@ -2,7 +2,7 @@
 
 :::info 页面说明
 当 Marshmallow PB 正常工作时，如果你想进一步细致地控制其行为，请参考本页面。  
-（一般性问题请参阅[「出现问题时」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)或[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/qa)。）
+（一般性问题请参阅[「出现问题时」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)或[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)。）
 :::
 
 ### 调整 Marshmallow PB 的晃动

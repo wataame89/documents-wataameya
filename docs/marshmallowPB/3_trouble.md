@@ -2,7 +2,7 @@
 
 :::info ページの説明
 **ましゅまろ PB が正常に動作していない**と思われる場合に参照するページです。  
-(正常に動作している場合は、[「使い方/応用編」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/qa)を参照)
+(正常に動作している場合は、[「使い方/応用編」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)を参照)
 :::
 
 ### 服が貫通してしまう場合

@@ -2,7 +2,7 @@
 
 :::info Page Description
 Refer to this page if you suspect Marshmallow PB is not working correctly.  
-(If it is working correctly, see [“How to Use/Advanced”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition) or [“Q&A”](https://wataame89.github.io/documents-wataameya/marshmallowPB/qa).)
+(If it is working correctly, see [“How to Use/Advanced”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition) or [“Q&A”](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA).)
 :::
 
 ### If Clothing Clips Through

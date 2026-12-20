@@ -26,7 +26,7 @@
 :::caution
 如果头像上已经安装了 **Marshmallow PB ver2.0.0 或更早版本**，请先进行参数初始化。  
 若跳过该步骤，系统将无法正常运行。  
-若仍然不能正确工作，请参考[「出现问题时」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)或[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/qa)。
+若仍然不能正确工作，请参考[「出现问题时」](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)或[「Q&A」](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA)。
 :::
 
 <br/>

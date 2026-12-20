@@ -1,7 +1,7 @@
 
 # 联系我们
 
-如果您的问题不在 [“使用方法 / 应用篇”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、[“当遇到问题时”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、[“Q&A”](https://wataame89.github.io/documents-wataameya/marshmallowPB/qa) 中提及，请通过 [Booth](https://wataame89.booth.pm) 或 [X(Twitter)](https://twitter.com/wataameya_vr) 联系作者。（由于发送图片更方便，推荐使用 X(Twitter)）
+如果您的问题不在 [“使用方法 / 应用篇”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、[“当遇到问题时”](https://wataame89.github.io/documents-wataameya/marshmallowPB/howtouse/addition)、[“Q&A”](https://wataame89.github.io/documents-wataameya/marshmallowPB/QA) 中提及，请通过 [Booth](https://wataame89.booth.pm) 或 [X(Twitter)](https://twitter.com/wataameya_vr) 联系作者。（由于发送图片更方便，推荐使用 X(Twitter)）
 
 在汇报 Bug 时，若能按以下格式填写，将更便于我们处理。
 
