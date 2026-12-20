@@ -55,7 +55,7 @@ Modular Avatar の[Non-Destructive Modular Framework(NDMF)](https://github.com/b
 舞夜 Maya、桔梗 Kikyo、セレスティア Selestia、萌 Moe、マヌカ Manuka、愛莉 Airi、しなの Shinano、ミルティナ Milltina、イチゴ Ichigo、ルミナ Lumina、まよ Mayo
 
 **追加プリセット ⓪ (無料) (ver1.0 対応アバター＋α)**  
-イナバ Inaba、イメリス Imeris、ここあ Kokoa、竜胆 Rindo、チューベローズ Tuberose、ルーシュカ Rushka、ユギ ミヨ Yugi Miyo、チセ Chise、くろなつ Kuronatu、森羅 Shinra、卯月 Uzuki、ライム Lime、ヴェール Velle、あのん Anon、リーファ Leefa、サタリナ族のメイドさん Satarina、珀杏 Hakua、瑞希 Mizuki、狐雪 Koyuki、ソフィナ Sophina、龍のヨルちゃん Yoru、ラシューシャ Lasyusha、シャオファ Xiaohua、凪 Nagi、シフォン Chiffon、リルモワ Liloumois、ルゼブル Lzebul、サリア Saria、伊奈波かや InabaKaya、モルフォ Morpho、しお Sio、きゃろん Kyalong、キスマ UltimateKissMa、ナナセ・ノワール Nanase Noir、真冬 Mafuyu、ルルネ Rurune、ショコラ Chocolat、りりか Ririka、ミルフィ Milfy、エク Eku、真央 Mao、ぷまちゃん Pmma、リナシータ Rinasciita、華夜 Kaya、ラムネ Ramune、ロコナ Rokona
+イナバ Inaba、イメリス Imeris、ここあ Kokoa、竜胆 Rindo、チューベローズ Tuberose、ルーシュカ Rushka、ユギ ミヨ Yugi Miyo、チセ Chise、くろなつ Kuronatu、森羅 Shinra、卯月 Uzuki、ライム Lime、ヴェール Velle、あのん Anon、リーファ Leefa、サタリナ族のメイドさん Satarina、珀杏 Hakua、瑞希 Mizuki、狐雪 Koyuki、ソフィナ Sophina、龍のヨルちゃん Yollchang、ラシューシャ Lasyusha、シャオファ Xiaohua、凪 Nagi、シフォン Chiffon、リルモワ Liloumois、ルゼブル Lzebul、サリア Saria、伊奈波かや InabaKaya、モルフォ Morpho、しお Sio、きゃろん Kyalong、キスマ UltimateKissMa、ナナセ・ノワール Nanase Noir、真冬 Mafuyu、ルルネ Rurune、ショコラ Chocolat、りりか Ririka、ミルフィ Milfy、エク Eku、真央 Mao、ぷまちゃん Pmma、リナシータ Rinasciita、華夜 Kaya、ラムネ Ramune、ロコナ Rokona
 
 **追加プリセット ① (有料)**  
 プラム Plum、クマリ Kumaly、ラズリ Lazuli、まおん Maon、しゅあん Shuan、ウェンディ Wendy、フレア Flare、さんぷらすうの 3+1、りる Riru、カプリィナ Caprilina、海咲 Misaki、輝夜 Kaguya、ゆめか Yumeka  

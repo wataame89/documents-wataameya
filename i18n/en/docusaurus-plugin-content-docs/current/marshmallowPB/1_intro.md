@@ -54,7 +54,7 @@ In Marshmallow PB ver2.0, the internal system was rebuilt, the configuration ite
 Maya, Kikyo, Selestia, Moe, Manuka, Airi, Shinano, Milltina, Ichigo, Lumina, Mayo
 
 **Additional Preset Vol.0 (⓪) (free) (avatars supported in ver1.0, and more)**  
-Inaba, Imeris, Kokoa, Rindo, Tuberose, Rushka, Yugi Miyo, Chise, Kuronatu, Shinra, Uzuki, Lime, Velle, Anon, Leefa, Maid from the Satarina Tribe, Hakua, Mizuki, Koyuki, Sophina, Yoru, Lasyusha, Xiaohua, Nagi, Chiffon, Liloumois, Lzebul, Saria, InabaKaya, Morpho, Sio, Kyalong, UltimateKissMa, Nanase Noir, Mafuyu, Rurune, Chocolat, Ririka, Milfy, Eku, Mao, Pmma, Rinasciita, Kaya, Ramune, Rokona
+Inaba, Imeris, Kokoa, Rindo, Tuberose, Rushka, Yugi Miyo, Chise, Kuronatu, Shinra, Uzuki, Lime, Velle, Anon, Leefa, Maid from the Satarina Tribe, Hakua, Mizuki, Koyuki, Sophina, Yollchang, Lasyusha, Xiaohua, Nagi, Chiffon, Liloumois, Lzebul, Saria, InabaKaya, Morpho, Sio, Kyalong, UltimateKissMa, Nanase Noir, Mafuyu, Rurune, Chocolat, Ririka, Milfy, Eku, Mao, Pmma, Rinasciita, Kaya, Ramune, Rokona
 
 **Additional Preset Vol.1 (①) (paid)**  
 Plum, Kumaly, Lazuli, Maon, Shuan, Wendy, Flare, 3+1, Riru, Caprilina, Misaki, Kaguya, Yumeka  

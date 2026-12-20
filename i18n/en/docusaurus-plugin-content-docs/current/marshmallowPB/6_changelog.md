@@ -75,7 +75,7 @@ ver1.7.6 (2024/01/20)
 ・Changed so it doesn’t interfere with other players’ head colliders.
 ver1.7.7 (2024/01/31)
 ・Changed so the orientation of the chest collider is reflected when setting up unsupported avatars.
-・Slightly adjusted the preset for Dragon Yoru-chan.
+・Slightly adjusted the preset for Yollchang.
 ver1.7.8 (2024/03/10)
 ・Changed the timing of Marshmallow PB generation.
 ・Now deletes the original PB specified by a separate path.

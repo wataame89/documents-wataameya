@@ -54,7 +54,7 @@ ver2.0에서는 내부 시스템을 전면 개편하고, 설정 항목을 재정
 Maya, Kikyo, Selestia, Moe, Manuka, Airi, Shinano, Milltina, Ichigo, Lumina, Mayo
 
 **추가 프리셋 ⓪ (Additional Preset Vol.0) (무료) (ver1.0 대응 아바타 + α)**  
-Inaba, Imeris, Kokoa, Rindo, Tuberose, Rushka, Yugi Miyo, Chise, Kuronatu, Shinra, Uzuki, Lime, Velle, Anon, Leefa, Satarina 종족의 메이드, Hakua, Mizuki, Koyuki, Sophina, Yoru, Lasyusha, Xiaohua, Nagi, Chiffon, Liloumois, Lzebul, Saria, InabaKaya, Morpho, Sio, Kyalong, UltimateKissMa, Nanase Noir, Mafuyu, Rurune, Chocolat, Ririka, Milfy, Eku, Mao, Pmma, Rinasciita, Kaya, Ramune, Rokona
+Inaba, Imeris, Kokoa, Rindo, Tuberose, Rushka, Yugi Miyo, Chise, Kuronatu, Shinra, Uzuki, Lime, Velle, Anon, Leefa, Satarina 종족의 메이드, Hakua, Mizuki, Koyuki, Sophina, Yollchang, Lasyusha, Xiaohua, Nagi, Chiffon, Liloumois, Lzebul, Saria, InabaKaya, Morpho, Sio, Kyalong, UltimateKissMa, Nanase Noir, Mafuyu, Rurune, Chocolat, Ririka, Milfy, Eku, Mao, Pmma, Rinasciita, Kaya, Ramune, Rokona
 
 **추가 프리셋 ① (Additional Preset Vol.1) (유료)**  
 Plum, Kumaly, Lazuli, Maon, Shuan, Wendy, Flare, 3+1, Riru, Caprilina, Misaki, Kaguya, Yumeka  

@@ -30,7 +30,7 @@ ver2.0.0 이후에는 Modular Avatar의 [Non-Destructive Modular Framework(NDMF)
 
 ### 지원 아바타
 
-Amanatsu, Anon, Carukia, Ciel, Haoran, Imeris, Karin, Kikyo, Kokoa, Koyuki, Leefa, Liqu, Luruleah, Mariel, Maya, Merino, Rindo, Rushina, Selestia, Tycho, Ururu, Wolferia, Chise, AA_body, Ash, Sephira, Elinyaa, Inuinu, Nayu, RadDollV2, Rainy, RearAlice, Rusk, Shinonome, Soraha, TETRA, Yuukosan, Zome, Kyoko, Rushka, LSbody, limilia, Ruary, Lilithia, Mona, Meiyun, Moe, DiEZ, kohaku, Lime, Lucifer, Manuka, Chiffon, DELTAFLAIR, Kuronatu, Lasyusha, Liloumois, Mizuki, Rurune, Sinra, Sio, Uzuki, Velle, Yollchang, Airi, Shinano, Milltina, Ichigo, Ririka, Mao
+Amanatsu, Anon, Carukia, Ciel, Haoran, Imeris, Karin, Kikyo, Kokoa, Koyuki, Leefa, Liqu, Luruleah, Mariel, Maya, Merino, Rindo, Rushina, Selestia, Tycho, Ururu, Wolferia, Chise, AA_body, Ash, Sephira, Elinyaa, Inuinu, Nayu, RadDollV2, Rainy, RearAlice, Rusk, Shinonome, Soraha, TETRA, Yuukosan, Zome, Kyoko, Rushka, LSbody, limilia, Ruary, Lilithia, Mona, Meiyun, Moe, DiEZ, kohaku, Lime, Lucifer, Manuka, Chiffon, DELTAFLAIR, Kuronatu, Lasyusha, Liloumois, Mizuki, Rurune, Shinra, Sio, Uzuki, Velle, Yollchang, Airi, Shinano, Milltina, Ichigo, Ririka, Mao
 
 ### 주의
 
