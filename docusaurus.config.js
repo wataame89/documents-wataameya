@@ -9,7 +9,7 @@ import { themes as prismThemes } from "prism-react-renderer";
     baseUrl: "/documents-wataameya/",
     onBrokenLinks: "throw",
     onBrokenMarkdownLinks: "warn",
-    favicon: "img/wataameya.png",
+    favicon: "img/favicon.png",
     organizationName: "wataame89", // Usually your GitHub org/user name.
     projectName: "documents-wataameya", // Usually your repo name.
 
@@ -41,7 +41,7 @@ import { themes as prismThemes } from "prism-react-renderer";
         navbar: {
           title: "綿飴屋 Wataameya",
           logo: {
-            alt: "My Site Logo",
+            alt: "綿飴屋 Wataameya",
             src: "img/wataameya_logo_web.png",
           },
           items: [
@@ -108,7 +108,7 @@ import { themes as prismThemes } from "prism-react-renderer";
               ],
             },
           ],
-          copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+          copyright: `Copyright © ${new Date().getFullYear()} 綿飴屋 Wataameya. Built with Docusaurus.`,
         },
         prism: {
           theme: prismThemes.github,
