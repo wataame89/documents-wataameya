@@ -128,6 +128,10 @@ ver2.0.4(2025/12/17)
 ver2.0.5(2026/5/9)
 ・新增支持的头像（まよ Mayo）。
 ・修正了头像搜索界面的 UI。
+ver2.0.6(2026/12/◯)
+・修复了设置不完整时，警告显示为请向插件作者报告的内容的问题。（现在会直接显示警告内容）
+・修正了部分警告内容。
+・修正了 まよ Mayo 的预设。（修复了头像自带的胸部 PhysBone 残留的 Bug，并添加了手臂碰撞体）
 ```
 
 ### 追加预设 ⓪（Additional Preset Vol.0）
@@ -137,6 +141,8 @@ v1(2025/12/13)
 ・将版本号与本体分开。（Marshmallow_PB_ver2.0.5_DLC0→Marshmallow_PB_DLC0_v1）
 v2(2025/12/24)
 ・新增支持的头像（華夜 Kaya、ラムネ Ramune、ロコナ Rokona）。
+v3(2026/12/◯)
+・修复了 森羅 Shinra、きゃろん Kyalong、ナナセ・ノワール Nanase Noir 中头像自带的胸部 PhysBone 残留的 Bug。
 ```
 
 ### 追加预设 ①（Additional Preset Vol.1）
@@ -148,5 +154,9 @@ v2(2026/5/9)
 ・新增支持的头像（さんぷらすうの 3+1、りる Riru）。
 v3(2026/9/20)
 ・新增支持的头像（カプリィナ Caprilina、海咲 Misaki、輝夜 Kaguya、ゆめか Yumeka）。
+v4(2026/12/◯)
+・新增支持的头像（ソルト Salt、ミダリス Midaris、カザリス Cazalis、うらら Urara、リンネ Linne、クロキ Kuroki、ガルネラ Galnera、K02、ディアナ Diana、すあら Suara）。
+・修复了 さんぷらすうの 3+1 中头像自带的胸部 PhysBone 残留的 Bug。
+・为 クマリ Kumaly、しゅあん Shuan、ウェンディ Wendy、さんぷらすうの 3+1、りる Riru、海咲 Misaki 添加了手臂碰撞体。
 ```
 

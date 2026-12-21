@@ -57,7 +57,7 @@ Maya, Kikyo, Selestia, Moe, Manuka, Airi, Shinano, Milltina, Ichigo, Lumina, May
 Inaba, Imeris, Kokoa, Rindo, Tuberose, Rushka, Yugi Miyo, Chise, Kuronatu, Shinra, Uzuki, Lime, Velle, Anon, Leefa, Maid from the Satarina Tribe, Hakua, Mizuki, Koyuki, Sophina, Yollchang, Lasyusha, Xiaohua, Nagi, Chiffon, Liloumois, Lzebul, Saria, InabaKaya, Morpho, Sio, Kyalong, UltimateKissMa, Nanase Noir, Mafuyu, Rurune, Chocolat, Ririka, Milfy, Eku, Mao, Pmma, Rinasciita, Kaya, Ramune, Rokona
 
 **Additional Preset Vol.1 (①) (paid)**  
-Plum, Kumaly, Lazuli, Maon, Shuan, Wendy, Flare, 3+1, Riru, Caprilina, Misaki, Kaguya, Yumeka  
+Plum, Kumaly, Lazuli, Maon, Shuan, Wendy, Flare, 3+1, Riru, Caprilina, Misaki, Kaguya, Yumeka, Salt, Midaris, Cazalis, Urara, Linne, Kuroki, Galnera, K02, Diana, Suara  
 + avatars that will be newly supported in the future  
 (Some avatars may be moved to Basic Support after a certain period of time.)
 

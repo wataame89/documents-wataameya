@@ -128,6 +128,10 @@ ver2.0.4 (2025/12/17)
 ver2.0.5 (2026/5/9)
 ・Added supported avatars (Mayo).
 ・Fixed the UI of the avatar search screen.
+ver2.0.6 (2026/12/◯)
+・Fixed an issue where warnings about incomplete settings were shown as “Please report this to the plugin author.” (The warning text itself is now shown.)
+・Revised some of the warning texts.
+・Fixed the Mayo preset. (Fixed a bug where the avatar's own chest PhysBone was left in place, and added arm colliders.)
 ```
 
 ### Additional Preset Vol.0 (⓪)
@@ -137,6 +141,8 @@ v1 (2025/12/13)
 ・Separated the version numbering from the main package. (Marshmallow_PB_ver2.0.5_DLC0 → Marshmallow_PB_DLC0_v1)
 v2 (2025/12/24)
 ・Added supported avatars (Kaya, Ramune, Rokona).
+v3 (2026/12/◯)
+・Fixed a bug where the avatar's own chest PhysBone was left in place on Shinra, Kyalong, and Nanase Noir.
 ```
 
 ### Additional Preset Vol.1 (①)
@@ -148,5 +154,9 @@ v2 (2026/5/9)
 ・Added supported avatars (3+1, Riru).
 v3 (2026/9/20)
 ・Added supported avatars (Caprilina, Misaki, Kaguya, Yumeka).
+v4 (2026/12/◯)
+・Added supported avatars (Salt, Midaris, Cazalis, Urara, Linne, Kuroki, Galnera, K02, Diana, Suara).
+・Fixed a bug where the avatar's own chest PhysBone was left in place on 3+1.
+・Added arm colliders to Kumaly, Shuan, Wendy, 3+1, Riru, and Misaki.
 ```
 

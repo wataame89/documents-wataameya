@@ -57,7 +57,7 @@ Maya, Kikyo, Selestia, Moe, Manuka, Airi, Shinano, Milltina, Ichigo, Lumina, May
 Inaba, Imeris, Kokoa, Rindo, Tuberose, Rushka, Yugi Miyo, Chise, Kuronatu, Shinra, Uzuki, Lime, Velle, Anon, Leefa, Satarina 종족의 메이드, Hakua, Mizuki, Koyuki, Sophina, Yollchang, Lasyusha, Xiaohua, Nagi, Chiffon, Liloumois, Lzebul, Saria, InabaKaya, Morpho, Sio, Kyalong, UltimateKissMa, Nanase Noir, Mafuyu, Rurune, Chocolat, Ririka, Milfy, Eku, Mao, Pmma, Rinasciita, Kaya, Ramune, Rokona
 
 **추가 프리셋 ① (Additional Preset Vol.1) (유료)**  
-Plum, Kumaly, Lazuli, Maon, Shuan, Wendy, Flare, 3+1, Riru, Caprilina, Misaki, Kaguya, Yumeka  
+Plum, Kumaly, Lazuli, Maon, Shuan, Wendy, Flare, 3+1, Riru, Caprilina, Misaki, Kaguya, Yumeka, Salt, Midaris, Cazalis, Urara, Linne, Kuroki, Galnera, K02, Diana, Suara  
 + 앞으로 새로 대응하는 아바타  
 (아바타에 따라서는 일정 기간이 지난 뒤 기본 대응으로 옮겨지는 경우가 있습니다.)
 

@@ -23,7 +23,7 @@ For the avatars covered by each one, see [“Introduction”](./1_intro.md#suppo
 ### Do I Only Need to Import the Latest Version of an Additional Preset
 
 The latest version also contains all presets from the previous versions, so import only the latest version.  
-(Example: v3 of Additional Preset Vol.1 also contains the presets from v1 and v2.)
+(Example: v4 of Additional Preset Vol.1 also contains the presets from v1, v2, and v3.)
 
 ### The Preset for a Supported Avatar Does Not Appear in the List
 

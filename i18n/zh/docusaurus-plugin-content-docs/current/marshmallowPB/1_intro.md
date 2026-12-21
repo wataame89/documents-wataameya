@@ -57,7 +57,7 @@ Maya、Kikyo、Selestia、Moe、Manuka、Airi、Shinano、Milltina、Ichigo、Lu
 Inaba、Imeris、Kokoa、Rindo、Tuberose、Rushka、Yugi Miyo、Chise、Kuronatu、Shinra、Uzuki、Lime、Velle、Anon、Leefa、Satarina 部族女仆、Hakua、Mizuki、Koyuki、Sophina、Yollchang、Lasyusha、Xiaohua、Nagi、Chiffon、Liloumois、Lzebul、Saria、InabaKaya、Morpho、Sio、Kyalong、UltimateKissMa、Nanase Noir、Mafuyu、Rurune、Chocolat、Ririka、Milfy、Eku、Mao、Pmma、Rinasciita、Kaya、Ramune、Rokona
 
 **追加预设 ①（Additional Preset Vol.1）（付费）**  
-Plum、Kumaly、Lazuli、Maon、Shuan、Wendy、Flare、3+1、Riru、Caprilina、Misaki、Kaguya、Yumeka  
+Plum、Kumaly、Lazuli、Maon、Shuan、Wendy、Flare、3+1、Riru、Caprilina、Misaki、Kaguya、Yumeka、Salt、Midaris、Cazalis、Urara、Linne、Kuroki、Galnera、K02、Diana、Suara  
 ＋今后新支持的头像  
 （部分头像可能会在一段时间后转入基本支持。）
 
